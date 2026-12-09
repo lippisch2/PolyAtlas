@@ -41,9 +41,7 @@ yarn-error.log*
 # Backup directory
 backup_gui/
 
-# Large binary assets (keep in GitHub release instead)
-public/assets/**/*.npz
-public/assets/**/*.nii.gz
+# Large binary assets
 *.apk
 *.aab
 
