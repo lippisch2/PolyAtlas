@@ -1,0 +1,32 @@
+Categories:
+- Education
+- Medical
+- Science
+
+License: MIT
+
+SourceCode: https://github.com/lippisch2/PolyAtlas
+IssueTracker: https://github.com/lippisch2/PolyAtlas/issues
+Changelog: https://github.com/lippisch2/PolyAtlas/commits/master
+WebSite: https://github.com/lippisch2/PolyAtlas
+
+RepoType: git
+Repo: https://github.com/lippisch2/PolyAtlas.git
+
+Builds:
+- versionName: 1.0
+  versionCode: 1
+  commit: master
+  subdir: android
+  gradle:
+    - assembleRelease
+  prebuild:
+    - 'npm install'
+    - 'npm run build'
+    - 'npx cap sync android'
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+UpdateCheckURL: https://github.com/lippisch2/PolyAtlas/releases
+CurrentVersion: 1.0
+CurrentVersionCode: 1
