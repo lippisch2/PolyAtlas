@@ -2,7 +2,7 @@
   "name": "holiatlas-droid",
   "version": "1.0.0",
   "description": "Neuroanatomy viewer for holiAtlas and NextBrain atlases",
-  "private": true,
+  "private": false,
   "scripts": {
     "dev": "vite",
     "build": "vite build",
