@@ -1,0 +1,467 @@
+[
+  {
+    "id": 3,
+    "name": "Temporal Bone",
+    "parent_structure": "",
+    "structure_name": "Temporal Bone",
+    "group": "Structures",
+    "tissue_type": "unknown",
+    "hemisphere": "unknown",
+    "color": {
+      "hex": "#ffffff",
+      "rgb": {
+        "r": 255,
+        "g": 255,
+        "b": 255
+      }
+    },
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0
+  },
+  {
+    "id": 4,
+    "name": "Tympanic Membrane",
+    "parent_structure": "",
+    "structure_name": "Tympanic Membrane",
+    "group": "Structures",
+    "tissue_type": "unknown",
+    "hemisphere": "unknown",
+    "color": {
+      "hex": "#c8c832",
+      "rgb": {
+        "r": 200,
+        "g": 200,
+        "b": 50
+      }
+    },
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0
+  },
+  {
+    "id": 5,
+    "name": "Facial Nerve",
+    "parent_structure": "",
+    "structure_name": "Facial Nerve",
+    "group": "Structures",
+    "tissue_type": "unknown",
+    "hemisphere": "unknown",
+    "color": {
+      "hex": "#d76450",
+      "rgb": {
+        "r": 215,
+        "g": 100,
+        "b": 80
+      }
+    },
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0
+  },
+  {
+    "id": 9,
+    "name": "Cochlear Nerve",
+    "parent_structure": "",
+    "structure_name": "Cochlear Nerve",
+    "group": "Structures",
+    "tissue_type": "unknown",
+    "hemisphere": "unknown",
+    "color": {
+      "hex": "#d7f014",
+      "rgb": {
+        "r": 215,
+        "g": 240,
+        "b": 20
+      }
+    },
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0
+  },
+  {
+    "id": 10,
+    "name": "Labyrinth",
+    "parent_structure": "",
+    "structure_name": "Labyrinth",
+    "group": "Structures",
+    "tissue_type": "unknown",
+    "hemisphere": "unknown",
+    "color": {
+      "hex": "#dcb428",
+      "rgb": {
+        "r": 220,
+        "g": 180,
+        "b": 40
+      }
+    },
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0
+  },
+  {
+    "id": 12,
+    "name": "Fenestra Rotunda (Round Window)",
+    "parent_structure": "",
+    "structure_name": "Fenestra Rotunda",
+    "group": "Structures",
+    "tissue_type": "unknown",
+    "hemisphere": "unknown",
+    "color": {
+      "hex": "#e6e60a",
+      "rgb": {
+        "r": 230,
+        "g": 230,
+        "b": 10
+      }
+    },
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0
+  },
+  {
+    "id": 14,
+    "name": "Incus Bone",
+    "parent_structure": "",
+    "structure_name": "Incus Bone",
+    "group": "Structures",
+    "tissue_type": "unknown",
+    "hemisphere": "unknown",
+    "color": {
+      "hex": "#46aa64",
+      "rgb": {
+        "r": 70,
+        "g": 170,
+        "b": 100
+      }
+    },
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0
+  },
+  {
+    "id": 17,
+    "name": "Stapes Bone",
+    "parent_structure": "",
+    "structure_name": "Stapes Bone",
+    "group": "Structures",
+    "tissue_type": "unknown",
+    "hemisphere": "unknown",
+    "color": {
+      "hex": "#6e46b4",
+      "rgb": {
+        "r": 110,
+        "g": 70,
+        "b": 180
+      }
+    },
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0
+  },
+  {
+    "id": 19,
+    "name": "Tensor Tympani Muscle",
+    "parent_structure": "",
+    "structure_name": "Tensor Tympani Muscle",
+    "group": "Structures",
+    "tissue_type": "unknown",
+    "hemisphere": "unknown",
+    "color": {
+      "hex": "#dcb4c8",
+      "rgb": {
+        "r": 220,
+        "g": 180,
+        "b": 200
+      }
+    },
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0
+  },
+  {
+    "id": 21,
+    "name": "Internal Jugular Vein",
+    "parent_structure": "",
+    "structure_name": "Internal Jugular Vein",
+    "group": "Structures",
+    "tissue_type": "unknown",
+    "hemisphere": "unknown",
+    "color": {
+      "hex": "#6eb4d2",
+      "rgb": {
+        "r": 110,
+        "g": 180,
+        "b": 210
+      }
+    },
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0
+  },
+  {
+    "id": 23,
+    "name": "Osseous Spiral Lamina",
+    "parent_structure": "",
+    "structure_name": "Osseous Spiral Lamina",
+    "group": "Structures",
+    "tissue_type": "unknown",
+    "hemisphere": "unknown",
+    "color": {
+      "hex": "#f0d232",
+      "rgb": {
+        "r": 240,
+        "g": 210,
+        "b": 50
+      }
+    },
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0
+  },
+  {
+    "id": 24,
+    "name": "Internal Carotid Artery",
+    "parent_structure": "",
+    "structure_name": "Internal Carotd Artery",
+    "group": "Structures",
+    "tissue_type": "unknown",
+    "hemisphere": "unknown",
+    "color": {
+      "hex": "#d74628",
+      "rgb": {
+        "r": 215,
+        "g": 70,
+        "b": 40
+      }
+    },
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0
+  },
+  {
+    "id": 25,
+    "name": "Vestibular Nerve",
+    "parent_structure": "",
+    "structure_name": "Vestibular Nerve",
+    "group": "Structures",
+    "tissue_type": "unknown",
+    "hemisphere": "unknown",
+    "color": {
+      "hex": "#55beff",
+      "rgb": {
+        "r": 85,
+        "g": 190,
+        "b": 255
+      }
+    },
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0
+  },
+  {
+    "id": 28,
+    "name": "Stapedius Muscle",
+    "parent_structure": "",
+    "structure_name": "Stapedius Muscle",
+    "group": "Structures",
+    "tissue_type": "unknown",
+    "hemisphere": "unknown",
+    "color": {
+      "hex": "#dcb4c8",
+      "rgb": {
+        "r": 220,
+        "g": 180,
+        "b": 200
+      }
+    },
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0
+  },
+  {
+    "id": 140,
+    "name": "Malleus Bone",
+    "parent_structure": "",
+    "structure_name": "Malleus Bone",
+    "group": "Structures",
+    "tissue_type": "unknown",
+    "hemisphere": "unknown",
+    "color": {
+      "hex": "#ffc832",
+      "rgb": {
+        "r": 255,
+        "g": 200,
+        "b": 50
+      }
+    },
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0
+  }
+]

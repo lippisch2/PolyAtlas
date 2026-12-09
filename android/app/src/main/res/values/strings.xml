@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">PolyAtlas</string>
+    <string name="title_activity_main">PolyAtlas</string>
+    <string name="package_name">com.polyatlas.app</string>
+    <string name="custom_url_scheme">com.polyatlas.app</string>
+</resources>

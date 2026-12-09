@@ -1,0 +1,57 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+build/
+android/app/build/
+android/build/
+
+# Capacitor
+android/app/src/main/assets/public/
+capacitor.config.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Package lock (optional - commit if you want reproducible installs)
+# package-lock.json
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Backup directory
+backup_gui/
+
+# Large binary assets (keep in GitHub release instead)
+public/assets/**/*.npz
+public/assets/**/*.nii.gz
+*.apk
+*.aab
+
+# macOS
+.Spotlight-V100
+.Trashes
+
+# Windows
+desktop.ini
+assets/holiatlas/*.nii.gz
+assets/holiatlas/*.xlsx

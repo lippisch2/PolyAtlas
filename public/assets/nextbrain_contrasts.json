@@ -1,0 +1,10 @@
+{
+  "he": {
+    "path": "assets/nextbrain/he_quantized.npz",
+    "description": "H&E histology"
+  },
+  "lfb": {
+    "path": "assets/nextbrain/lfb_quantized.npz",
+    "description": "LFB myelin histology"
+  }
+}

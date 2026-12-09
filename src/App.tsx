@@ -1,0 +1,508 @@
+import React, { useState, useEffect, useCallback } from 'react';
+import SliceCanvas from './viewer/SliceCanvas';
+import ContrastSwitch from './components/ContrastSwitch';
+import AtlasSourceSwitch from './components/AtlasSourceSwitch';
+import SegmentedToggle from './components/SegmentedToggle';
+import { Label, GroupInfo, CoordinateSystem } from './types';
+import { AtlasSourceId, ATLAS_SOURCE_LIST, assetUrl, atlasConfig, resolveContrastLabel } from './atlasConfig';
+
+const ATLAS_STORAGE_KEY = 'polyatlas.atlas';
+
+function storedAtlasSource(): AtlasSourceId {
+  try {
+    const value = localStorage.getItem(ATLAS_STORAGE_KEY) as AtlasSourceId | null;
+    if (value && ATLAS_SOURCE_LIST.includes(value)) return value;
+  } catch {
+    /* localStorage can be unavailable in private contexts */
+  }
+  return 'holiatlas';
+}
+
+function hslToRgb(h: number, s: number, l: number): { r: number; g: number; b: number } {
+  h /= 360;
+  s /= 100;
+  l /= 100;
+  let r: number, g: number, b: number;
+  if (s === 0) {
+    r = g = b = l;
+  } else {
+    const hue2rgb = (p: number, q: number, t: number) => {
+      if (t < 0) t += 1;
+      if (t > 1) t -= 1;
+      if (t < 1 / 6) return p + (q - p) * 6 * t;
+      if (t < 1 / 2) return q;
+      if (t < 2 / 3) return p + (q - p) * (2 / 3 - t) * 6;
+      return p + (q - p) * 1 / 6 * 6;
+    };
+    const q = l < 0.5 ? l * (1 + s) : l + s - l * s;
+    const p = 2 * l - q;
+    r = hue2rgb(p, q, h + 1 / 3);
+    g = hue2rgb(p, q, h);
+    b = hue2rgb(p, q, h - 1 / 3);
+  }
+  return { r: Math.round(r * 255), g: Math.round(g * 255), b: Math.round(b * 255) };
+}
+
+function randomColor(): { hex: string; rgb: { r: number; g: number; b: number } } {
+  const h = Math.floor(Math.random() * 360);
+  const s = Math.floor(55 + Math.random() * 40);
+  const l = Math.floor(40 + Math.random() * 35);
+  const rgb = hslToRgb(h, s, l);
+  const hex = `#${rgb.r.toString(16).padStart(2, '0')}${rgb.g.toString(16).padStart(2, '0')}${rgb.b.toString(16).padStart(2, '0')}`;
+  return { hex, rgb };
+}
+
+/** Assign a distinct random color to every label within its group.
+ *  White Matter labels are kept gray (never red/colored) so they stay subtle. */
+function randomizeLabelColors(labels: Label[], groups: GroupInfo[]): Label[] {
+  return labels.map(label => {
+    if (label.group === 'Background') return label;
+    if (label.group === 'White Matter') {
+      return { ...label, color: { hex: '#808080', rgb: { r: 128, g: 128, b: 128 } } };
+    }
+    const c = randomColor();
+    return { ...label, color: c };
+  });
+}
+
+interface AtlasLoadState {
+  labels: Label[];
+  groups: GroupInfo[];
+  contrasts: Record<string, { path: string; description: string }>;
+  coordinateSystem: CoordinateSystem | null;
+  dimensions: [number, number, number];
+  atlasSource: AtlasSourceId;
+}
+
+function App() {
+  const [atlas, setAtlas] = useState<AtlasLoadState | null>(null);
+  const [atlasSource] = useState<AtlasSourceId>(storedAtlasSource);
+  const [viewMode, setViewMode] = useState<'axial' | 'coronal' | 'sagittal'>('axial');
+  const [activeContrast, setActiveContrast] = useState<string>('t1');
+  const [zoom, setZoom] = useState<number>(1.0);
+  const [pan, setPan] = useState<{ x: number; y: number }>({ x: 0, y: 0 });
+  const [visibleStructures, setVisibleStructures] = useState<Record<number, boolean>>({});
+  const [visibleGroups, setVisibleGroups] = useState<Record<string, boolean>>({});
+  const [colorSeed, setColorSeed] = useState<number>(0);
+  const [wmNames, setWmNames] = useState<Map<number, string>>(new Map());
+
+  // Re-randomize colors for every structure within its group.
+  const randomizeColors = useCallback(() => {
+    if (!atlas) return;
+    const nextLabels = randomizeLabelColors(atlas.labels, atlas.groups);
+    setAtlas(prev => (prev ? { ...prev, labels: nextLabels } : null));
+    setColorSeed(s => s + 1);
+  }, [atlas]);
+
+  // Load atlas metadata
+  useEffect(() => {
+    let cancelled = false;
+
+    (async () => {
+      try {
+        const cfg = atlasConfig(atlasSource);
+
+        const [labelsResp, groupsResp, contrastsResp] = await Promise.all([
+          fetch(assetUrl(cfg.labelsPath)),
+          fetch(assetUrl(cfg.groupsPath)),
+          fetch(assetUrl(cfg.contrastsPath)),
+        ]);
+
+        const labelsRaw: Label[] = await labelsResp.json();
+        const groupsRaw: any[] = await groupsResp.json();
+
+        const groups: GroupInfo[] = groupsRaw
+          .filter(
+            (groupInfo: any) =>
+              groupInfo.name !== 'Background' && !cfg.hiddenGroups.includes(groupInfo.name)
+          )
+          .map((groupInfo: any) => ({
+            name: groupInfo.name,
+            structures: groupInfo.structures || [],
+            color: groupInfo.color || '#808080',
+            tissue_type: groupInfo.tissue_type || 'unknown',
+          }))
+          .sort((a, b) => {
+            const ra = cfg.groupOrder.indexOf(a.name);
+            const rb = cfg.groupOrder.indexOf(b.name);
+            return (ra < 0 ? 99 : ra) - (rb < 0 ? 99 : rb);
+          });
+
+        // Prettify snake_case anatomy names for the cursor tooltip.
+        const pretty = (s: string) =>
+          (s || '').replace(/_+/g, ' ').replace(/^./, c => c.toUpperCase());
+
+        // Hidden groups (e.g. White Matter) are not rendered but still named by the cursor.
+        const hiddenNames = new Map<number, string>();
+        const labels: Label[] = randomizeLabelColors(
+          labelsRaw
+            .filter(l => {
+              if (cfg.dropZeroId && l.id === 0) return false;
+              if (l.group === 'Background') return false;
+              if (cfg.hiddenGroups.includes(l.group)) {
+                hiddenNames.set(l.id, cfg.prettifyNames ? pretty(l.name) : l.name);
+                return false;
+              }
+              return true;
+            })
+            .map(l => (cfg.prettifyNames ? { ...l, name: pretty(l.name) } : l)),
+          groups
+        );
+        setWmNames(hiddenNames);
+
+        const contrasts: Record<string, { path: string; description: string }> =
+          await contrastsResp.json();
+
+        // Coordinate system gives the true volume dimensions for scrolling.
+        let dimensions: [number, number, number] = cfg.fallbackDimensions;
+        if (cfg.coordPath) {
+          try {
+            const coordResp = await fetch(assetUrl(cfg.coordPath));
+            const coord: CoordinateSystem = await coordResp.json();
+            dimensions = [coord.dimensions[0], coord.dimensions[1], coord.dimensions[2]];
+          } catch (e) {
+            console.warn('Failed to load coordinate system, using defaults');
+          }
+        }
+
+        // Initialize visibility
+        const initialStructures: Record<number, boolean> = {};
+        const initialGroups: Record<string, boolean> = {};
+        labels.forEach(label => {
+          initialStructures[label.id] = true;
+          initialGroups[label.group] = true;
+        });
+
+        if (!cancelled) {
+          setAtlas({
+            labels,
+            groups,
+            contrasts,
+            coordinateSystem: null,
+            dimensions,
+            atlasSource,
+          });
+          setVisibleStructures(initialStructures);
+          setVisibleGroups(initialGroups);
+        }
+      } catch (e) {
+        console.error('Failed to load atlas metadata:', e);
+      }
+    })();
+
+    return () => {
+      cancelled = true;
+    };
+  }, [atlasSource]);
+
+  // Contrast volume URL (absolute path so it resolves from any nested route).
+  // Fall back to the first available contrast while the active key is being reset.
+  const contrastKey = atlas?.contrasts[activeContrast]
+    ? activeContrast
+    : atlas
+      ? Object.keys(atlas.contrasts)[0]
+      : '';
+  const rawUrl = atlas && contrastKey ? atlas.contrasts[contrastKey]?.path ?? '' : '';
+  const dataUrl = rawUrl ? assetUrl(rawUrl) : '';
+  const labelUrl = atlas ? assetUrl(atlasConfig(atlas.atlasSource).labelUrl) : '';
+
+  // Contrast switch display items (short labels suitable for buttons)
+  const contrastItems = atlas
+    ? Object.entries(atlas.contrasts).reduce((acc, [key]) => {
+        acc[key] = resolveContrastLabel(atlasConfig(atlas.atlasSource), key);
+        return acc;
+      }, {} as Record<string, { label: string; color: string }>)
+    : {};
+
+  // Reset contrast when switching atlas
+  useEffect(() => {
+    if (atlas && atlas.contrasts && !(activeContrast in atlas.contrasts)) {
+      const firstKey = Object.keys(atlas.contrasts)[0];
+      if (firstKey) setActiveContrast(firstKey);
+    }
+  }, [atlas, activeContrast]);
+
+  // Handle group toggle
+  const handleGroupToggle = useCallback(
+    (groupName: string) => {
+      if (!atlas) return;
+
+      if (groupName === '__ALL__') {
+        // If anything is hidden, show everything (except White Matter which stays off); otherwise hide everything.
+        const anyHidden = Object.values(visibleStructures).some(v => v === false);
+        const newStructures: Record<number, boolean> = {};
+        Object.keys(visibleStructures).forEach(key => {
+          const id = parseInt(key);
+          const label = atlas.labels.find(l => l.id === id);
+          // White Matter always stays non-colored.
+          newStructures[id] = label && label.group === 'White Matter' ? false : anyHidden;
+        });
+        const newGroups: Record<string, boolean> = {};
+        Object.keys(visibleGroups).forEach(key => {
+          newGroups[key] = anyHidden;
+        });
+        setVisibleStructures(newStructures);
+        setVisibleGroups(newGroups);
+        return;
+      }
+
+      const currentState = visibleGroups[groupName] !== false;
+      const newState = !currentState;
+
+      // Update group state
+      const newGroups = { ...visibleGroups, [groupName]: newState };
+      setVisibleGroups(newGroups);
+
+      // Update all structures in this group
+      const newStructures = { ...visibleStructures };
+      atlas.labels.forEach(label => {
+        if (label.group === groupName) {
+          newStructures[label.id] = newState;
+        }
+      });
+      setVisibleStructures(newStructures);
+    },
+    [atlas, visibleStructures, visibleGroups]
+  );
+
+  // Handle structure toggle
+  const handleStructureToggle = useCallback(
+    (newStructures: Record<number, boolean>) => {
+      // White Matter always stays non-colored.
+      Object.keys(newStructures).forEach(key => {
+        const id = parseInt(key);
+        const label = atlas?.labels.find(l => l.id === id);
+        if (label && label.group === 'White Matter') {
+          newStructures[id] = false;
+        }
+      });
+      setVisibleStructures(newStructures);
+
+      // Update group tri-state
+      const newGroups: Record<string, boolean> = { ...visibleGroups };
+      atlas?.labels.forEach(label => {
+        const groupStructures = atlas.labels.filter(l => l.group === label.group);
+        const groupVisible = groupStructures.every(l => newStructures[l.id] !== false);
+        const groupAnyVisible = groupStructures.some(l => newStructures[l.id] !== false);
+        if (groupVisible) {
+          newGroups[label.group] = true;
+        } else if (!groupAnyVisible) {
+          newGroups[label.group] = false;
+        } else {
+          // Mixed - keep as visible (true means at least some visible)
+          newGroups[label.group] = groupAnyVisible;
+        }
+      });
+      setVisibleGroups(newGroups);
+    },
+    [atlas, visibleGroups]
+  );
+
+  if (!atlas) {
+    return (
+      <div style={{ height: '100vh', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', background: '#0B0E14' }}>
+        <div style={{ padding: '24px', background: '#131822', borderRadius: 10, border: '1px solid #2A3346' }}>
+          <div style={{ width: 32, height: 32, border: '3px solid #38BDF8', borderTop: '3px solid transparent', borderRadius: '50%', animation: 'spin 1s linear infinite', marginBottom: 16 }}></div>
+          <h2 style={{ color: '#E2E8F0', marginBottom: 8, fontSize: 16, fontWeight: 600 }}>Loading PolyAtlas…</h2>
+          <p style={{ color: '#94A3B8', fontSize: 13, margin: 0 }}>Preparing neuroanatomy viewer</p>
+        </div>
+        <style>
+          {`
+            @keyframes spin { to { transform: rotate(360deg); } }
+          `}
+        </style>
+      </div>
+    );
+  }
+
+  return (
+    <div style={{ height: '100vh', display: 'flex', flexDirection: 'column', background: '#0B0E14' }}>
+      <header
+        style={{
+          display: 'flex',
+          flexDirection: 'column',
+          gap: 8,
+          padding: '10px 14px 8px 14px',
+          background: '#131822',
+          borderBottom: '1px solid #2A3346',
+          zIndex: 100,
+        }}
+      >
+        {/* Brand row — title higher and more prominent */}
+        <div
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            gap: 10,
+          }}
+        >
+          <div
+            style={{
+              width: 30,
+              height: 30,
+              borderRadius: 8,
+              background: 'linear-gradient(135deg, #38BDF8, #2563EB)',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              boxShadow: '0 2px 8px rgba(56,189,248,0.35)',
+            }}
+          >
+            <span style={{ fontSize: 16, color: '#0B0E14', fontWeight: 800, lineHeight: 1 }}>P</span>
+          </div>
+          <div>
+            <h1
+              style={{
+                fontSize: 20,
+                color: '#E2E8F0',
+                fontWeight: 700,
+                letterSpacing: '-0.5px',
+                margin: 0,
+                lineHeight: 1.1,
+              }}
+            >
+              PolyAtlas
+            </h1>
+            <span
+              style={{
+                fontSize: 11,
+                color: '#94A3B8',
+                fontWeight: 500,
+                textTransform: 'uppercase',
+                letterSpacing: '0.6px',
+              }}
+            >
+            </span>
+          </div>
+        </div>
+
+        {/* Atlas picker row — full width */}
+        <div style={{ display: 'flex', alignItems: 'center', gap: 8, width: '100%' }}>
+          <AtlasSourceSwitch active={atlasSource} onChange={(key) => {
+            if (key === atlasSource) return;
+            try {
+              localStorage.setItem(ATLAS_STORAGE_KEY, key);
+            } catch {
+              /* ignore storage errors */
+            }
+            window.location.reload();
+          }} />
+          <button
+            onClick={() => {
+              const cfg = atlasConfig(atlasSource);
+              const src = cfg.source;
+              const msg = src.url
+                ? `${src.name}\n${src.url}`
+                : src.name;
+              window.alert(`Atlas source — ${atlasConfig(atlasSource).label}\n\n${msg}`);
+            }}
+            title="Atlas source"
+            style={{
+              width: 34,
+              height: 34,
+              borderRadius: 8,
+              border: '1px solid #2A3346',
+              background: '#1B2230',
+              color: '#94A3B8',
+              fontSize: 18,
+              fontWeight: 700,
+              cursor: 'pointer',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              lineHeight: 1,
+              WebkitTapHighlightColor: 'transparent',
+              flexShrink: 0,
+            }}
+          >
+            ?
+          </button>
+          <div style={{ flex: 1 }} />
+        </div>
+
+        {/* Control strip — grouped by function */}
+        <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap', alignItems: 'center', width: '100%' }}>
+          {contrastItems && Object.keys(contrastItems).length > 1 && (
+            <ContrastSwitch active={activeContrast} onChange={setActiveContrast} contrasts={contrastItems} />
+          )}
+          <SegmentedToggle
+            value={viewMode}
+            onChange={(v) => setViewMode(v as 'axial' | 'coronal' | 'sagittal')}
+            options={[
+              { value: 'axial', label: 'Axial' },
+              { value: 'coronal', label: 'Coronal' },
+              { value: 'sagittal', label: 'Sagittal' },
+            ]}
+            size="md"
+          />
+          <div style={{ display: 'flex', gap: 4, alignItems: 'center' }}>
+            <button
+              onClick={() => handleGroupToggle('__ALL__')}
+              style={{
+                padding: '4px 10px',
+                background: Object.values(visibleStructures).some(v => v === false) ? '#38BDF8' : '#1B2230',
+                border: `1px solid ${Object.values(visibleStructures).some(v => v === false) ? '#38BDF8' : '#2A3346'}`,
+                borderRadius: 6,
+                color: Object.values(visibleStructures).some(v => v === false) ? '#0B0E14' : '#94A3B8',
+                fontSize: 11,
+                fontWeight: 600,
+                cursor: 'pointer',
+                WebkitTapHighlightColor: 'transparent',
+              }}
+            >
+              {Object.values(visibleStructures).some(v => v === false) ? 'Show All' : 'Hide All'}
+            </button>
+            <button
+              onClick={randomizeColors}
+              title="Randomize substructure colors within each group"
+              style={{
+                padding: '4px 10px',
+                background: '#EA580C',
+                border: '1px solid #EA580C',
+                borderRadius: 6,
+                color: '#ffffff',
+                fontSize: 11,
+                fontWeight: 600,
+                cursor: 'pointer',
+                WebkitTapHighlightColor: 'transparent',
+              }}
+            >
+              Color Subgroup
+            </button>
+          </div>
+          <div style={{ flex: 1 }} />
+        </div>
+      </header>
+
+      <div style={{ flex: 1, display: 'flex', overflow: 'hidden' }}>
+        <main
+          style={{
+            flex: 1,
+            display: 'flex',
+            flexDirection: 'column',
+            minWidth: 0,
+          }}
+        >
+          <SliceCanvas
+            key={atlas.atlasSource}
+            dataUrl={dataUrl}
+            labelUrl={labelUrl}
+            labels={atlas.labels}
+            visible={visibleStructures}
+            dimensions={atlas.dimensions}
+            viewMode={viewMode}
+            onViewModeChange={(v) => setViewMode(v as 'axial' | 'coronal' | 'sagittal')}
+            zoom={zoom}
+            pan={pan}
+            overlayOpacity={0.55}
+            onZoomChange={setZoom}
+            onPanChange={setPan}
+            wmNames={wmNames}
+          />
+        </main>
+      </div>
+    </div>
+  );
+}
+
+export default App;

@@ -1,0 +1,10 @@
+{
+  "t1": {
+    "path": "assets/holiatlas/t1_quantized.npz",
+    "description": "Normalized T1-weighted average"
+  },
+  "t2": {
+    "path": "assets/holiatlas/t2_quantized.npz",
+    "description": "Normalized T2-weighted average"
+  }
+}

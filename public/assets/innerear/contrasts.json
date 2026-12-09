@@ -1,0 +1,6 @@
+{
+  "ct": {
+    "path": "assets/innerear/ct_quantized.npz",
+    "description": "CT"
+  }
+}
