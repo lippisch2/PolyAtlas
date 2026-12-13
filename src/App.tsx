@@ -87,6 +87,7 @@ function App() {
   const [colorSeed, setColorSeed] = useState<number>(0);
   const [wmNames, setWmNames] = useState<Map<number, string>>(new Map());
   const [lang, setLang] = useState<Lang>('en');
+  const [loadError, setLoadError] = useState<string | null>(null);
 
   // Re-randomize colors for every structure within its group.
   const randomizeColors = useCallback(() => {
@@ -189,6 +190,7 @@ function App() {
         }
       } catch (e) {
         console.error('Failed to load atlas metadata:', e);
+        setLoadError(e instanceof Error ? e.message : String(e));
       }
     })();
 
@@ -304,9 +306,41 @@ function App() {
     return (
       <div style={{ height: '100vh', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', background: '#0B0E14' }}>
         <div style={{ padding: '24px', background: '#131822', borderRadius: 10, border: '1px solid #2A3346' }}>
-          <div style={{ width: 32, height: 32, border: '3px solid #38BDF8', borderTop: '3px solid transparent', borderRadius: '50%', animation: 'spin 1s linear infinite', marginBottom: 16 }}></div>
-          <h2 style={{ color: '#E2E8F0', marginBottom: 8, fontSize: 16, fontWeight: 600 }}>{t('loading', lang)}</h2>
-          <p style={{ color: '#94A3B8', fontSize: 13, margin: 0 }}>{t('preparing', lang)}</p>
+          {loadError ? (
+            <>
+              <div style={{ width: 32, height: 32, borderRadius: 50%, background: '#EA580C', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: 16 }}>
+                <span style={{ color: '#fff', fontSize: 16, fontWeight: 800, lineHeight: 1 }}>!</span>
+              </div>
+              <h2 style={{ color: '#FCA5A5', marginBottom: 8, fontSize: 16, fontWeight: 600 }}>{t('loading', lang)}</h2>
+              <p style={{ color: '#94A3B8', fontSize: 13, margin: 0, whiteSpace: 'pre-wrap', textAlign: 'center' }}>{loadError}</p>
+              <button
+                onClick={() => {
+                  setLoadError(null);
+                  window.location.reload();
+                }}
+                style={{
+                  marginTop: 16,
+                  padding: '8px 16px',
+                  background: '#38BDF8',
+                  border: 'none',
+                  borderRadius: 6,
+                  color: '#0B0E14',
+                  fontSize: 13,
+                  fontWeight: 600,
+                  cursor: 'pointer',
+                  WebkitTapHighlightColor: 'transparent',
+                }}
+              >
+                Retry
+              </button>
+            </>
+          ) : (
+            <>
+              <div style={{ width: 32, height: 32, border: '3px solid #38BDF8', borderTop: '3px solid transparent', borderRadius: '50%', animation: 'spin 1s linear infinite', marginBottom: 16 }}></div>
+              <h2 style={{ color: '#E2E8F0', marginBottom: 8, fontSize: 16, fontWeight: 600 }}>{t('loading', lang)}</h2>
+              <p style={{ color: '#94A3B8', fontSize: 13, margin: 0 }}>{t('preparing', lang)}</p>
+            </>
+          )}
         </div>
         <style>
           {`
