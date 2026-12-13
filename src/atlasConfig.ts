@@ -113,9 +113,29 @@ export const ATLAS_SOURCES: Record<AtlasSourceId, AtlasSourceConfig> = {
     groupOrder: ['Structures'],
     contrastLabels: {},
   },
+  jhuwm: {
+    id: 'jhuwm',
+    label: 'JHU WM Tract',
+    color: '#8e44ad',
+    labelsPath: '/assets/jhuwm/labels.json',
+    groupsPath: '/assets/jhuwm/groups.json',
+    contrastsPath: '/assets/jhuwm/contrasts.json',
+    coordPath: '/assets/jhuwm/coordinate_system.json',
+    labelUrl: '/assets/jhuwm/labels.npz',
+    fallbackDimensions: [182, 218, 182],
+    hiddenGroups: [],
+    prettifyNames: false,
+    dropZeroId: true,
+    source: { name: 'JHU WM Tract Atlas', url: 'https://www.mristudio.org/jhu-wm-tract-atlas/' },
+    groupOrder: ['White Matter', 'Other'],
+    contrastLabels: {
+      fa: { label: 'FA', color: '#9aa7b0' },
+      md: { label: 'MD', color: '#9aa7b0' },
+    },
+  },
 };
 
-export const ATLAS_SOURCE_LIST: AtlasSourceId[] = ['holiatlas', 'nextbrain', 'innerear'];
+export const ATLAS_SOURCE_LIST: AtlasSourceId[] = ['holiatlas', 'nextbrain', 'innerear', 'jhuwm'];
 
 export function atlasConfig(id: AtlasSourceId): AtlasSourceConfig {
   return ATLAS_SOURCES[id];

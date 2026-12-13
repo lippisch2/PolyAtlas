@@ -44,7 +44,7 @@ export interface ContrastInfo {
 
 export type ContrastType = string;
 
-export type AtlasSourceId = 'holiatlas' | 'nextbrain' | 'innerear' | 'cardiac';
+export type AtlasSourceId = 'holiatlas' | 'nextbrain' | 'innerear' | 'cardiac' | 'jhuwm';
 
 export interface AtlasData {
   labels: Label[];

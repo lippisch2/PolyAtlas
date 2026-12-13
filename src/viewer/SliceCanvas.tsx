@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Label } from '../types';
 import { loadNpz, NpyArray, voxelIndex, computeStrides } from '../utils/npzLoader';
+import { Lang, t, PLANE_LABELS } from '../utils/translations';
 
 type Plane = 'axial' | 'coronal' | 'sagittal';
 export type ViewMode = Plane;
@@ -13,6 +14,7 @@ interface SliceCanvasProps {
   dimensions: [number, number, number];
   viewMode: 'axial' | 'coronal' | 'sagittal';
   onViewModeChange: (plane: 'axial' | 'coronal' | 'sagittal') => void;
+  lang: Lang;
   zoom: number;
   pan: { x: number; y: number };
   overlayOpacity: number;
@@ -193,6 +195,7 @@ interface PaneProps {
   pan: { x: number; y: number };
   active: boolean;
   compact: boolean;
+  lang: Lang;
   onActivate: (plane: Plane) => void;
   onIndexChange: (index: number) => void;
   onPanChange: (pan: { x: number; y: number }) => void;
@@ -214,6 +217,7 @@ const Pane: React.FC<PaneProps> = ({
   pan,
   active,
   compact,
+  lang,
   onActivate,
   onIndexChange,
   onPanChange,
@@ -623,7 +627,7 @@ const Pane: React.FC<PaneProps> = ({
             fontFeatureSettings: '"tnum"',
           }}
         >
-          {PLANE_LABEL[plane]}
+          {PLANE_LABELS[lang][plane]}
         </span>
         <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-end', gap: 2 }}>
           <span
@@ -653,7 +657,7 @@ const Pane: React.FC<PaneProps> = ({
               marginTop: 2,
             }}
           >
-            Reset
+            {t('reset', lang)}
           </button>
         </div>
       </div>
@@ -754,6 +758,7 @@ const SliceCanvas: React.FC<SliceCanvasProps> = ({
   dimensions,
   viewMode,
   onViewModeChange,
+  lang,
   zoom,
   pan,
   overlayOpacity,
@@ -769,7 +774,7 @@ const SliceCanvas: React.FC<SliceCanvasProps> = ({
     coronal: Math.floor(dimensions[1] / 2),
     sagittal: Math.floor(dimensions[0] / 2),
   });
-  const [status, setStatus] = useState('Loading volume…');
+  const [status, setStatus] = useState(t('loading', lang));
   const [labVersion, setLabVersion] = useState(0);
   const [volVersion, setVolVersion] = useState(0);
 
@@ -779,7 +784,7 @@ const SliceCanvas: React.FC<SliceCanvasProps> = ({
     // Drop the previous volume immediately so the garbage collector can reclaim
     // it while the next one decodes; otherwise two 100-200 MB volumes overlap.
     mriRef.current = null;
-    setStatus('Loading volume…');
+    setStatus(t('loading', lang));
 
     (async () => {
       try {
@@ -920,6 +925,7 @@ const SliceCanvas: React.FC<SliceCanvasProps> = ({
           pan={pan}
           active
           compact={false}
+          lang={lang}
           onActivate={onViewModeChange}
           onIndexChange={v => setSlice(viewMode, v)}
           onPanChange={onPanChange}

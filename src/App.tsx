@@ -5,6 +5,7 @@ import AtlasSourceSwitch from './components/AtlasSourceSwitch';
 import SegmentedToggle from './components/SegmentedToggle';
 import { Label, GroupInfo, CoordinateSystem } from './types';
 import { AtlasSourceId, ATLAS_SOURCE_LIST, assetUrl, atlasConfig, resolveContrastLabel } from './atlasConfig';
+import { Lang, t, PLANE_LABELS } from './utils/translations';
 
 const ATLAS_STORAGE_KEY = 'polyatlas.atlas';
 
@@ -85,6 +86,7 @@ function App() {
   const [visibleGroups, setVisibleGroups] = useState<Record<string, boolean>>({});
   const [colorSeed, setColorSeed] = useState<number>(0);
   const [wmNames, setWmNames] = useState<Map<number, string>>(new Map());
+  const [lang, setLang] = useState<Lang>('en');
 
   // Re-randomize colors for every structure within its group.
   const randomizeColors = useCallback(() => {
@@ -303,8 +305,8 @@ function App() {
       <div style={{ height: '100vh', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', background: '#0B0E14' }}>
         <div style={{ padding: '24px', background: '#131822', borderRadius: 10, border: '1px solid #2A3346' }}>
           <div style={{ width: 32, height: 32, border: '3px solid #38BDF8', borderTop: '3px solid transparent', borderRadius: '50%', animation: 'spin 1s linear infinite', marginBottom: 16 }}></div>
-          <h2 style={{ color: '#E2E8F0', marginBottom: 8, fontSize: 16, fontWeight: 600 }}>Loading PolyAtlas…</h2>
-          <p style={{ color: '#94A3B8', fontSize: 13, margin: 0 }}>Preparing neuroanatomy viewer</p>
+          <h2 style={{ color: '#E2E8F0', marginBottom: 8, fontSize: 16, fontWeight: 600 }}>{t('loading', lang)}</h2>
+          <p style={{ color: '#94A3B8', fontSize: 13, margin: 0 }}>{t('preparing', lang)}</p>
         </div>
         <style>
           {`
@@ -386,7 +388,7 @@ function App() {
               /* ignore storage errors */
             }
             window.location.reload();
-          }} />
+          }} lang={lang} />
           <button
             onClick={() => {
               const cfg = atlasConfig(atlasSource);
@@ -417,6 +419,29 @@ function App() {
           >
             ?
           </button>
+          <button
+            onClick={() => setLang((prev) => (prev === 'en' ? 'fr' : 'en'))}
+            title="Language"
+            style={{
+              width: 34,
+              height: 34,
+              borderRadius: 8,
+              border: '1px solid #2A3346',
+              background: '#1B2230',
+              color: '#94A3B8',
+              fontSize: 11,
+              fontWeight: 700,
+              cursor: 'pointer',
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              lineHeight: 1,
+              WebkitTapHighlightColor: 'transparent',
+              flexShrink: 0,
+            }}
+          >
+            {lang === 'en' ? 'EN' : 'FR'}
+          </button>
           <div style={{ flex: 1 }} />
         </div>
 
@@ -429,9 +454,9 @@ function App() {
             value={viewMode}
             onChange={(v) => setViewMode(v as 'axial' | 'coronal' | 'sagittal')}
             options={[
-              { value: 'axial', label: 'Axial' },
-              { value: 'coronal', label: 'Coronal' },
-              { value: 'sagittal', label: 'Sagittal' },
+              { value: 'axial', label: t('axial', lang) },
+              { value: 'coronal', label: t('coronal', lang) },
+              { value: 'sagittal', label: t('sagittal', lang) },
             ]}
             size="md"
           />
@@ -450,11 +475,11 @@ function App() {
                 WebkitTapHighlightColor: 'transparent',
               }}
             >
-              {Object.values(visibleStructures).some(v => v === false) ? 'Show All' : 'Hide All'}
+              {Object.values(visibleStructures).some(v => v === false) ? t('showAll', lang) : t('hideAll', lang)}
             </button>
             <button
               onClick={randomizeColors}
-              title="Randomize substructure colors within each group"
+              title={t('colorSubgroup', lang)}
               style={{
                 padding: '4px 10px',
                 background: '#EA580C',
@@ -467,7 +492,7 @@ function App() {
                 WebkitTapHighlightColor: 'transparent',
               }}
             >
-              Color Subgroup
+              {t('colorSubgroup', lang)}
             </button>
           </div>
           <div style={{ flex: 1 }} />
@@ -492,6 +517,7 @@ function App() {
             dimensions={atlas.dimensions}
             viewMode={viewMode}
             onViewModeChange={(v) => setViewMode(v as 'axial' | 'coronal' | 'sagittal')}
+            lang={lang}
             zoom={zoom}
             pan={pan}
             overlayOpacity={0.55}

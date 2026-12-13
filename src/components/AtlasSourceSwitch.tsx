@@ -1,9 +1,11 @@
 import React from 'react';
 import { ATLAS_SOURCE_LIST, AtlasSourceId, atlasConfig } from '../atlasConfig';
+import { Lang, t } from '../utils/translations';
 
 interface AtlasSourceSwitchProps {
   active: AtlasSourceId;
   onChange: (atlas: AtlasSourceId) => void;
+  lang: Lang;
 }
 
 /**
@@ -11,7 +13,7 @@ interface AtlasSourceSwitchProps {
  * On Android this opens the platform's bottom-sheet picker.
  * Shows the current atlas name with a right-aligned chevron.
  */
-const AtlasSourceSwitch: React.FC<AtlasSourceSwitchProps> = ({ active, onChange }) => {
+const AtlasSourceSwitch: React.FC<AtlasSourceSwitchProps> = ({ active, onChange, lang }) => {
 
   return (
     <div style={{ display: 'flex', gap: 8, alignItems: 'center', flexShrink: 0 }}>
@@ -25,7 +27,7 @@ const AtlasSourceSwitch: React.FC<AtlasSourceSwitchProps> = ({ active, onChange 
           whiteSpace: 'nowrap',
         }}
       >
-        Atlas
+        {t('atlas', lang)}
       </span>
       <select
         value={active}
