@@ -801,7 +801,13 @@ const SliceCanvas: React.FC<SliceCanvasProps> = ({
         setVolVersion(v => v + 1);
       } catch (e: any) {
         console.error(e);
-        if (!cancelled) setStatus(`Failed to load volume: ${e.message}`);
+        if (!cancelled) {
+          const msg =
+            e?.name === 'AbortError'
+              ? 'Volume request timed out.'
+              : e?.message ?? String(e);
+          setStatus(`Failed to load volume: ${msg}`);
+        }
       }
     })();
 
@@ -824,6 +830,13 @@ const SliceCanvas: React.FC<SliceCanvasProps> = ({
         }
       } catch (e) {
         console.warn('Label volume unavailable', e);
+        const msg =
+          (e as Error)?.name === 'AbortError'
+            ? 'Label request timed out.'
+            : e instanceof Error
+              ? e.message
+              : String(e);
+        if (!cancelled) setStatus(`Failed to load labels: ${msg}`);
       }
     })();
     return () => {

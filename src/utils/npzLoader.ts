@@ -182,7 +182,10 @@ function decodeNpy(bytes: Uint8Array): NpyArray {
 
 /** Load an .npz and return all contained arrays by base name (e.g. "t1"). */
 export async function loadNpz(url: string): Promise<Map<string, NpyArray>> {
-  const res = await fetch(url);
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), 30000);
+  const res = await fetch(url, { signal: controller.signal });
+  clearTimeout(timeout);
   if (!res.ok) throw new Error(`Failed to fetch ${url}: ${res.status} ${res.statusText}`);
   const buf = await res.arrayBuffer();
 

@@ -19,6 +19,12 @@ function storedAtlasSource(): AtlasSourceId {
   return 'holiatlas';
 }
 
+function fetchWithTimeout(url: string, ms: number = 15000): Promise<Response> {
+  const controller = new AbortController();
+  const timeout = setTimeout(() => controller.abort(), ms);
+  return fetch(url, { signal: controller.signal }).finally(() => clearTimeout(timeout));
+}
+
 function hslToRgb(h: number, s: number, l: number): { r: number; g: number; b: number } {
   h /= 360;
   s /= 100;
@@ -106,9 +112,9 @@ function App() {
         const cfg = atlasConfig(atlasSource);
 
         const [labelsResp, groupsResp, contrastsResp] = await Promise.all([
-          fetch(assetUrl(cfg.labelsPath)),
-          fetch(assetUrl(cfg.groupsPath)),
-          fetch(assetUrl(cfg.contrastsPath)),
+          fetchWithTimeout(assetUrl(cfg.labelsPath)),
+          fetchWithTimeout(assetUrl(cfg.groupsPath)),
+          fetchWithTimeout(assetUrl(cfg.contrastsPath)),
         ]);
 
         const labelsRaw: Label[] = await labelsResp.json();
@@ -190,7 +196,13 @@ function App() {
         }
       } catch (e) {
         console.error('Failed to load atlas metadata:', e);
-        setLoadError(e instanceof Error ? e.message : String(e));
+        const msg =
+          (e as Error)?.name === 'AbortError'
+            ? 'Request timed out. The WebView may not support fetching local assets on this device.'
+            : e instanceof Error
+              ? e.message
+              : String(e);
+        setLoadError(msg);
       }
     })();
 
