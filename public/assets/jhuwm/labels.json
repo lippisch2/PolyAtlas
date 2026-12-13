@@ -1,0 +1,1521 @@
+[
+  {
+    "id": 0,
+    "name": "Background",
+    "parent_structure": "Background",
+    "structure_name": "Background",
+    "group": "Background",
+    "tissue_type": "Background",
+    "hemisphere": "Center",
+    "color": {
+      "hex": "#000000",
+      "rgb": {
+        "r": 0,
+        "g": 0,
+        "b": 0
+      }
+    },
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "voxel_count": 0
+  },
+  {
+    "id": 1,
+    "name": "Middle cerebellar peduncle L",
+    "parent_structure": "Middle cerebellar peduncle L",
+    "structure_name": "Middle cerebellar peduncle L",
+    "group": "Brainstem",
+    "tissue_type": "White Matter",
+    "hemisphere": "Left",
+    "color": {
+      "hex": "#4473e5",
+      "rgb": {
+        "r": 68,
+        "g": 115,
+        "b": 229
+      }
+    },
+    "bounding_box": {
+      "x_min": 60,
+      "x_max": 111,
+      "y_min": 54,
+      "y_max": 125,
+      "z_min": 29,
+      "z_max": 47
+    },
+    "centroid": {
+      "x": 86.11467655331117,
+      "y": 89.5,
+      "z": 36.64420864229098
+    },
+    "voxel_count": 15644
+  },
+  {
+    "id": 2,
+    "name": "Middle cerebellar peduncle R",
+    "parent_structure": "Middle cerebellar peduncle R",
+    "structure_name": "Middle cerebellar peduncle R",
+    "group": "Brainstem",
+    "tissue_type": "White Matter",
+    "hemisphere": "Right",
+    "color": {
+      "hex": "#a2e544",
+      "rgb": {
+        "r": 162,
+        "g": 229,
+        "b": 68
+      }
+    },
+    "bounding_box": {
+      "x_min": 93,
+      "x_max": 105,
+      "y_min": 79,
+      "y_max": 100,
+      "z_min": 33,
+      "z_max": 49
+    },
+    "centroid": {
+      "x": 96.772,
+      "y": 89.5,
+      "z": 41.18066666666667
+    },
+    "voxel_count": 1500
+  },
+  {
+    "id": 3,
+    "name": "Pontine crossing tract L",
+    "parent_structure": "Pontine crossing tract L",
+    "structure_name": "Pontine crossing tract L",
+    "group": "Brainstem",
+    "tissue_type": "White Matter",
+    "hemisphere": "Left",
+    "color": {
+      "hex": "#e544d1",
+      "rgb": {
+        "r": 229,
+        "g": 68,
+        "b": 209
+      }
+    },
+    "bounding_box": {
+      "x_min": 141,
+      "x_max": 166,
+      "y_min": 70,
+      "y_max": 109,
+      "z_min": 64,
+      "z_max": 100
+    },
+    "centroid": {
+      "x": 152.11049598915378,
+      "y": 89.74048130154785,
+      "z": 79.26595864874025
+    },
+    "voxel_count": 8851
+  },
+  {
+    "id": 4,
+    "name": "Pontine crossing tract R",
+    "parent_structure": "Pontine crossing tract R",
+    "structure_name": "Pontine crossing tract R",
+    "group": "Brainstem",
+    "tissue_type": "White Matter",
+    "hemisphere": "Right",
+    "color": {
+      "hex": "#44e5ca",
+      "rgb": {
+        "r": 68,
+        "g": 229,
+        "b": 202
+      }
+    },
+    "bounding_box": {
+      "x_min": 96,
+      "x_max": 145,
+      "y_min": 70,
+      "y_max": 109,
+      "z_min": 84,
+      "z_max": 112
+    },
+    "centroid": {
+      "x": 120.7491794909197,
+      "y": 89.36138866603457,
+      "z": 99.29924877835315
+    },
+    "voxel_count": 13711
+  },
+  {
+    "id": 5,
+    "name": "Genu of corpus callosum",
+    "parent_structure": "Genu of corpus callosum",
+    "structure_name": "Genu of corpus callosum",
+    "group": "Corpus Callosum",
+    "tissue_type": "White Matter",
+    "hemisphere": "Center",
+    "color": {
+      "hex": "#e59b44",
+      "rgb": {
+        "r": 229,
+        "g": 155,
+        "b": 68
+      }
+    },
+    "bounding_box": {
+      "x_min": 58,
+      "x_max": 95,
+      "y_min": 60,
+      "y_max": 116,
+      "z_min": 79,
+      "z_max": 105
+    },
+    "centroid": {
+      "x": 83.84170005499254,
+      "y": 89.31298609474429,
+      "z": 89.8290517715453
+    },
+    "voxel_count": 12729
+  },
+  {
+    "id": 6,
+    "name": "Body of corpus callosum",
+    "parent_structure": "Body of corpus callosum",
+    "structure_name": "Body of corpus callosum",
+    "group": "Corpus Callosum",
+    "tissue_type": "White Matter",
+    "hemisphere": "Center",
+    "color": {
+      "hex": "#6c44e5",
+      "rgb": {
+        "r": 108,
+        "g": 68,
+        "b": 229
+      }
+    },
+    "bounding_box": {
+      "x_min": 105,
+      "x_max": 130,
+      "y_min": 87,
+      "y_max": 92,
+      "z_min": 73,
+      "z_max": 92
+    },
+    "centroid": {
+      "x": 119.87101669195751,
+      "y": 89.4886191198786,
+      "z": 84.8649468892261
+    },
+    "voxel_count": 659
+  },
+  {
+    "id": 7,
+    "name": "Splenium of corpus callosum",
+    "parent_structure": "Splenium of corpus callosum",
+    "structure_name": "Splenium of corpus callosum",
+    "group": "Corpus Callosum",
+    "tissue_type": "White Matter",
+    "hemisphere": "Center",
+    "color": {
+      "hex": "#4be544",
+      "rgb": {
+        "r": 75,
+        "g": 229,
+        "b": 68
+      }
+    },
+    "bounding_box": {
+      "x_min": 89,
+      "x_max": 110,
+      "y_min": 77,
+      "y_max": 88,
+      "z_min": 17,
+      "z_max": 50
+    },
+    "centroid": {
+      "x": 101.09544787077827,
+      "y": 82.90969162995594,
+      "z": 39.3575624082232
+    },
+    "voxel_count": 1362
+  },
+  {
+    "id": 8,
+    "name": "Fornix (column and body) L",
+    "parent_structure": "Fornix (column and body) L",
+    "structure_name": "Fornix (column and body) L",
+    "group": "Fornix",
+    "tissue_type": "White Matter",
+    "hemisphere": "Left",
+    "color": {
+      "hex": "#e5447a",
+      "rgb": {
+        "r": 229,
+        "g": 68,
+        "b": 122
+      }
+    },
+    "bounding_box": {
+      "x_min": 89,
+      "x_max": 109,
+      "y_min": 90,
+      "y_max": 102,
+      "z_min": 17,
+      "z_max": 50
+    },
+    "centroid": {
+      "x": 101.01094890510949,
+      "y": 96.04379562043796,
+      "z": 39.1948905109489
+    },
+    "voxel_count": 1370
+  },
+  {
+    "id": 9,
+    "name": "Fornix (column and body) R",
+    "parent_structure": "Fornix (column and body) R",
+    "structure_name": "Fornix (column and body) R",
+    "group": "Fornix",
+    "tissue_type": "White Matter",
+    "hemisphere": "Right",
+    "color": {
+      "hex": "#44a9e5",
+      "rgb": {
+        "r": 68,
+        "g": 169,
+        "b": 229
+      }
+    },
+    "bounding_box": {
+      "x_min": 86,
+      "x_max": 94,
+      "y_min": 80,
+      "y_max": 88,
+      "z_min": 27,
+      "z_max": 47
+    },
+    "centroid": {
+      "x": 89.28260869565217,
+      "y": 84.41014492753624,
+      "z": 38.53768115942029
+    },
+    "voxel_count": 690
+  },
+  {
+    "id": 10,
+    "name": "Corticospinal tract L",
+    "parent_structure": "Corticospinal tract L",
+    "structure_name": "Corticospinal tract L",
+    "group": "Corticospinal",
+    "tissue_type": "White Matter",
+    "hemisphere": "Left",
+    "color": {
+      "hex": "#d8e544",
+      "rgb": {
+        "r": 216,
+        "g": 229,
+        "b": 68
+      }
+    },
+    "bounding_box": {
+      "x_min": 86,
+      "x_max": 94,
+      "y_min": 90,
+      "y_max": 99,
+      "z_min": 27,
+      "z_max": 47
+    },
+    "centroid": {
+      "x": 89.28469241773963,
+      "y": 94.5307582260372,
+      "z": 38.55937052932761
+    },
+    "voxel_count": 699
+  },
+  {
+    "id": 11,
+    "name": "Corticospinal tract R",
+    "parent_structure": "Corticospinal tract R",
+    "structure_name": "Corticospinal tract R",
+    "group": "Corticospinal",
+    "tissue_type": "White Matter",
+    "hemisphere": "Right",
+    "color": {
+      "hex": "#c344e5",
+      "rgb": {
+        "r": 195,
+        "g": 68,
+        "b": 229
+      }
+    },
+    "bounding_box": {
+      "x_min": 71,
+      "x_max": 87,
+      "y_min": 76,
+      "y_max": 86,
+      "z_min": 17,
+      "z_max": 51
+    },
+    "centroid": {
+      "x": 81.625,
+      "y": 80.5857438016529,
+      "z": 34.638429752066116
+    },
+    "voxel_count": 968
+  },
+  {
+    "id": 12,
+    "name": "Medial lemniscus L",
+    "parent_structure": "Medial lemniscus L",
+    "structure_name": "Medial lemniscus L",
+    "group": "Brainstem",
+    "tissue_type": "White Matter",
+    "hemisphere": "Left",
+    "color": {
+      "hex": "#44e594",
+      "rgb": {
+        "r": 68,
+        "g": 229,
+        "b": 148
+      }
+    },
+    "bounding_box": {
+      "x_min": 71,
+      "x_max": 87,
+      "y_min": 93,
+      "y_max": 103,
+      "z_min": 17,
+      "z_max": 51
+    },
+    "centroid": {
+      "x": 81.625,
+      "y": 98.4142561983471,
+      "z": 34.638429752066116
+    },
+    "voxel_count": 968
+  },
+  {
+    "id": 13,
+    "name": "Medial lemniscus R",
+    "parent_structure": "Medial lemniscus R",
+    "structure_name": "Medial lemniscus R",
+    "group": "Brainstem",
+    "tissue_type": "White Matter",
+    "hemisphere": "Right",
+    "color": {
+      "hex": "#e56644",
+      "rgb": {
+        "r": 229,
+        "g": 102,
+        "b": 68
+      }
+    },
+    "bounding_box": {
+      "x_min": 72,
+      "x_max": 98,
+      "y_min": 80,
+      "y_max": 87,
+      "z_min": 38,
+      "z_max": 57
+    },
+    "centroid": {
+      "x": 84.37600806451613,
+      "y": 83.48588709677419,
+      "z": 47.39213709677419
+    },
+    "voxel_count": 992
+  },
+  {
+    "id": 14,
+    "name": "Superior cerebellar peduncle L",
+    "parent_structure": "Superior cerebellar peduncle L",
+    "structure_name": "Superior cerebellar peduncle L",
+    "group": "Brainstem",
+    "tissue_type": "White Matter",
+    "hemisphere": "Left",
+    "color": {
+      "hex": "#4452e5",
+      "rgb": {
+        "r": 68,
+        "g": 82,
+        "b": 229
+      }
+    },
+    "bounding_box": {
+      "x_min": 72,
+      "x_max": 98,
+      "y_min": 92,
+      "y_max": 99,
+      "z_min": 38,
+      "z_max": 57
+    },
+    "centroid": {
+      "x": 84.37600806451613,
+      "y": 95.51411290322581,
+      "z": 47.39213709677419
+    },
+    "voxel_count": 992
+  },
+  {
+    "id": 15,
+    "name": "Superior cerebellar peduncle R",
+    "parent_structure": "Superior cerebellar peduncle R",
+    "structure_name": "Superior cerebellar peduncle R",
+    "group": "Brainstem",
+    "tissue_type": "White Matter",
+    "hemisphere": "Right",
+    "color": {
+      "hex": "#81e544",
+      "rgb": {
+        "r": 129,
+        "g": 229,
+        "b": 68
+      }
+    },
+    "bounding_box": {
+      "x_min": 95,
+      "x_max": 120,
+      "y_min": 67,
+      "y_max": 85,
+      "z_min": 51,
+      "z_max": 67
+    },
+    "centroid": {
+      "x": 107.63301141352063,
+      "y": 76.7172958735733,
+      "z": 59.511852502194905
+    },
+    "voxel_count": 2278
+  },
+  {
+    "id": 16,
+    "name": "Cerebral peduncle L",
+    "parent_structure": "Cerebral peduncle L",
+    "structure_name": "Cerebral peduncle L",
+    "group": "Brainstem",
+    "tissue_type": "White Matter",
+    "hemisphere": "Left",
+    "color": {
+      "hex": "#e544b0",
+      "rgb": {
+        "r": 229,
+        "g": 68,
+        "b": 176
+      }
+    },
+    "bounding_box": {
+      "x_min": 95,
+      "x_max": 120,
+      "y_min": 94,
+      "y_max": 112,
+      "z_min": 51,
+      "z_max": 67
+    },
+    "centroid": {
+      "x": 107.63301141352063,
+      "y": 102.2827041264267,
+      "z": 59.511852502194905
+    },
+    "voxel_count": 2278
+  },
+  {
+    "id": 17,
+    "name": "Cerebral peduncle R",
+    "parent_structure": "Cerebral peduncle R",
+    "structure_name": "Cerebral peduncle R",
+    "group": "Brainstem",
+    "tissue_type": "White Matter",
+    "hemisphere": "Right",
+    "color": {
+      "hex": "#44dfe5",
+      "rgb": {
+        "r": 68,
+        "g": 223,
+        "b": 229
+      }
+    },
+    "bounding_box": {
+      "x_min": 118,
+      "x_max": 149,
+      "y_min": 65,
+      "y_max": 81,
+      "z_min": 67,
+      "z_max": 90
+    },
+    "centroid": {
+      "x": 133.58827278521352,
+      "y": 71.92861695347355,
+      "z": 80.0634161886552
+    },
+    "voxel_count": 3138
+  },
+  {
+    "id": 18,
+    "name": "Anterior limb of internal capsule L",
+    "parent_structure": "Anterior limb of internal capsule L",
+    "structure_name": "Anterior limb of internal capsule L",
+    "group": "Internal Capsule",
+    "tissue_type": "White Matter",
+    "hemisphere": "Left",
+    "color": {
+      "hex": "#e5bc44",
+      "rgb": {
+        "r": 229,
+        "g": 188,
+        "b": 68
+      }
+    },
+    "bounding_box": {
+      "x_min": 118,
+      "x_max": 149,
+      "y_min": 98,
+      "y_max": 114,
+      "z_min": 67,
+      "z_max": 90
+    },
+    "centroid": {
+      "x": 133.42511597084163,
+      "y": 107.21603711066932,
+      "z": 80.25911199469847
+    },
+    "voxel_count": 3018
+  },
+  {
+    "id": 19,
+    "name": "Anterior limb of internal capsule R",
+    "parent_structure": "Anterior limb of internal capsule R",
+    "structure_name": "Anterior limb of internal capsule R",
+    "group": "Internal Capsule",
+    "tissue_type": "White Matter",
+    "hemisphere": "Right",
+    "color": {
+      "hex": "#8e44e5",
+      "rgb": {
+        "r": 142,
+        "g": 68,
+        "b": 229
+      }
+    },
+    "bounding_box": {
+      "x_min": 99,
+      "x_max": 125,
+      "y_min": 62,
+      "y_max": 81,
+      "z_min": 68,
+      "z_max": 90
+    },
+    "centroid": {
+      "x": 112.82924880127864,
+      "y": 69.53676078849227,
+      "z": 79.85189131592968
+    },
+    "voxel_count": 3754
+  },
+  {
+    "id": 20,
+    "name": "Posterior limb of internal capsule L",
+    "parent_structure": "Posterior limb of internal capsule L",
+    "structure_name": "Posterior limb of internal capsule L",
+    "group": "Internal Capsule",
+    "tissue_type": "White Matter",
+    "hemisphere": "Left",
+    "color": {
+      "hex": "#44e55f",
+      "rgb": {
+        "r": 68,
+        "g": 229,
+        "b": 95
+      }
+    },
+    "bounding_box": {
+      "x_min": 99,
+      "x_max": 125,
+      "y_min": 98,
+      "y_max": 117,
+      "z_min": 68,
+      "z_max": 90
+    },
+    "centroid": {
+      "x": 112.82276119402985,
+      "y": 109.46668443496802,
+      "z": 79.85394456289978
+    },
+    "voxel_count": 3752
+  },
+  {
+    "id": 21,
+    "name": "Posterior limb of internal capsule R",
+    "parent_structure": "Posterior limb of internal capsule R",
+    "structure_name": "Posterior limb of internal capsule R",
+    "group": "Internal Capsule",
+    "tissue_type": "White Matter",
+    "hemisphere": "Right",
+    "color": {
+      "hex": "#e54459",
+      "rgb": {
+        "r": 229,
+        "g": 68,
+        "b": 89
+      }
+    },
+    "bounding_box": {
+      "x_min": 88,
+      "x_max": 108,
+      "y_min": 48,
+      "y_max": 67,
+      "z_min": 69,
+      "z_max": 90
+    },
+    "centroid": {
+      "x": 96.73996023856859,
+      "y": 58.478330019880715,
+      "z": 78.0182902584493
+    },
+    "voxel_count": 2515
+  },
+  {
+    "id": 22,
+    "name": "Retrolenticular part of internal capsule L",
+    "parent_structure": "Retrolenticular part of internal capsule L",
+    "structure_name": "Retrolenticular part of internal capsule L",
+    "group": "Internal Capsule",
+    "tissue_type": "White Matter",
+    "hemisphere": "Left",
+    "color": {
+      "hex": "#4488e5",
+      "rgb": {
+        "r": 68,
+        "g": 136,
+        "b": 229
+      }
+    },
+    "bounding_box": {
+      "x_min": 88,
+      "x_max": 108,
+      "y_min": 112,
+      "y_max": 131,
+      "z_min": 69,
+      "z_max": 90
+    },
+    "centroid": {
+      "x": 96.55285540704739,
+      "y": 120.20170109356015,
+      "z": 77.81611988659377
+    },
+    "voxel_count": 2469
+  },
+  {
+    "id": 23,
+    "name": "Retrolenticular part of internal capsule R",
+    "parent_structure": "Retrolenticular part of internal capsule R",
+    "structure_name": "Retrolenticular part of internal capsule R",
+    "group": "Internal Capsule",
+    "tissue_type": "White Matter",
+    "hemisphere": "Right",
+    "color": {
+      "hex": "#b7e544",
+      "rgb": {
+        "r": 183,
+        "g": 229,
+        "b": 68
+      }
+    },
+    "bounding_box": {
+      "x_min": 137,
+      "x_max": 169,
+      "y_min": 62,
+      "y_max": 79,
+      "z_min": 59,
+      "z_max": 107
+    },
+    "centroid": {
+      "x": 154.06453496860857,
+      "y": 68.45364286757192,
+      "z": 81.74200613228209
+    },
+    "voxel_count": 6849
+  },
+  {
+    "id": 24,
+    "name": "Anterior corona radiata L",
+    "parent_structure": "Anterior corona radiata L",
+    "structure_name": "Anterior corona radiata L",
+    "group": "Corona Radiata",
+    "tissue_type": "White Matter",
+    "hemisphere": "Left",
+    "color": {
+      "hex": "#e544e5",
+      "rgb": {
+        "r": 229,
+        "g": 68,
+        "b": 229
+      }
+    },
+    "bounding_box": {
+      "x_min": 137,
+      "x_max": 169,
+      "y_min": 100,
+      "y_max": 117,
+      "z_min": 59,
+      "z_max": 107
+    },
+    "centroid": {
+      "x": 154.06450671336836,
+      "y": 110.54640980735552,
+      "z": 81.73759486281378
+    },
+    "voxel_count": 6852
+  },
+  {
+    "id": 25,
+    "name": "Anterior corona radiata R",
+    "parent_structure": "Anterior corona radiata R",
+    "structure_name": "Anterior corona radiata R",
+    "group": "Corona Radiata",
+    "tissue_type": "White Matter",
+    "hemisphere": "Right",
+    "color": {
+      "hex": "#44e5b6",
+      "rgb": {
+        "r": 68,
+        "g": 229,
+        "b": 182
+      }
+    },
+    "bounding_box": {
+      "x_min": 94,
+      "x_max": 143,
+      "y_min": 58,
+      "y_max": 75,
+      "z_min": 91,
+      "z_max": 116
+    },
+    "centroid": {
+      "x": 118.17413333333333,
+      "y": 66.08026666666666,
+      "z": 102.0276
+    },
+    "voxel_count": 7500
+  },
+  {
+    "id": 26,
+    "name": "Superior corona radiata L",
+    "parent_structure": "Superior corona radiata L",
+    "structure_name": "Superior corona radiata L",
+    "group": "Corona Radiata",
+    "tissue_type": "White Matter",
+    "hemisphere": "Left",
+    "color": {
+      "hex": "#e58744",
+      "rgb": {
+        "r": 229,
+        "g": 135,
+        "b": 68
+      }
+    },
+    "bounding_box": {
+      "x_min": 95,
+      "x_max": 143,
+      "y_min": 104,
+      "y_max": 121,
+      "z_min": 91,
+      "z_max": 116
+    },
+    "centroid": {
+      "x": 118.1683537559936,
+      "y": 112.93593500266383,
+      "z": 102.00892381459776
+    },
+    "voxel_count": 7508
+  },
+  {
+    "id": 27,
+    "name": "Superior corona radiata R",
+    "parent_structure": "Superior corona radiata R",
+    "structure_name": "Superior corona radiata R",
+    "group": "Corona Radiata",
+    "tissue_type": "White Matter",
+    "hemisphere": "Right",
+    "color": {
+      "hex": "#5844e5",
+      "rgb": {
+        "r": 88,
+        "g": 68,
+        "b": 229
+      }
+    },
+    "bounding_box": {
+      "x_min": 62,
+      "x_max": 103,
+      "y_min": 56,
+      "y_max": 73,
+      "z_min": 91,
+      "z_max": 112
+    },
+    "centroid": {
+      "x": 87.85783261802575,
+      "y": 64.55230686695279,
+      "z": 99.82188841201717
+    },
+    "voxel_count": 3728
+  },
+  {
+    "id": 28,
+    "name": "Posterior corona radiata L",
+    "parent_structure": "Posterior corona radiata L",
+    "structure_name": "Posterior corona radiata L",
+    "group": "Corona Radiata",
+    "tissue_type": "White Matter",
+    "hemisphere": "Left",
+    "color": {
+      "hex": "#60e544",
+      "rgb": {
+        "r": 96,
+        "g": 229,
+        "b": 68
+      }
+    },
+    "bounding_box": {
+      "x_min": 62,
+      "x_max": 103,
+      "y_min": 107,
+      "y_max": 123,
+      "z_min": 91,
+      "z_max": 112
+    },
+    "centroid": {
+      "x": 87.98788368336025,
+      "y": 114.36133548734519,
+      "z": 99.94695745826603
+    },
+    "voxel_count": 3714
+  },
+  {
+    "id": 29,
+    "name": "Posterior corona radiata R",
+    "parent_structure": "Posterior corona radiata R",
+    "structure_name": "Posterior corona radiata R",
+    "group": "Corona Radiata",
+    "tissue_type": "White Matter",
+    "hemisphere": "Right",
+    "color": {
+      "hex": "#e5448f",
+      "rgb": {
+        "r": 229,
+        "g": 68,
+        "b": 143
+      }
+    },
+    "bounding_box": {
+      "x_min": 53,
+      "x_max": 88,
+      "y_min": 48,
+      "y_max": 63,
+      "z_min": 69,
+      "z_max": 90
+    },
+    "centroid": {
+      "x": 71.30387713997986,
+      "y": 56.1233635448137,
+      "z": 79.21374622356495
+    },
+    "voxel_count": 3972
+  },
+  {
+    "id": 30,
+    "name": "Posterior thalamic radiation L",
+    "parent_structure": "Posterior thalamic radiation L",
+    "structure_name": "Posterior thalamic radiation L",
+    "group": "Thalamic Radiation",
+    "tissue_type": "White Matter",
+    "hemisphere": "Left",
+    "color": {
+      "hex": "#44bde5",
+      "rgb": {
+        "r": 68,
+        "g": 189,
+        "b": 229
+      }
+    },
+    "bounding_box": {
+      "x_min": 53,
+      "x_max": 88,
+      "y_min": 115,
+      "y_max": 131,
+      "z_min": 69,
+      "z_max": 90
+    },
+    "centroid": {
+      "x": 71.25138260432378,
+      "y": 122.62393162393163,
+      "z": 79.14806435394671
+    },
+    "voxel_count": 3978
+  },
+  {
+    "id": 31,
+    "name": "Posterior thalamic radiation R",
+    "parent_structure": "Posterior thalamic radiation R",
+    "structure_name": "Posterior thalamic radiation R",
+    "group": "Thalamic Radiation",
+    "tissue_type": "White Matter",
+    "hemisphere": "Right",
+    "color": {
+      "hex": "#e5de44",
+      "rgb": {
+        "r": 229,
+        "g": 222,
+        "b": 68
+      }
+    },
+    "bounding_box": {
+      "x_min": 68,
+      "x_max": 117,
+      "y_min": 44,
+      "y_max": 57,
+      "z_min": 53,
+      "z_max": 68
+    },
+    "centroid": {
+      "x": 94.495960502693,
+      "y": 50.190305206463194,
+      "z": 62.602782764811494
+    },
+    "voxel_count": 2228
+  },
+  {
+    "id": 32,
+    "name": "Sagittal stratum L",
+    "parent_structure": "Sagittal stratum L",
+    "structure_name": "Sagittal stratum L",
+    "group": "Sagittal Stratum",
+    "tissue_type": "White Matter",
+    "hemisphere": "Left",
+    "color": {
+      "hex": "#af44e5",
+      "rgb": {
+        "r": 175,
+        "g": 68,
+        "b": 229
+      }
+    },
+    "bounding_box": {
+      "x_min": 68,
+      "x_max": 117,
+      "y_min": 121,
+      "y_max": 135,
+      "z_min": 53,
+      "z_max": 68
+    },
+    "centroid": {
+      "x": 94.50156880322726,
+      "y": 128.7987449574182,
+      "z": 62.614522635589424
+    },
+    "voxel_count": 2231
+  },
+  {
+    "id": 33,
+    "name": "Sagittal stratum R",
+    "parent_structure": "Sagittal stratum R",
+    "structure_name": "Sagittal stratum R",
+    "group": "Sagittal Stratum",
+    "tissue_type": "White Matter",
+    "hemisphere": "Right",
+    "color": {
+      "hex": "#44e580",
+      "rgb": {
+        "r": 68,
+        "g": 229,
+        "b": 128
+      }
+    },
+    "bounding_box": {
+      "x_min": 103,
+      "x_max": 148,
+      "y_min": 53,
+      "y_max": 75,
+      "z_min": 59,
+      "z_max": 90
+    },
+    "centroid": {
+      "x": 126.2487970058813,
+      "y": 59.399572268757794,
+      "z": 73.33826412404206
+    },
+    "voxel_count": 5611
+  },
+  {
+    "id": 34,
+    "name": "External capsule L",
+    "parent_structure": "External capsule L",
+    "structure_name": "External capsule L",
+    "group": "External Capsule",
+    "tissue_type": "White Matter",
+    "hemisphere": "Left",
+    "color": {
+      "hex": "#e55144",
+      "rgb": {
+        "r": 229,
+        "g": 81,
+        "b": 68
+      }
+    },
+    "bounding_box": {
+      "x_min": 103,
+      "x_max": 148,
+      "y_min": 105,
+      "y_max": 126,
+      "z_min": 59,
+      "z_max": 90
+    },
+    "centroid": {
+      "x": 126.26490066225166,
+      "y": 119.58421335242527,
+      "z": 73.39502416323609
+    },
+    "voxel_count": 5587
+  },
+  {
+    "id": 35,
+    "name": "External capsule R",
+    "parent_structure": "External capsule R",
+    "structure_name": "External capsule R",
+    "group": "External Capsule",
+    "tissue_type": "White Matter",
+    "hemisphere": "Right",
+    "color": {
+      "hex": "#4467e5",
+      "rgb": {
+        "r": 68,
+        "g": 103,
+        "b": 229
+      }
+    },
+    "bounding_box": {
+      "x_min": 76,
+      "x_max": 161,
+      "y_min": 78,
+      "y_max": 85,
+      "z_min": 81,
+      "z_max": 111
+    },
+    "centroid": {
+      "x": 114.8736122971819,
+      "y": 81.83134073441504,
+      "z": 101.93509820666097
+    },
+    "voxel_count": 2342
+  },
+  {
+    "id": 36,
+    "name": "Cingulum (cingulate gyrus) L",
+    "parent_structure": "Cingulum (cingulate gyrus) L",
+    "structure_name": "Cingulum (cingulate gyrus) L",
+    "group": "Cingulum",
+    "tissue_type": "White Matter",
+    "hemisphere": "Left",
+    "color": {
+      "hex": "#95e544",
+      "rgb": {
+        "r": 149,
+        "g": 229,
+        "b": 68
+      }
+    },
+    "bounding_box": {
+      "x_min": 73,
+      "x_max": 162,
+      "y_min": 94,
+      "y_max": 102,
+      "z_min": 82,
+      "z_max": 111
+    },
+    "centroid": {
+      "x": 115.83351508542349,
+      "y": 97.26862958924028,
+      "z": 101.97055616139586
+    },
+    "voxel_count": 2751
+  },
+  {
+    "id": 37,
+    "name": "Cingulum (cingulate gyrus) R",
+    "parent_structure": "Cingulum (cingulate gyrus) R",
+    "structure_name": "Cingulum (cingulate gyrus) R",
+    "group": "Cingulum",
+    "tissue_type": "White Matter",
+    "hemisphere": "Right",
+    "color": {
+      "hex": "#e544c4",
+      "rgb": {
+        "r": 229,
+        "g": 68,
+        "b": 196
+      }
+    },
+    "bounding_box": {
+      "x_min": 78,
+      "x_max": 113,
+      "y_min": 60,
+      "y_max": 81,
+      "z_min": 45,
+      "z_max": 81
+    },
+    "centroid": {
+      "x": 96.7532362459547,
+      "y": 67.95145631067962,
+      "z": 58.05339805825243
+    },
+    "voxel_count": 1236
+  },
+  {
+    "id": 38,
+    "name": "Cingulum (hippocampus) L",
+    "parent_structure": "Cingulum (hippocampus) L",
+    "structure_name": "Cingulum (hippocampus) L",
+    "group": "Cingulum",
+    "tissue_type": "White Matter",
+    "hemisphere": "Left",
+    "color": {
+      "hex": "#44e5d7",
+      "rgb": {
+        "r": 68,
+        "g": 229,
+        "b": 215
+      }
+    },
+    "bounding_box": {
+      "x_min": 76,
+      "x_max": 110,
+      "y_min": 98,
+      "y_max": 117,
+      "z_min": 45,
+      "z_max": 81
+    },
+    "centroid": {
+      "x": 93.97056277056276,
+      "y": 109.64588744588744,
+      "z": 59.29177489177489
+    },
+    "voxel_count": 1155
+  },
+  {
+    "id": 39,
+    "name": "Cingulum (hippocampus) R",
+    "parent_structure": "Cingulum (hippocampus) R",
+    "structure_name": "Cingulum (hippocampus) R",
+    "group": "Cingulum",
+    "tissue_type": "White Matter",
+    "hemisphere": "Right",
+    "color": {
+      "hex": "#e5a844",
+      "rgb": {
+        "r": 229,
+        "g": 168,
+        "b": 68
+      }
+    },
+    "bounding_box": {
+      "x_min": 91,
+      "x_max": 120,
+      "y_min": 54,
+      "y_max": 70,
+      "z_min": 53,
+      "z_max": 81
+    },
+    "centroid": {
+      "x": 102.03202846975088,
+      "y": 60.92170818505338,
+      "z": 65.78113879003558
+    },
+    "voxel_count": 1124
+  },
+  {
+    "id": 40,
+    "name": "Fornix (cres)/Stria terminalis L",
+    "parent_structure": "Fornix (cres)/Stria terminalis L",
+    "structure_name": "Fornix (cres)/Stria terminalis L",
+    "group": "Fornix",
+    "tissue_type": "White Matter",
+    "hemisphere": "Left",
+    "color": {
+      "hex": "#7944e5",
+      "rgb": {
+        "r": 121,
+        "g": 68,
+        "b": 229
+      }
+    },
+    "bounding_box": {
+      "x_min": 91,
+      "x_max": 120,
+      "y_min": 110,
+      "y_max": 125,
+      "z_min": 53,
+      "z_max": 81
+    },
+    "centroid": {
+      "x": 102.01955555555556,
+      "y": 118.104,
+      "z": 65.76444444444445
+    },
+    "voxel_count": 1125
+  },
+  {
+    "id": 41,
+    "name": "Fornix (cres)/Stria terminalis R",
+    "parent_structure": "Fornix (cres)/Stria terminalis R",
+    "structure_name": "Fornix (cres)/Stria terminalis R",
+    "group": "Fornix",
+    "tissue_type": "White Matter",
+    "hemisphere": "Right",
+    "color": {
+      "hex": "#44e54a",
+      "rgb": {
+        "r": 68,
+        "g": 229,
+        "b": 74
+      }
+    },
+    "bounding_box": {
+      "x_min": 66,
+      "x_max": 137,
+      "y_min": 42,
+      "y_max": 63,
+      "z_min": 74,
+      "z_max": 113
+    },
+    "centroid": {
+      "x": 100.40336007265022,
+      "y": 53.56561222945361,
+      "z": 97.92810655365521
+    },
+    "voxel_count": 6607
+  },
+  {
+    "id": 42,
+    "name": "Superior longitudinal fasciculus L",
+    "parent_structure": "Superior longitudinal fasciculus L",
+    "structure_name": "Superior longitudinal fasciculus L",
+    "group": "Superior Longitudinal Fasciculus",
+    "tissue_type": "White Matter",
+    "hemisphere": "Left",
+    "color": {
+      "hex": "#e5446d",
+      "rgb": {
+        "r": 229,
+        "g": 68,
+        "b": 109
+      }
+    },
+    "bounding_box": {
+      "x_min": 66,
+      "x_max": 137,
+      "y_min": 116,
+      "y_max": 137,
+      "z_min": 74,
+      "z_max": 113
+    },
+    "centroid": {
+      "x": 100.40242240726722,
+      "y": 125.43573050719152,
+      "z": 97.92657077971234
+    },
+    "voxel_count": 6605
+  },
+  {
+    "id": 43,
+    "name": "Superior longitudinal fasciculus R",
+    "parent_structure": "Superior longitudinal fasciculus R",
+    "structure_name": "Superior longitudinal fasciculus R",
+    "group": "Superior Longitudinal Fasciculus",
+    "tissue_type": "White Matter",
+    "hemisphere": "Right",
+    "color": {
+      "hex": "#449ce5",
+      "rgb": {
+        "r": 68,
+        "g": 156,
+        "b": 229
+      }
+    },
+    "bounding_box": {
+      "x_min": 115,
+      "x_max": 143,
+      "y_min": 67,
+      "y_max": 72,
+      "z_min": 91,
+      "z_max": 96
+    },
+    "centroid": {
+      "x": 128.0216962524655,
+      "y": 68.77514792899409,
+      "z": 93.12228796844181
+    },
+    "voxel_count": 507
+  },
+  {
+    "id": 44,
+    "name": "Superior fronto-occipital fasciculus L",
+    "parent_structure": "Superior fronto-occipital fasciculus L",
+    "structure_name": "Superior fronto-occipital fasciculus L",
+    "group": "Superior Fronto-Occipital Fasciculus",
+    "tissue_type": "White Matter",
+    "hemisphere": "Left",
+    "color": {
+      "hex": "#cbe544",
+      "rgb": {
+        "r": 203,
+        "g": 229,
+        "b": 68
+      }
+    },
+    "bounding_box": {
+      "x_min": 115,
+      "x_max": 143,
+      "y_min": 107,
+      "y_max": 112,
+      "z_min": 91,
+      "z_max": 96
+    },
+    "centroid": {
+      "x": 128.0216962524655,
+      "y": 110.22485207100591,
+      "z": 93.12228796844181
+    },
+    "voxel_count": 507
+  },
+  {
+    "id": 45,
+    "name": "Superior fronto-occipital fasciculus R",
+    "parent_structure": "Superior fronto-occipital fasciculus R",
+    "structure_name": "Superior fronto-occipital fasciculus R",
+    "group": "Superior Fronto-Occipital Fasciculus",
+    "tissue_type": "White Matter",
+    "hemisphere": "Right",
+    "color": {
+      "hex": "#d044e5",
+      "rgb": {
+        "r": 208,
+        "g": 68,
+        "b": 229
+      }
+    },
+    "bounding_box": {
+      "x_min": 122,
+      "x_max": 133,
+      "y_min": 52,
+      "y_max": 60,
+      "z_min": 51,
+      "z_max": 60
+    },
+    "centroid": {
+      "x": 127.15526315789474,
+      "y": 56.0,
+      "z": 56.20789473684211
+    },
+    "voxel_count": 380
+  },
+  {
+    "id": 46,
+    "name": "Uncinate fasciculus L",
+    "parent_structure": "Uncinate fasciculus L",
+    "structure_name": "Uncinate fasciculus L",
+    "group": "Uncinate Fasciculus",
+    "tissue_type": "White Matter",
+    "hemisphere": "Left",
+    "color": {
+      "hex": "#44e5a1",
+      "rgb": {
+        "r": 68,
+        "g": 229,
+        "b": 161
+      }
+    },
+    "bounding_box": {
+      "x_min": 120,
+      "x_max": 130,
+      "y_min": 119,
+      "y_max": 127,
+      "z_min": 51,
+      "z_max": 60
+    },
+    "centroid": {
+      "x": 124.88563829787235,
+      "y": 123.5,
+      "z": 56.077127659574465
+    },
+    "voxel_count": 376
+  },
+  {
+    "id": 47,
+    "name": "Uncinate fasciculus R",
+    "parent_structure": "Uncinate fasciculus R",
+    "structure_name": "Uncinate fasciculus R",
+    "group": "Uncinate Fasciculus",
+    "tissue_type": "White Matter",
+    "hemisphere": "Right",
+    "color": {
+      "hex": "#e57244",
+      "rgb": {
+        "r": 229,
+        "g": 114,
+        "b": 68
+      }
+    },
+    "bounding_box": {
+      "x_min": 74,
+      "x_max": 91,
+      "y_min": 57,
+      "y_max": 67,
+      "z_min": 79,
+      "z_max": 94
+    },
+    "centroid": {
+      "x": 81.34060402684564,
+      "y": 60.493288590604024,
+      "z": 86.4261744966443
+    },
+    "voxel_count": 596
+  },
+  {
+    "id": 48,
+    "name": "Tapetum",
+    "parent_structure": "Tapetum",
+    "structure_name": "Tapetum",
+    "group": "Tapetum",
+    "tissue_type": "White Matter",
+    "hemisphere": "Center",
+    "color": {
+      "hex": "#4445e5",
+      "rgb": {
+        "r": 68,
+        "g": 69,
+        "b": 229
+      }
+    },
+    "bounding_box": {
+      "x_min": 72,
+      "x_max": 87,
+      "y_min": 112,
+      "y_max": 121,
+      "z_min": 79,
+      "z_max": 94
+    },
+    "centroid": {
+      "x": 79.29,
+      "y": 117.04,
+      "z": 86.36333333333333
+    },
+    "voxel_count": 600
+  }
+]

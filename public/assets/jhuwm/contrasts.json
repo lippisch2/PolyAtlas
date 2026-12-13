@@ -1,0 +1,10 @@
+{
+  "fa": {
+    "path": "assets/jhuwm/fa_quantized.npz",
+    "description": "Fractional Anisotropy (FA)"
+  },
+  "md": {
+    "path": "assets/jhuwm/md_quantized.npz",
+    "description": "Mean Diffusivity (MD)"
+  }
+}
