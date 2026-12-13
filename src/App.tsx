@@ -338,20 +338,17 @@ function App() {
             gap: 10,
           }}
         >
-          <div
+          <img
+            src="/logo.png"
+            alt="PolyAtlas"
             style={{
               width: 30,
               height: 30,
               borderRadius: 8,
-              background: 'linear-gradient(135deg, #38BDF8, #2563EB)',
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              boxShadow: '0 2px 8px rgba(56,189,248,0.35)',
+              objectFit: 'contain',
+              WebkitDragBehavior: 'none',
             }}
-          >
-            <span style={{ fontSize: 16, color: '#0B0E14', fontWeight: 800, lineHeight: 1 }}>P</span>
-          </div>
+          />
           <div>
             <h1
               style={{
