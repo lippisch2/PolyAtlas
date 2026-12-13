@@ -1,6 +1,7 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Label } from '../types';
 import { loadNpz, NpyArray, voxelIndex, computeStrides } from '../utils/npzLoader';
+import { loadWebPVolume, WebPVolume } from '../utils/webpLoader';
 import { Lang, t, PLANE_LABELS } from '../utils/translations';
 
 type Plane = 'axial' | 'coronal' | 'sagittal';
@@ -788,15 +789,21 @@ const SliceCanvas: React.FC<SliceCanvasProps> = ({
 
     (async () => {
       try {
-        const mriMap = await loadNpz(dataUrl);
-        const first = mriMap.values().next().value as NpyArray | undefined;
-        if (!first) throw new Error('No array inside NPZ');
+        const isWebP = dataUrl.endsWith('metadata.json');
+        let first: NpyArray | WebPVolume;
+        if (isWebP) {
+          first = await loadWebPVolume(dataUrl);
+        } else {
+          const mriMap = await loadNpz(dataUrl);
+          first = mriMap.values().next().value as NpyArray | undefined;
+          if (!first) throw new Error('No array inside NPZ');
+        }
 
         if (cancelled) return;
         const shape = first.shape;
-        const isRgb = shape.length === 4 && shape[3] === 3;
-        const { lo, hi } = isRgb ? { lo: 0, hi: 255 } : computeWindow(first);
-        mriRef.current = { arr: first, shape, lo, hi, isRgb };
+        const isRgb = 'isRgb' in first ? first.isRgb : (shape.length === 4 && shape[3] === 3);
+        const { lo, hi } = isRgb ? { lo: 0, hi: 255 } : computeWindow(first as NpyArray);
+        mriRef.current = { arr: first as NpyArray, shape, lo, hi, isRgb };
         setStatus('');
         setVolVersion(v => v + 1);
       } catch (e: any) {

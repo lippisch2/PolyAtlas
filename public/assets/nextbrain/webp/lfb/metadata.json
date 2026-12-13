@@ -1,0 +1,18 @@
+{
+  "atlas": "nextbrain",
+  "contrast": "lfb",
+  "dtype": "|u1",
+  "shape": [
+    299,
+    578,
+    393
+  ],
+  "is_rgb": true,
+  "is_uint16": false,
+  "n_slices": 299,
+  "slice_shape": [
+    578,
+    393
+  ],
+  "webp_quality": 80
+}

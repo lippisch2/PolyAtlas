@@ -1,10 +1,12 @@
 {
   "he": {
-    "path": "assets/nextbrain/he_quantized.npz",
-    "description": "H&E histology"
+    "path": "assets/nextbrain/webp/he/metadata.json",
+    "description": "H&E histology",
+    "webp": true
   },
   "lfb": {
-    "path": "assets/nextbrain/lfb_quantized.npz",
-    "description": "LFB myelin histology"
+    "path": "assets/nextbrain/webp/lfb/metadata.json",
+    "description": "LFB myelin histology",
+    "webp": true
   }
 }

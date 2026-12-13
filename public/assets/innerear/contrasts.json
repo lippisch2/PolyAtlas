@@ -1,6 +1,7 @@
 {
   "ct": {
-    "path": "assets/innerear/ct_quantized.npz",
-    "description": "CT"
+    "path": "assets/innerear/webp/ct/metadata.json",
+    "description": "CT",
+    "webp": true
   }
 }

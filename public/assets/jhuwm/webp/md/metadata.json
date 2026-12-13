@@ -1,0 +1,20 @@
+{
+  "atlas": "jhuwm",
+  "contrast": "md",
+  "dtype": "<u2",
+  "shape": [
+    182,
+    218,
+    182
+  ],
+  "is_rgb": false,
+  "is_uint16": true,
+  "n_slices": 182,
+  "slice_shape": [
+    218,
+    182
+  ],
+  "webp_quality": 80,
+  "vmin": 0.0,
+  "vmax": 65535.0
+}

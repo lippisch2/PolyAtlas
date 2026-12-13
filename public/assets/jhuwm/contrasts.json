@@ -1,10 +1,12 @@
 {
   "fa": {
-    "path": "assets/jhuwm/fa_quantized.npz",
-    "description": "Fractional Anisotropy (FA)"
+    "path": "assets/jhuwm/webp/fa/metadata.json",
+    "description": "Fractional Anisotropy (FA)",
+    "webp": true
   },
   "md": {
-    "path": "assets/jhuwm/md_quantized.npz",
-    "description": "Mean Diffusivity (MD)"
+    "path": "assets/jhuwm/webp/md/metadata.json",
+    "description": "Mean Diffusivity (MD)",
+    "webp": true
   }
 }

@@ -1,0 +1,20 @@
+{
+  "atlas": "holiatlas",
+  "contrast": "t1",
+  "dtype": "<u2",
+  "shape": [
+    362,
+    434,
+    362
+  ],
+  "is_rgb": false,
+  "is_uint16": true,
+  "n_slices": 362,
+  "slice_shape": [
+    434,
+    362
+  ],
+  "webp_quality": 80,
+  "vmin": 0.0,
+  "vmax": 65535.0
+}

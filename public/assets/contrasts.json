@@ -1,10 +1,12 @@
 {
   "t1": {
-    "path": "assets/holiatlas/t1_quantized.npz",
-    "description": "Normalized T1-weighted average"
+    "path": "assets/holiatlas/webp/t1/metadata.json",
+    "description": "Normalized T1-weighted average",
+    "webp": true
   },
   "t2": {
-    "path": "assets/holiatlas/t2_quantized.npz",
-    "description": "Normalized T2-weighted average"
+    "path": "assets/holiatlas/webp/t2/metadata.json",
+    "description": "Normalized T2-weighted average",
+    "webp": true
   }
 }
