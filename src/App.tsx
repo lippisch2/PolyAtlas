@@ -320,7 +320,7 @@ function App() {
         <div style={{ padding: '24px', background: '#131822', borderRadius: 10, border: '1px solid #2A3346' }}>
           {loadError ? (
             <>
-              <div style={{ width: 32, height: 32, borderRadius: 50%, background: '#EA580C', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: 16 }}>
+              <div style={{ width: 32, height: 32, borderRadius: 50, background: '#EA580C', display: 'flex', alignItems: 'center', justifyContent: 'center', marginBottom: 16 }}>
                 <span style={{ color: '#fff', fontSize: 16, fontWeight: 800, lineHeight: 1 }}>!</span>
               </div>
               <h2 style={{ color: '#FCA5A5', marginBottom: 8, fontSize: 16, fontWeight: 600 }}>{t('loading', lang)}</h2>
