@@ -789,7 +789,7 @@ const SliceCanvas: React.FC<SliceCanvasProps> = ({
 
     (async () => {
       try {
-        const isWebP = dataUrl.endsWith('metadata.json');
+        const isWebP = dataUrl.includes('metadata.json');
         let first: NpyArray | WebPVolume;
         if (isWebP) {
           first = await loadWebPVolume(dataUrl);

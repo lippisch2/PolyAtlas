@@ -81,7 +81,7 @@ export async function loadWebPVolume(
   const xDim = shape[2];
   const hasRgb = is_rgb && shape.length === 4 && shape[3] === 3;
 
-  const baseDir = metadataUrl.replace(/\/metadata\.json$/, '');
+  const baseDir = metadataUrl.split('?')[0].replace(/\/metadata\.json$/, '');
 
   // Allocate output array
   let data: Uint8Array | Uint16Array;
