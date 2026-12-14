@@ -1,7 +1,7 @@
 [
   {
     "id": 0,
-    "name": "Inconnu",
+    "name": "Unknown",
     "color": {
       "hex": "#000000",
       "rgb": {
@@ -32,7 +32,7 @@
   },
   {
     "id": 7,
-    "name": "substance blanche du cerveau antérieur",
+    "name": "Substance blanche du prosencéphale",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -63,7 +63,7 @@
   },
   {
     "id": 48,
-    "name": "tête du caudé",
+    "name": "Tête du noyau caudé",
     "color": {
       "hex": "#91a06e",
       "rgb": {
@@ -94,7 +94,7 @@
   },
   {
     "id": 50,
-    "name": "corne antérieure du ventricule latérale",
+    "name": "Corne antérieure du ventricule latéral",
     "color": {
       "hex": "#231f20",
       "rgb": {
@@ -125,7 +125,7 @@
   },
   {
     "id": 68,
-    "name": "cloison pellucide",
+    "name": "Septum pellucidum",
     "color": {
       "hex": "#6d6e70",
       "rgb": {
@@ -156,7 +156,7 @@
   },
   {
     "id": 79,
-    "name": "putamen",
+    "name": "Putamen",
     "color": {
       "hex": "#a8b485",
       "rgb": {
@@ -187,7 +187,7 @@
   },
   {
     "id": 99,
-    "name": "noyau olfactif antérieur",
+    "name": "Noyau olfactif antérieur",
     "color": {
       "hex": "#aa9dc6",
       "rgb": {
@@ -218,7 +218,7 @@
   },
   {
     "id": 100,
-    "name": "tubercule olfactif",
+    "name": "Tubercule olfactif",
     "color": {
       "hex": "#9988bb",
       "rgb": {
@@ -249,7 +249,7 @@
   },
   {
     "id": 101,
-    "name": "noyau du noyau accumbens",
+    "name": "Cœur du noyau accumbens",
     "color": {
       "hex": "#91a06e",
       "rgb": {
@@ -280,7 +280,7 @@
   },
   {
     "id": 102,
-    "name": "claustrum",
+    "name": "Claustrum",
     "color": {
       "hex": "#aadbce",
       "rgb": {
@@ -311,7 +311,7 @@
   },
   {
     "id": 103,
-    "name": "noyau septal médial",
+    "name": "Noyau septal médial",
     "color": {
       "hex": "#c3c286",
       "rgb": {
@@ -342,7 +342,7 @@
   },
   {
     "id": 108,
-    "name": "noyau basal de Meynert",
+    "name": "Noyau basal de Meynert",
     "color": {
       "hex": "#8f8e42",
       "rgb": {
@@ -373,7 +373,7 @@
   },
   {
     "id": 111,
-    "name": "bande diagonale",
+    "name": "Bande diagonale",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -404,7 +404,7 @@
   },
   {
     "id": 113,
-    "name": "strie olfactif latérale",
+    "name": "Strie olfactive latérale",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -435,7 +435,7 @@
   },
   {
     "id": 114,
-    "name": "nerf optique",
+    "name": "Nerf optique",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -466,7 +466,7 @@
   },
   {
     "id": 117,
-    "name": "lit du noyau de la strie terminale",
+    "name": "Noyau du lit de la strie terminale",
     "color": {
       "hex": "#a9d7ae",
       "rgb": {
@@ -497,7 +497,7 @@
   },
   {
     "id": 118,
-    "name": "corps du caudé",
+    "name": "Corps du noyau caudé",
     "color": {
       "hex": "#99a677",
       "rgb": {
@@ -528,7 +528,7 @@
   },
   {
     "id": 119,
-    "name": "segment externe du globus pallidus",
+    "name": "Segment externe du globus pallidus",
     "color": {
       "hex": "#d7e0bf",
       "rgb": {
@@ -559,7 +559,7 @@
   },
   {
     "id": 120,
-    "name": "pallidus ventral",
+    "name": "Pallidum ventral",
     "color": {
       "hex": "#c1cea7",
       "rgb": {
@@ -590,7 +590,7 @@
   },
   {
     "id": 125,
-    "name": "zone olfactif latérale",
+    "name": "Aire olfactive latérale",
     "color": {
       "hex": "#8a7ab1",
       "rgb": {
@@ -621,7 +621,7 @@
   },
   {
     "id": 128,
-    "name": "substance innominée",
+    "name": "Substance innominée",
     "color": {
       "hex": "#caca92",
       "rgb": {
@@ -652,7 +652,7 @@
   },
   {
     "id": 130,
-    "name": "commissure antérieure",
+    "name": "Commissure antérieure",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -683,7 +683,7 @@
   },
   {
     "id": 147,
-    "name": "région préoptique du thalamus",
+    "name": "Région préoptique de l'hypothalamus",
     "color": {
       "hex": "#dbabc8",
       "rgb": {
@@ -714,7 +714,7 @@
   },
   {
     "id": 149,
-    "name": "zone préoptique latérale",
+    "name": "Aire préoptique latérale",
     "color": {
       "hex": "#dbabc8",
       "rgb": {
@@ -745,7 +745,7 @@
   },
   {
     "id": 150,
-    "name": "noyau préoptique médian",
+    "name": "Noyau préoptique médian",
     "color": {
       "hex": "#c178a2",
       "rgb": {
@@ -776,7 +776,7 @@
   },
   {
     "id": 157,
-    "name": "layer iii du piriform cortex",
+    "name": "Couche III du cortex piriforme",
     "color": {
       "hex": "#9988bb",
       "rgb": {
@@ -807,7 +807,7 @@
   },
   {
     "id": 160,
-    "name": "suprachiasmatic noyau",
+    "name": "Noyau suprachiasmatique",
     "color": {
       "hex": "#cf97b9",
       "rgb": {
@@ -838,7 +838,7 @@
   },
   {
     "id": 161,
-    "name": "optique chiasm",
+    "name": "Chiasma optique",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -869,7 +869,7 @@
   },
   {
     "id": 174,
-    "name": "temporal claustrum",
+    "name": "Claustrum temporal",
     "color": {
       "hex": "#66c4af",
       "rgb": {
@@ -900,7 +900,7 @@
   },
   {
     "id": 181,
-    "name": "supraoptic région du thalamus",
+    "name": "Région supraoptique de l'hypothalamus",
     "color": {
       "hex": "#cf97b9",
       "rgb": {
@@ -931,7 +931,7 @@
   },
   {
     "id": 184,
-    "name": "strie terminale",
+    "name": "Strie terminale",
     "color": {
       "hex": "#c7c7c7",
       "rgb": {
@@ -962,7 +962,7 @@
   },
   {
     "id": 190,
-    "name": "magnocellular division du reticular noyau",
+    "name": "Division magnocellulaire du noyau réticulaire",
     "color": {
       "hex": "#b067a9",
       "rgb": {
@@ -993,7 +993,7 @@
   },
   {
     "id": 191,
-    "name": "parvocellular division du reticular noyau (perireticular noyau)",
+    "name": "Division parvocellulaire du noyau réticulaire (noyau périréticulaire)",
     "color": {
       "hex": "#bf89bc",
       "rgb": {
@@ -1024,7 +1024,7 @@
   },
   {
     "id": 192,
-    "name": "médial préoptique noyau",
+    "name": "Noyau préoptique médial",
     "color": {
       "hex": "#cf97b9",
       "rgb": {
@@ -1055,7 +1055,7 @@
   },
   {
     "id": 193,
-    "name": "antérieur hypothalamic noyau",
+    "name": "Noyau hypothalamique antérieur",
     "color": {
       "hex": "#cf97b9",
       "rgb": {
@@ -1086,7 +1086,7 @@
   },
   {
     "id": 194,
-    "name": "paraventricular noyau du hypothalamus",
+    "name": "Noyau paraventriculaire de l'hypothalamus",
     "color": {
       "hex": "#a66b8e",
       "rgb": {
@@ -1117,7 +1117,7 @@
   },
   {
     "id": 196,
-    "name": "supraoptic noyau",
+    "name": "Noyau supraoptique",
     "color": {
       "hex": "#7d526f",
       "rgb": {
@@ -1148,7 +1148,7 @@
   },
   {
     "id": 199,
-    "name": "fornix",
+    "name": "Fornix",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -1179,7 +1179,7 @@
   },
   {
     "id": 201,
-    "name": "strie medullaris du thalamus",
+    "name": "Strie médullaire du thalamus",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -1210,7 +1210,7 @@
   },
   {
     "id": 206,
-    "name": "internal segment du globus pallidus",
+    "name": "Segment interne du globus pallidus",
     "color": {
       "hex": "#d0d9b2",
       "rgb": {
@@ -1241,7 +1241,7 @@
   },
   {
     "id": 207,
-    "name": "periventricular noyau supraoptic portion",
+    "name": "Noyau périventriculaire - portion supraoptique",
     "color": {
       "hex": "#dbabc8",
       "rgb": {
@@ -1272,7 +1272,7 @@
   },
   {
     "id": 208,
-    "name": "optique tract",
+    "name": "Tractus optique",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -1303,7 +1303,7 @@
   },
   {
     "id": 209,
-    "name": "supraoptic dicussation",
+    "name": "Décussation supraoptique",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -1334,7 +1334,7 @@
   },
   {
     "id": 214,
-    "name": "amygdaloid complex",
+    "name": "Complexe amygdaloïde",
     "color": {
       "hex": "#c9e2b1",
       "rgb": {
@@ -1365,7 +1365,7 @@
   },
   {
     "id": 215,
-    "name": "antérieur amygdaloid zone",
+    "name": "Aire amygdaloïde antérieure",
     "color": {
       "hex": "#c0dd9d",
       "rgb": {
@@ -1396,7 +1396,7 @@
   },
   {
     "id": 216,
-    "name": "basolateral noyau (basal noyau)",
+    "name": "Noyau basolatéral (noyau basal)",
     "color": {
       "hex": "#89ba46",
       "rgb": {
@@ -1427,7 +1427,7 @@
   },
   {
     "id": 217,
-    "name": "ventral division du basomedial noyau",
+    "name": "Division ventrale du noyau basomédial",
     "color": {
       "hex": "#89ba46",
       "rgb": {
@@ -1458,7 +1458,7 @@
   },
   {
     "id": 218,
-    "name": "thalamus",
+    "name": "Thalamus",
     "color": {
       "hex": "#e4cce3",
       "rgb": {
@@ -1489,7 +1489,7 @@
   },
   {
     "id": 219,
-    "name": "anterodorsal noyau du thalamus",
+    "name": "Noyau antérodorsal du thalamus",
     "color": {
       "hex": "#b67bb4",
       "rgb": {
@@ -1520,7 +1520,7 @@
   },
   {
     "id": 220,
-    "name": "anteroventral noyau du thalamus",
+    "name": "Noyau antéroventral du thalamus",
     "color": {
       "hex": "#b067a9",
       "rgb": {
@@ -1551,7 +1551,7 @@
   },
   {
     "id": 221,
-    "name": "parataenial noyau du thalamus",
+    "name": "Noyau paraténial du thalamus",
     "color": {
       "hex": "#b67bb4",
       "rgb": {
@@ -1582,7 +1582,7 @@
   },
   {
     "id": 222,
-    "name": "parvocellular division du va",
+    "name": "Division parvocellulaire du noyau ventral antérieur",
     "color": {
       "hex": "#a554a0",
       "rgb": {
@@ -1613,7 +1613,7 @@
   },
   {
     "id": 223,
-    "name": "fasciculosus noyau du thalamus",
+    "name": "Noyau fasciculaire du thalamus",
     "color": {
       "hex": "#b67bb4",
       "rgb": {
@@ -1644,7 +1644,7 @@
   },
   {
     "id": 224,
-    "name": "rhomboid (central) noyau du thalamus",
+    "name": "Noyau rhomboïde (central) du thalamus",
     "color": {
       "hex": "#b67bb4",
       "rgb": {
@@ -1675,7 +1675,7 @@
   },
   {
     "id": 225,
-    "name": "paraventricular noyau",
+    "name": "Noyau paraventriculaire",
     "color": {
       "hex": "#b067a9",
       "rgb": {
@@ -1706,7 +1706,7 @@
   },
   {
     "id": 226,
-    "name": "zona incerta",
+    "name": "Zona incerta",
     "color": {
       "hex": "#b067a9",
       "rgb": {
@@ -1737,7 +1737,7 @@
   },
   {
     "id": 227,
-    "name": "periventricular noyau tuberal portion",
+    "name": "Noyau périventriculaire - portion tubérale",
     "color": {
       "hex": "#ddb5ce",
       "rgb": {
@@ -1768,7 +1768,7 @@
   },
   {
     "id": 228,
-    "name": "juxtaparaventricular latérale hypothalamic zone",
+    "name": "Aire hypothalamique latérale juxtaparaventriculaire",
     "color": {
       "hex": "#cf97b9",
       "rgb": {
@@ -1799,7 +1799,7 @@
   },
   {
     "id": 229,
-    "name": "dorsomedial hypothalamic noyau",
+    "name": "Noyau hypothalamique dorsomédial",
     "color": {
       "hex": "#cf97b9",
       "rgb": {
@@ -1830,7 +1830,7 @@
   },
   {
     "id": 230,
-    "name": "latérale hypothalamic zone tuberal part",
+    "name": "Aire hypothalamique latérale - partie tubérale",
     "color": {
       "hex": "#dbabc8",
       "rgb": {
@@ -1861,7 +1861,7 @@
   },
   {
     "id": 232,
-    "name": "pallidohypothalamic zone",
+    "name": "Aire pallido-hypothalamique",
     "color": {
       "hex": "#cf97b9",
       "rgb": {
@@ -1892,7 +1892,7 @@
   },
   {
     "id": 234,
-    "name": "médial corticohypothalamic tract",
+    "name": "Faisceau cortico-hypothalamique médial",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -1923,7 +1923,7 @@
   },
   {
     "id": 238,
-    "name": "ventral subdivision du coa",
+    "name": "Subdivision ventrale du noyau cortical antérieur",
     "color": {
       "hex": "#89ba46",
       "rgb": {
@@ -1954,7 +1954,7 @@
   },
   {
     "id": 240,
-    "name": "paralaminar noyau",
+    "name": "Noyau paralaminaire",
     "color": {
       "hex": "#92c851",
       "rgb": {
@@ -1985,7 +1985,7 @@
   },
   {
     "id": 242,
-    "name": "amygdalocortical (corticoamygdaloid) transition zone",
+    "name": "Aire de transition amygdalo-corticale (cortico-amygdalienne)",
     "color": {
       "hex": "#e39e67",
       "rgb": {
@@ -2016,7 +2016,7 @@
   },
   {
     "id": 243,
-    "name": "dorsal part du ventromedial hypothalamic noyau",
+    "name": "Partie dorsale du noyau hypothalamique ventromédial",
     "color": {
       "hex": "#c178a2",
       "rgb": {
@@ -2047,7 +2047,7 @@
   },
   {
     "id": 244,
-    "name": "ventral part du ventromedial hypothalamic noyau",
+    "name": "Partie ventrale du noyau hypothalamique ventromédial",
     "color": {
       "hex": "#a66b8e",
       "rgb": {
@@ -2078,7 +2078,7 @@
   },
   {
     "id": 245,
-    "name": "arcuate noyau du hypothalamus",
+    "name": "Noyau arqué de l'hypothalamus",
     "color": {
       "hex": "#c484a9",
       "rgb": {
@@ -2109,7 +2109,7 @@
   },
   {
     "id": 246,
-    "name": "inferior thalamic peduncle",
+    "name": "Pédoncule thalamique inférieur",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -2140,7 +2140,7 @@
   },
   {
     "id": 252,
-    "name": "anteromedial noyau du thalamus",
+    "name": "Noyau antéromédial du thalamus",
     "color": {
       "hex": "#b67bb4",
       "rgb": {
@@ -2171,7 +2171,7 @@
   },
   {
     "id": 253,
-    "name": "reuniens noyau (medioventral noyau) du thalamus",
+    "name": "Noyau reuniens (noyau médioventral) du thalamus",
     "color": {
       "hex": "#95498a",
       "rgb": {
@@ -2202,7 +2202,7 @@
   },
   {
     "id": 254,
-    "name": "reticular noyau du thalamus",
+    "name": "Noyau réticulaire du thalamus",
     "color": {
       "hex": "#a554a0",
       "rgb": {
@@ -2233,7 +2233,7 @@
   },
   {
     "id": 255,
-    "name": "central part du ventromedial hypothalamic noyau",
+    "name": "Partie centrale du noyau hypothalamique ventromédial",
     "color": {
       "hex": "#b57197",
       "rgb": {
@@ -2264,7 +2264,7 @@
   },
   {
     "id": 256,
-    "name": "tuberomammillary noyau",
+    "name": "Noyau tubéromamillaire",
     "color": {
       "hex": "#b57197",
       "rgb": {
@@ -2295,7 +2295,7 @@
   },
   {
     "id": 268,
-    "name": "latérale tuberal nuclei",
+    "name": "Noyaux tubéraux latéraux",
     "color": {
       "hex": "#915e7e",
       "rgb": {
@@ -2326,7 +2326,7 @@
   },
   {
     "id": 274,
-    "name": "ventral médial noyau du thalamus",
+    "name": "Noyau ventral médial du thalamus",
     "color": {
       "hex": "#9e4c94",
       "rgb": {
@@ -2357,7 +2357,7 @@
   },
   {
     "id": 275,
-    "name": "posterior hypothalamic noyau",
+    "name": "Noyau hypothalamique postérieur",
     "color": {
       "hex": "#d692ba",
       "rgb": {
@@ -2388,7 +2388,7 @@
   },
   {
     "id": 276,
-    "name": "mammillothalamic tract",
+    "name": "Faisceau mamillo-thalamique",
     "color": {
       "hex": "#bebebe",
       "rgb": {
@@ -2419,7 +2419,7 @@
   },
   {
     "id": 277,
-    "name": "médial subdivision du central noyau",
+    "name": "Subdivision médiale du noyau central",
     "color": {
       "hex": "#afd58a",
       "rgb": {
@@ -2450,7 +2450,7 @@
   },
   {
     "id": 278,
-    "name": "latérale subdivision du central noyau",
+    "name": "Subdivision latérale du noyau central",
     "color": {
       "hex": "#afd58a",
       "rgb": {
@@ -2481,7 +2481,7 @@
   },
   {
     "id": 279,
-    "name": "rostral subdivision du médial noyau",
+    "name": "Subdivision rostrale du noyau médial",
     "color": {
       "hex": "#9ccc66",
       "rgb": {
@@ -2512,7 +2512,7 @@
   },
   {
     "id": 282,
-    "name": "magnocellular (médial) division du md",
+    "name": "Division magnocellulaire (médiale) du noyau médiodorsal",
     "color": {
       "hex": "#a554a0",
       "rgb": {
@@ -2543,7 +2543,7 @@
   },
   {
     "id": 283,
-    "name": "magnocellular division du va",
+    "name": "Division magnocellulaire du noyau ventral antérieur",
     "color": {
       "hex": "#9e4c94",
       "rgb": {
@@ -2574,7 +2574,7 @@
   },
   {
     "id": 284,
-    "name": "central médial noyau du thalamus",
+    "name": "Noyau central médial du thalamus",
     "color": {
       "hex": "#b67bb4",
       "rgb": {
@@ -2605,7 +2605,7 @@
   },
   {
     "id": 285,
-    "name": "paracentral noyau du thalamus",
+    "name": "Noyau paracentral du thalamus",
     "color": {
       "hex": "#b67bb4",
       "rgb": {
@@ -2636,7 +2636,7 @@
   },
   {
     "id": 286,
-    "name": "intermediodorsal noyau du thalamus",
+    "name": "Noyau intermédiodorsal du thalamus",
     "color": {
       "hex": "#b067a9",
       "rgb": {
@@ -2667,7 +2667,7 @@
   },
   {
     "id": 295,
-    "name": "amygdalostriatal transition zone",
+    "name": "Aire de transition amygdalo-striatale",
     "color": {
       "hex": "#e3a675",
       "rgb": {
@@ -2698,7 +2698,7 @@
   },
   {
     "id": 297,
-    "name": "latérale hypothalamic zone posterior part",
+    "name": "Aire hypothalamique latérale - partie postérieure",
     "color": {
       "hex": "#c484a9",
       "rgb": {
@@ -2729,7 +2729,7 @@
   },
   {
     "id": 298,
-    "name": "mammillary peduncle",
+    "name": "Pédoncule mamillaire",
     "color": {
       "hex": "#6e6e6e",
       "rgb": {
@@ -2760,7 +2760,7 @@
   },
   {
     "id": 301,
-    "name": "amygdalohippocampal zone",
+    "name": "Aire amygdalo-hippocampique",
     "color": {
       "hex": "#89ba46",
       "rgb": {
@@ -2791,7 +2791,7 @@
   },
   {
     "id": 303,
-    "name": "central dorsal noyau du thalamus",
+    "name": "Noyau central dorsal du thalamus",
     "color": {
       "hex": "#b67bb4",
       "rgb": {
@@ -2822,7 +2822,7 @@
   },
   {
     "id": 304,
-    "name": "supramammillary noyau",
+    "name": "Noyau supramamillaire",
     "color": {
       "hex": "#a66b8e",
       "rgb": {
@@ -2853,7 +2853,7 @@
   },
   {
     "id": 305,
-    "name": "latérale part du médial mammillary noyau",
+    "name": "Partie latérale du noyau mamillaire médial",
     "color": {
       "hex": "#9c6a86",
       "rgb": {
@@ -2884,7 +2884,7 @@
   },
   {
     "id": 306,
-    "name": "médial part du médial mammillary noyau",
+    "name": "Partie médiale du noyau mamillaire médial",
     "color": {
       "hex": "#b57197",
       "rgb": {
@@ -2915,7 +2915,7 @@
   },
   {
     "id": 307,
-    "name": "basal division du médial mammillary noyau",
+    "name": "Division basale du noyau mamillaire médial",
     "color": {
       "hex": "#a05a82",
       "rgb": {
@@ -2946,7 +2946,7 @@
   },
   {
     "id": 308,
-    "name": "latérale mammillary noyau",
+    "name": "Noyau mamillaire latéral",
     "color": {
       "hex": "#9d6585",
       "rgb": {
@@ -2977,7 +2977,7 @@
   },
   {
     "id": 309,
-    "name": "lenticular fasciculus",
+    "name": "Faisceau lenticulaire",
     "color": {
       "hex": "#878787",
       "rgb": {
@@ -3008,7 +3008,7 @@
   },
   {
     "id": 310,
-    "name": "substantia nigra reticular part",
+    "name": "Substance noire - partie réticulée",
     "color": {
       "hex": "#6ca9bf",
       "rgb": {
@@ -3039,7 +3039,7 @@
   },
   {
     "id": 312,
-    "name": "central part du médial division du md",
+    "name": "Partie centrale de la division médiale du noyau médiodorsal",
     "color": {
       "hex": "#9f4d95",
       "rgb": {
@@ -3070,7 +3070,7 @@
   },
   {
     "id": 313,
-    "name": "parvocellular (central) division du md",
+    "name": "Division parvocellulaire (centrale) du noyau médiodorsal",
     "color": {
       "hex": "#b067a9",
       "rgb": {
@@ -3101,7 +3101,7 @@
   },
   {
     "id": 314,
-    "name": "rostral division du vl",
+    "name": "Division rostrale du noyau ventral latéral",
     "color": {
       "hex": "#b067a9",
       "rgb": {
@@ -3132,7 +3132,7 @@
   },
   {
     "id": 315,
-    "name": "médial portion du sth",
+    "name": "Portion médiale du noyau subthalamique",
     "color": {
       "hex": "#a78db4",
       "rgb": {
@@ -3163,7 +3163,7 @@
   },
   {
     "id": 316,
-    "name": "laterodorsal portion du sth",
+    "name": "Portion latérodorsale du noyau subthalamique",
     "color": {
       "hex": "#9881a5",
       "rgb": {
@@ -3194,7 +3194,7 @@
   },
   {
     "id": 320,
-    "name": "amygdalohippocampal transition zone",
+    "name": "Aire de transition amygdalo-hippocampique",
     "color": {
       "hex": "#e7b080",
       "rgb": {
@@ -3225,7 +3225,7 @@
   },
   {
     "id": 321,
-    "name": "lateroventral portion du sth",
+    "name": "Portion latéroventrale du noyau subthalamique",
     "color": {
       "hex": "#8a7595",
       "rgb": {
@@ -3256,7 +3256,7 @@
   },
   {
     "id": 322,
-    "name": "thalamic fasciculus",
+    "name": "Faisceau thalamique",
     "color": {
       "hex": "#aaaaaa",
       "rgb": {
@@ -3287,7 +3287,7 @@
   },
   {
     "id": 326,
-    "name": "uncal subiculum",
+    "name": "Subiculum uncal",
     "color": {
       "hex": "#9988bb",
       "rgb": {
@@ -3318,7 +3318,7 @@
   },
   {
     "id": 339,
-    "name": "stratum lacunosum-moleculare du uncal ca1",
+    "name": "Stratum lacunosum-moleculare de CA1 uncal",
     "color": {
       "hex": "#d1cee2",
       "rgb": {
@@ -3349,7 +3349,7 @@
   },
   {
     "id": 340,
-    "name": "stratum radiatum du uncal ca1",
+    "name": "Stratum radiatum de CA1 uncal",
     "color": {
       "hex": "#e6e6ec",
       "rgb": {
@@ -3380,7 +3380,7 @@
   },
   {
     "id": 341,
-    "name": "stratum pyramidale du uncal ca1",
+    "name": "Stratum pyramidale de CA1 uncal",
     "color": {
       "hex": "#694f8c",
       "rgb": {
@@ -3411,7 +3411,7 @@
   },
   {
     "id": 342,
-    "name": "stratum oriens du uncal ca1",
+    "name": "Stratum oriens de CA1 uncal",
     "color": {
       "hex": "#8a7ab1",
       "rgb": {
@@ -3442,7 +3442,7 @@
   },
   {
     "id": 343,
-    "name": "stratum lacunosum-moleculare du rostral ca1",
+    "name": "Stratum lacunosum-moleculare de CA1 rostral",
     "color": {
       "hex": "#d1cee2",
       "rgb": {
@@ -3473,7 +3473,7 @@
   },
   {
     "id": 344,
-    "name": "stratum radiatum du rostral ca1",
+    "name": "Stratum radiatum de CA1 rostral",
     "color": {
       "hex": "#e6e6ec",
       "rgb": {
@@ -3504,7 +3504,7 @@
   },
   {
     "id": 345,
-    "name": "stratum pyramidale du rostral ca1",
+    "name": "Stratum pyramidale de CA1 rostral",
     "color": {
       "hex": "#694f8c",
       "rgb": {
@@ -3535,7 +3535,7 @@
   },
   {
     "id": 346,
-    "name": "stratum oriens du rostral ca1",
+    "name": "Stratum oriens de CA1 rostral",
     "color": {
       "hex": "#8a7ab1",
       "rgb": {
@@ -3566,7 +3566,7 @@
   },
   {
     "id": 347,
-    "name": "rostral subiculum",
+    "name": "Subiculum rostral",
     "color": {
       "hex": "#9988bb",
       "rgb": {
@@ -3597,7 +3597,7 @@
   },
   {
     "id": 349,
-    "name": "posteroventral putamen",
+    "name": "Putamen postéroventral",
     "color": {
       "hex": "#a8b485",
       "rgb": {
@@ -3628,7 +3628,7 @@
   },
   {
     "id": 350,
-    "name": "dorsal subdivision du vlc",
+    "name": "Subdivision dorsale du noyau ventral latéral caudal",
     "color": {
       "hex": "#b067a9",
       "rgb": {
@@ -3659,7 +3659,7 @@
   },
   {
     "id": 352,
-    "name": "substantia nigra compact part",
+    "name": "Substance noire - partie compacte",
     "color": {
       "hex": "#43808f",
       "rgb": {
@@ -3690,7 +3690,7 @@
   },
   {
     "id": 354,
-    "name": "alveus",
+    "name": "Alvéus",
     "color": {
       "hex": "#cfcfcf",
       "rgb": {
@@ -3721,7 +3721,7 @@
   },
   {
     "id": 364,
-    "name": "molecular layer du uncal dentate gyrus",
+    "name": "Couche moléculaire du gyrus denté uncal",
     "color": {
       "hex": "#e6e6ec",
       "rgb": {
@@ -3752,7 +3752,7 @@
   },
   {
     "id": 365,
-    "name": "granular layer du uncal dentate gyrus",
+    "name": "Couche granulaire du gyrus denté uncal",
     "color": {
       "hex": "#543e74",
       "rgb": {
@@ -3783,7 +3783,7 @@
   },
   {
     "id": 367,
-    "name": "polyform layer du uncal dentate gyrus",
+    "name": "Couche polymorphe du gyrus denté uncal",
     "color": {
       "hex": "#aa9dc6",
       "rgb": {
@@ -3814,7 +3814,7 @@
   },
   {
     "id": 368,
-    "name": "stratum lacunosum-moleculare du uncal ca2",
+    "name": "Stratum lacunosum-moleculare de CA2 uncal",
     "color": {
       "hex": "#d1cee2",
       "rgb": {
@@ -3845,7 +3845,7 @@
   },
   {
     "id": 369,
-    "name": "stratum radiatum du uncal ca2",
+    "name": "Stratum radiatum de CA2 uncal",
     "color": {
       "hex": "#e6e6ec",
       "rgb": {
@@ -3876,7 +3876,7 @@
   },
   {
     "id": 370,
-    "name": "stratum pyramidale du uncal ca2",
+    "name": "Stratum pyramidale de CA2 uncal",
     "color": {
       "hex": "#5d457f",
       "rgb": {
@@ -3907,7 +3907,7 @@
   },
   {
     "id": 371,
-    "name": "stratum oriens du uncal ca2",
+    "name": "Stratum oriens de CA2 uncal",
     "color": {
       "hex": "#8a7ab1",
       "rgb": {
@@ -3938,7 +3938,7 @@
   },
   {
     "id": 372,
-    "name": "stratum lacunosum-moleculare du uncal ca3",
+    "name": "Stratum lacunosum-moleculare de CA3 uncal",
     "color": {
       "hex": "#d1cee2",
       "rgb": {
@@ -3969,7 +3969,7 @@
   },
   {
     "id": 373,
-    "name": "stratum lucidum du uncal ca3",
+    "name": "Stratum lucidum de CA3 uncal",
     "color": {
       "hex": "#e6e6ec",
       "rgb": {
@@ -4000,7 +4000,7 @@
   },
   {
     "id": 374,
-    "name": "stratum pyramidale du uncal ca3",
+    "name": "Stratum pyramidale de CA3 uncal",
     "color": {
       "hex": "#614884",
       "rgb": {
@@ -4031,7 +4031,7 @@
   },
   {
     "id": 375,
-    "name": "stratum oriens du uncal ca3",
+    "name": "Stratum oriens de CA3 uncal",
     "color": {
       "hex": "#8a7ab1",
       "rgb": {
@@ -4062,7 +4062,7 @@
   },
   {
     "id": 377,
-    "name": "latérale noyau",
+    "name": "Noyau latéral",
     "color": {
       "hex": "#a6d17a",
       "rgb": {
@@ -4093,7 +4093,7 @@
   },
   {
     "id": 378,
-    "name": "latérale dorsal noyau du thalamus",
+    "name": "Noyau latéral dorsal du thalamus",
     "color": {
       "hex": "#b67bb4",
       "rgb": {
@@ -4124,7 +4124,7 @@
   },
   {
     "id": 379,
-    "name": "densocelllular (paralamellar) division du md",
+    "name": "Division densocellulaire (paralamellaire) du noyau médiodorsal",
     "color": {
       "hex": "#b067a9",
       "rgb": {
@@ -4155,7 +4155,7 @@
   },
   {
     "id": 380,
-    "name": "multiform (latérale) division du md",
+    "name": "Division multiforme (latérale) du noyau médiodorsal",
     "color": {
       "hex": "#b067a9",
       "rgb": {
@@ -4186,7 +4186,7 @@
   },
   {
     "id": 381,
-    "name": "ventral subdivision du vlc",
+    "name": "Subdivision ventrale du noyau ventral latéral caudal",
     "color": {
       "hex": "#b67bb4",
       "rgb": {
@@ -4217,7 +4217,7 @@
   },
   {
     "id": 382,
-    "name": "médial subdivision du vlc (zone x)",
+    "name": "Subdivision médiale du noyau ventral latéral caudal (aire X)",
     "color": {
       "hex": "#bf89bc",
       "rgb": {
@@ -4248,7 +4248,7 @@
   },
   {
     "id": 384,
-    "name": "midbrain (mesencephalon)",
+    "name": "Mésencéphale",
     "color": {
       "hex": "#afd0dd",
       "rgb": {
@@ -4279,7 +4279,7 @@
   },
   {
     "id": 385,
-    "name": "red noyau",
+    "name": "Noyau rouge",
     "color": {
       "hex": "#6ca9bf",
       "rgb": {
@@ -4310,7 +4310,7 @@
   },
   {
     "id": 386,
-    "name": "root du oculomotor nerf",
+    "name": "Racine du nerf oculomoteur",
     "color": {
       "hex": "#d0d0d1",
       "rgb": {
@@ -4341,7 +4341,7 @@
   },
   {
     "id": 393,
-    "name": "tail du caudé",
+    "name": "Queue du noyau caudé",
     "color": {
       "hex": "#91a06e",
       "rgb": {
@@ -4372,7 +4372,7 @@
   },
   {
     "id": 394,
-    "name": "rostral division du ventral posterior latérale noyau",
+    "name": "Division rostrale du noyau ventral postéro-latéral",
     "color": {
       "hex": "#9e4c94",
       "rgb": {
@@ -4403,7 +4403,7 @@
   },
   {
     "id": 395,
-    "name": "parvocellular division du vpm",
+    "name": "Division parvocellulaire du noyau ventral postéro-médial",
     "color": {
       "hex": "#8c4685",
       "rgb": {
@@ -4434,7 +4434,7 @@
   },
   {
     "id": 396,
-    "name": "latérale division du centromedian noyau du thalamus",
+    "name": "Division latérale du noyau centromédian du thalamus",
     "color": {
       "hex": "#b67bb4",
       "rgb": {
@@ -4465,7 +4465,7 @@
   },
   {
     "id": 397,
-    "name": "médial division du centromedian noyau du thalamus",
+    "name": "Division médiale du noyau centromédian du thalamus",
     "color": {
       "hex": "#bf89bc",
       "rgb": {
@@ -4496,7 +4496,7 @@
   },
   {
     "id": 398,
-    "name": "parafascicular noyau du thalamus",
+    "name": "Noyau parafasciculaire du thalamus",
     "color": {
       "hex": "#b067a9",
       "rgb": {
@@ -4527,7 +4527,7 @@
   },
   {
     "id": 399,
-    "name": "periventricular zone du thalamus",
+    "name": "Aire périventriculaire du thalamus",
     "color": {
       "hex": "#b067a9",
       "rgb": {
@@ -4558,7 +4558,7 @@
   },
   {
     "id": 400,
-    "name": "noyau du the field du forel",
+    "name": "Noyau du champ de Forel",
     "color": {
       "hex": "#b67bb4",
       "rgb": {
@@ -4589,7 +4589,7 @@
   },
   {
     "id": 401,
-    "name": "parabrachial pigmented noyau",
+    "name": "Noyau pigmenté parabrachial",
     "color": {
       "hex": "#56a1bb",
       "rgb": {
@@ -4620,7 +4620,7 @@
   },
   {
     "id": 403,
-    "name": "cerebellothalamic tract",
+    "name": "Faisceau cérébello-thalamique",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -4651,7 +4651,7 @@
   },
   {
     "id": 404,
-    "name": "molecular layer du rostral dentate gyrus",
+    "name": "Couche moléculaire du gyrus denté rostral",
     "color": {
       "hex": "#e6e6ec",
       "rgb": {
@@ -4682,7 +4682,7 @@
   },
   {
     "id": 405,
-    "name": "granular layer du rostral dentate gyrus",
+    "name": "Couche granulaire du gyrus denté rostral",
     "color": {
       "hex": "#543e74",
       "rgb": {
@@ -4713,7 +4713,7 @@
   },
   {
     "id": 407,
-    "name": "polyform layer du rostral dentate gyrus",
+    "name": "Couche polymorphe du gyrus denté rostral",
     "color": {
       "hex": "#aa9dc6",
       "rgb": {
@@ -4744,7 +4744,7 @@
   },
   {
     "id": 408,
-    "name": "stratum lacunosum-moleculare du rostral ca2",
+    "name": "Stratum lacunosum-moleculare de CA2 rostral",
     "color": {
       "hex": "#d1cee2",
       "rgb": {
@@ -4775,7 +4775,7 @@
   },
   {
     "id": 409,
-    "name": "stratum radiatum du rostral ca2",
+    "name": "Stratum radiatum de CA2 rostral",
     "color": {
       "hex": "#e6e6ec",
       "rgb": {
@@ -4806,7 +4806,7 @@
   },
   {
     "id": 410,
-    "name": "stratum pyramidale du rostral ca2",
+    "name": "Stratum pyramidale de CA2 rostral",
     "color": {
       "hex": "#5d457f",
       "rgb": {
@@ -4837,7 +4837,7 @@
   },
   {
     "id": 411,
-    "name": "stratum oriens du rostral ca2",
+    "name": "Stratum oriens de CA2 rostral",
     "color": {
       "hex": "#8a7ab1",
       "rgb": {
@@ -4868,7 +4868,7 @@
   },
   {
     "id": 412,
-    "name": "fasciculus retroflexus (habenuno-interpeduncular tract)",
+    "name": "Faisceau rétroflexe (faisceau habénulo-interpédonculaire)",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -4899,7 +4899,7 @@
   },
   {
     "id": 414,
-    "name": "pontine noyau",
+    "name": "Noyau pontique",
     "color": {
       "hex": "#6586bf",
       "rgb": {
@@ -4930,7 +4930,7 @@
   },
   {
     "id": 415,
-    "name": "pontocerebellar tract",
+    "name": "Faisceau ponto-cérébelleux",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -4961,7 +4961,7 @@
   },
   {
     "id": 418,
-    "name": "stratum lacunosum-moleculare du rostral ca3",
+    "name": "Stratum lacunosum-moleculare de CA3 rostral",
     "color": {
       "hex": "#d1cee2",
       "rgb": {
@@ -4992,7 +4992,7 @@
   },
   {
     "id": 419,
-    "name": "stratum lucidum du rostral ca3",
+    "name": "Stratum lucidum de CA3 rostral",
     "color": {
       "hex": "#e6e6ec",
       "rgb": {
@@ -5023,7 +5023,7 @@
   },
   {
     "id": 420,
-    "name": "stratum pyramidale du rostral ca3",
+    "name": "Stratum pyramidale de CA3 rostral",
     "color": {
       "hex": "#614884",
       "rgb": {
@@ -5054,7 +5054,7 @@
   },
   {
     "id": 421,
-    "name": "stratum oriens du rostral ca3",
+    "name": "Stratum oriens de CA3 rostral",
     "color": {
       "hex": "#8a7ab1",
       "rgb": {
@@ -5085,7 +5085,7 @@
   },
   {
     "id": 422,
-    "name": "pyramidal cells du uncal ca4",
+    "name": "Cellules pyramidales de CA4 uncal",
     "color": {
       "hex": "#725398",
       "rgb": {
@@ -5116,7 +5116,7 @@
   },
   {
     "id": 423,
-    "name": "ventral posterior médial noyau",
+    "name": "Noyau ventral postéro-médial",
     "color": {
       "hex": "#9e4c94",
       "rgb": {
@@ -5147,7 +5147,7 @@
   },
   {
     "id": 424,
-    "name": "ventral posterior inferior noyau",
+    "name": "Noyau ventral postéro-inférieur",
     "color": {
       "hex": "#9e4c94",
       "rgb": {
@@ -5178,7 +5178,7 @@
   },
   {
     "id": 425,
-    "name": "latérale division du central latérale noyau",
+    "name": "Division latérale du noyau central latéral",
     "color": {
       "hex": "#b67bb4",
       "rgb": {
@@ -5209,7 +5209,7 @@
   },
   {
     "id": 426,
-    "name": "subparafascicular noyau du thalamus",
+    "name": "Noyau sous-parafasciculaire du thalamus",
     "color": {
       "hex": "#bf89bc",
       "rgb": {
@@ -5240,7 +5240,7 @@
   },
   {
     "id": 430,
-    "name": "latérale habenular noyau",
+    "name": "Noyau habénulaire latéral",
     "color": {
       "hex": "#b67bb4",
       "rgb": {
@@ -5271,7 +5271,7 @@
   },
   {
     "id": 431,
-    "name": "substance blanche du midbrain",
+    "name": "Substance blanche du mésencéphale",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -5302,7 +5302,7 @@
   },
   {
     "id": 432,
-    "name": "pyramidal cells du rostral ca4",
+    "name": "Cellules pyramidales de CA4 rostral",
     "color": {
       "hex": "#725398",
       "rgb": {
@@ -5333,7 +5333,7 @@
   },
   {
     "id": 433,
-    "name": "parasubthalamic noyau",
+    "name": "Noyau parasubthalamique",
     "color": {
       "hex": "#bf89bc",
       "rgb": {
@@ -5364,7 +5364,7 @@
   },
   {
     "id": 435,
-    "name": "ventral tegmental zone",
+    "name": "Aire tegmentale ventrale",
     "color": {
       "hex": "#7eb3c9",
       "rgb": {
@@ -5395,7 +5395,7 @@
   },
   {
     "id": 436,
-    "name": "interpeduncular noyau",
+    "name": "Noyau interpédonculaire",
     "color": {
       "hex": "#8ebdcd",
       "rgb": {
@@ -5426,7 +5426,7 @@
   },
   {
     "id": 441,
-    "name": "latérale posterior noyau du thalamus",
+    "name": "Noyau latéral postérieur du thalamus",
     "color": {
       "hex": "#b067a9",
       "rgb": {
@@ -5457,7 +5457,7 @@
   },
   {
     "id": 442,
-    "name": "basal ventral médial noyau",
+    "name": "Noyau ventral médial basal",
     "color": {
       "hex": "#9e4c94",
       "rgb": {
@@ -5488,7 +5488,7 @@
   },
   {
     "id": 443,
-    "name": "dorsal division du central latérale noyau",
+    "name": "Division dorsale du noyau central latéral",
     "color": {
       "hex": "#b67bb4",
       "rgb": {
@@ -5519,7 +5519,7 @@
   },
   {
     "id": 444,
-    "name": "médial habenular noyau",
+    "name": "Noyau habénulaire médial",
     "color": {
       "hex": "#9e4c94",
       "rgb": {
@@ -5550,7 +5550,7 @@
   },
   {
     "id": 447,
-    "name": "edinger-westphal noyau (accessory oculomotor noyau)",
+    "name": "Noyau d'Edinger-Westphal (noyau oculomoteur accessoire)",
     "color": {
       "hex": "#56a1bb",
       "rgb": {
@@ -5581,7 +5581,7 @@
   },
   {
     "id": 451,
-    "name": "interstitial noyau du cajal",
+    "name": "Noyau interstitiel de Cajal",
     "color": {
       "hex": "#5298ae",
       "rgb": {
@@ -5612,7 +5612,7 @@
   },
   {
     "id": 454,
-    "name": "antérieur noyau du pulvinar",
+    "name": "Noyau antérieur du pulvinar",
     "color": {
       "hex": "#b067a9",
       "rgb": {
@@ -5643,7 +5643,7 @@
   },
   {
     "id": 458,
-    "name": "caudal division du ventral posterior latérale noyau",
+    "name": "Division caudale du noyau ventral postéro-latéral",
     "color": {
       "hex": "#9e4c94",
       "rgb": {
@@ -5674,7 +5674,7 @@
   },
   {
     "id": 461,
-    "name": "fimbria",
+    "name": "Fimbria",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -5705,7 +5705,7 @@
   },
   {
     "id": 464,
-    "name": "oculomotor noyau",
+    "name": "Noyau du nerf oculomoteur",
     "color": {
       "hex": "#478599",
       "rgb": {
@@ -5736,7 +5736,7 @@
   },
   {
     "id": 465,
-    "name": "periaqueductal gray substance",
+    "name": "Substance grise périaqueducale",
     "color": {
       "hex": "#8ebdcd",
       "rgb": {
@@ -5767,7 +5767,7 @@
   },
   {
     "id": 468,
-    "name": "precommissural noyau",
+    "name": "Noyau précommissural",
     "color": {
       "hex": "#5298ae",
       "rgb": {
@@ -5798,7 +5798,7 @@
   },
   {
     "id": 469,
-    "name": "interstitial noyau du posterior commissure",
+    "name": "Noyau interstitiel de la commissure postérieure",
     "color": {
       "hex": "#56a1bb",
       "rgb": {
@@ -5829,7 +5829,7 @@
   },
   {
     "id": 470,
-    "name": "subcommissural organ",
+    "name": "Organe sous-commissural",
     "color": {
       "hex": "#87281a",
       "rgb": {
@@ -5860,7 +5860,7 @@
   },
   {
     "id": 471,
-    "name": "decussation du superior cerebellar peduncle",
+    "name": "Décussation du pédoncule cérébelleux supérieur",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -5891,7 +5891,7 @@
   },
   {
     "id": 472,
-    "name": "posterior commissure",
+    "name": "Commissure postérieure",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -5922,7 +5922,7 @@
   },
   {
     "id": 478,
-    "name": "posterior noyau du thalamus",
+    "name": "Noyau postérieur du thalamus",
     "color": {
       "hex": "#b67bb4",
       "rgb": {
@@ -5953,7 +5953,7 @@
   },
   {
     "id": 479,
-    "name": "centromedian noyau du thalamus",
+    "name": "Noyau centromédian du thalamus",
     "color": {
       "hex": "#b67bb4",
       "rgb": {
@@ -5984,7 +5984,7 @@
   },
   {
     "id": 484,
-    "name": "dorsal latérale geniculate noyau",
+    "name": "Noyau genouillé latéral dorsal",
     "color": {
       "hex": "#8c4685",
       "rgb": {
@@ -6015,7 +6015,7 @@
   },
   {
     "id": 492,
-    "name": "limitans noyau",
+    "name": "Noyau limitans",
     "color": {
       "hex": "#95498a",
       "rgb": {
@@ -6046,7 +6046,7 @@
   },
   {
     "id": 493,
-    "name": "habenular commissure",
+    "name": "Commissure habénulaire",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -6077,7 +6077,7 @@
   },
   {
     "id": 496,
-    "name": "pretectal région",
+    "name": "Région prétectale",
     "color": {
       "hex": "#a0c7d5",
       "rgb": {
@@ -6108,7 +6108,7 @@
   },
   {
     "id": 498,
-    "name": "peripeduncular noyau",
+    "name": "Noyau péripédonculaire",
     "color": {
       "hex": "#56a1bb",
       "rgb": {
@@ -6139,7 +6139,7 @@
   },
   {
     "id": 499,
-    "name": "médial lemniscus",
+    "name": "Lemniscus médial",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -6170,7 +6170,7 @@
   },
   {
     "id": 504,
-    "name": "dorsal médial geniculate noyau",
+    "name": "Noyau genouillé médial dorsal",
     "color": {
       "hex": "#b67bb4",
       "rgb": {
@@ -6201,7 +6201,7 @@
   },
   {
     "id": 505,
-    "name": "ventral médial geniculate noyau",
+    "name": "Noyau genouillé médial ventral",
     "color": {
       "hex": "#bf89bc",
       "rgb": {
@@ -6232,7 +6232,7 @@
   },
   {
     "id": 506,
-    "name": "pineal corps",
+    "name": "Corps pinéal (glande pinéale)",
     "color": {
       "hex": "#773671",
       "rgb": {
@@ -6263,7 +6263,7 @@
   },
   {
     "id": 507,
-    "name": "superior colliculus",
+    "name": "Colliculus supérieur",
     "color": {
       "hex": "#7eb3c9",
       "rgb": {
@@ -6294,7 +6294,7 @@
   },
   {
     "id": 508,
-    "name": "médial noyau du pulvinar",
+    "name": "Noyau médial du pulvinar",
     "color": {
       "hex": "#b067a9",
       "rgb": {
@@ -6325,7 +6325,7 @@
   },
   {
     "id": 510,
-    "name": "magnocellular (médial) noyau",
+    "name": "Noyau magnocellulaire (médial)",
     "color": {
       "hex": "#b067a9",
       "rgb": {
@@ -6356,7 +6356,7 @@
   },
   {
     "id": 512,
-    "name": "suprageniculate noyau du thalamus",
+    "name": "Noyau supragéniculé du thalamus",
     "color": {
       "hex": "#95498a",
       "rgb": {
@@ -6387,7 +6387,7 @@
   },
   {
     "id": 515,
-    "name": "latérale lemniscus",
+    "name": "Lemniscus latéral",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -6418,7 +6418,7 @@
   },
   {
     "id": 517,
-    "name": "latérale noyau du pulvinar",
+    "name": "Noyau latéral du pulvinar",
     "color": {
       "hex": "#b067a9",
       "rgb": {
@@ -6449,7 +6449,7 @@
   },
   {
     "id": 519,
-    "name": "inferior noyau du pulvinar",
+    "name": "Noyau inférieur du pulvinar",
     "color": {
       "hex": "#b067a9",
       "rgb": {
@@ -6480,7 +6480,7 @@
   },
   {
     "id": 520,
-    "name": "trochlear noyau",
+    "name": "Noyau du nerf trochléaire",
     "color": {
       "hex": "#478599",
       "rgb": {
@@ -6511,7 +6511,7 @@
   },
   {
     "id": 521,
-    "name": "dorsal raphe noyau",
+    "name": "Noyau dorsal du raphé",
     "color": {
       "hex": "#6ca9bf",
       "rgb": {
@@ -6542,7 +6542,7 @@
   },
   {
     "id": 525,
-    "name": "brachium du inferior colliculus",
+    "name": "Bras du colliculus inférieur",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -6573,7 +6573,7 @@
   },
   {
     "id": 526,
-    "name": "brachium du superior colliculus",
+    "name": "Bras du colliculus supérieur",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -6604,7 +6604,7 @@
   },
   {
     "id": 527,
-    "name": "pontine reticular formation",
+    "name": "Formation réticulée pontique",
     "color": {
       "hex": "#7893c7",
       "rgb": {
@@ -6635,7 +6635,7 @@
   },
   {
     "id": 528,
-    "name": "médial longitudinal fasciculus",
+    "name": "Faisceau longitudinal médial",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -6666,7 +6666,7 @@
   },
   {
     "id": 531,
-    "name": "superior cerebellar peduncle (brachium conjunctivum)",
+    "name": "Pédoncule cérébelleux supérieur (brachium conjunctivum)",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -6697,7 +6697,7 @@
   },
   {
     "id": 535,
-    "name": "root du trochlear nerf",
+    "name": "Racine du nerf trochléaire",
     "color": {
       "hex": "#d0d0d1",
       "rgb": {
@@ -6728,7 +6728,7 @@
   },
   {
     "id": 541,
-    "name": "central noyau du inferior colliculus",
+    "name": "Noyau central du colliculus inférieur",
     "color": {
       "hex": "#5298ae",
       "rgb": {
@@ -6759,7 +6759,7 @@
   },
   {
     "id": 542,
-    "name": "parabigeminal noyau",
+    "name": "Noyau parabigéminal",
     "color": {
       "hex": "#5298ae",
       "rgb": {
@@ -6790,7 +6790,7 @@
   },
   {
     "id": 543,
-    "name": "middle cerebellar peduncle",
+    "name": "Pédoncule cérébelleux moyen",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -6821,7 +6821,7 @@
   },
   {
     "id": 546,
-    "name": "latérale parabrachial noyau",
+    "name": "Noyau parabrachial latéral",
     "color": {
       "hex": "#4e78b0",
       "rgb": {
@@ -6852,7 +6852,7 @@
   },
   {
     "id": 558,
-    "name": "molecular layer du caudal dentate gyrus",
+    "name": "Couche moléculaire du gyrus denté caudal",
     "color": {
       "hex": "#e6e6ec",
       "rgb": {
@@ -6883,7 +6883,7 @@
   },
   {
     "id": 559,
-    "name": "granular layer du caudal dentate gyrus",
+    "name": "Couche granulaire du gyrus denté caudal",
     "color": {
       "hex": "#543e74",
       "rgb": {
@@ -6914,7 +6914,7 @@
   },
   {
     "id": 561,
-    "name": "polyform layer du caudal dentate gyrus",
+    "name": "Couche polymorphe du gyrus denté caudal",
     "color": {
       "hex": "#aa9dc6",
       "rgb": {
@@ -6945,7 +6945,7 @@
   },
   {
     "id": 562,
-    "name": "stratum lacunosum-moleculare du caudal ca1",
+    "name": "Stratum lacunosum-moleculare de CA1 caudal",
     "color": {
       "hex": "#d1cee2",
       "rgb": {
@@ -6976,7 +6976,7 @@
   },
   {
     "id": 563,
-    "name": "stratum radiatum du caudal ca1",
+    "name": "Stratum radiatum de CA1 caudal",
     "color": {
       "hex": "#e6e6ec",
       "rgb": {
@@ -7007,7 +7007,7 @@
   },
   {
     "id": 564,
-    "name": "stratum pyramidale du caudal ca1",
+    "name": "Stratum pyramidale de CA1 caudal",
     "color": {
       "hex": "#694f8c",
       "rgb": {
@@ -7038,7 +7038,7 @@
   },
   {
     "id": 565,
-    "name": "stratum oriens du caudal ca1",
+    "name": "Stratum oriens de CA1 caudal",
     "color": {
       "hex": "#8a7ab1",
       "rgb": {
@@ -7069,7 +7069,7 @@
   },
   {
     "id": 566,
-    "name": "stratum lacunosum-moleculare du caudal ca2",
+    "name": "Stratum lacunosum-moleculare de CA2 caudal",
     "color": {
       "hex": "#d1cee2",
       "rgb": {
@@ -7100,7 +7100,7 @@
   },
   {
     "id": 567,
-    "name": "stratum radiatum du caudal ca2",
+    "name": "Stratum radiatum de CA2 caudal",
     "color": {
       "hex": "#e6e6ec",
       "rgb": {
@@ -7131,7 +7131,7 @@
   },
   {
     "id": 568,
-    "name": "stratum pyramidale du caudal ca2",
+    "name": "Stratum pyramidale de CA2 caudal",
     "color": {
       "hex": "#614884",
       "rgb": {
@@ -7162,7 +7162,7 @@
   },
   {
     "id": 569,
-    "name": "stratum oriens du caudal ca2",
+    "name": "Stratum oriens de CA2 caudal",
     "color": {
       "hex": "#8a7ab1",
       "rgb": {
@@ -7193,7 +7193,7 @@
   },
   {
     "id": 571,
-    "name": "stratum lacunosum-moleculare du caudal ca3",
+    "name": "Stratum lacunosum-moleculare de CA3 caudal",
     "color": {
       "hex": "#d1cee2",
       "rgb": {
@@ -7224,7 +7224,7 @@
   },
   {
     "id": 572,
-    "name": "stratum lucidum du caudal ca3",
+    "name": "Stratum lucidum de CA3 caudal",
     "color": {
       "hex": "#e6e6ec",
       "rgb": {
@@ -7255,7 +7255,7 @@
   },
   {
     "id": 573,
-    "name": "stratum pyramidale du caudal ca3",
+    "name": "Stratum pyramidale de CA3 caudal",
     "color": {
       "hex": "#5d457f",
       "rgb": {
@@ -7286,7 +7286,7 @@
   },
   {
     "id": 574,
-    "name": "stratum oriens du caudal ca3",
+    "name": "Stratum oriens de CA3 caudal",
     "color": {
       "hex": "#8a7ab1",
       "rgb": {
@@ -7317,7 +7317,7 @@
   },
   {
     "id": 575,
-    "name": "pyramidal cells du caudal ca4",
+    "name": "Cellules pyramidales de CA4 caudal",
     "color": {
       "hex": "#725398",
       "rgb": {
@@ -7348,7 +7348,7 @@
   },
   {
     "id": 576,
-    "name": "caudal subiculum",
+    "name": "Subiculum caudal",
     "color": {
       "hex": "#9988bb",
       "rgb": {
@@ -7379,7 +7379,7 @@
   },
   {
     "id": 578,
-    "name": "pulvinar du thalamus",
+    "name": "Pulvinar du thalamus",
     "color": {
       "hex": "#b067a9",
       "rgb": {
@@ -7410,7 +7410,7 @@
   },
   {
     "id": 580,
-    "name": "pons",
+    "name": "Pont",
     "color": {
       "hex": "#afc3db",
       "rgb": {
@@ -7441,7 +7441,7 @@
   },
   {
     "id": 581,
-    "name": "médial parabrachial noyau",
+    "name": "Noyau parabrachial médial",
     "color": {
       "hex": "#517dbe",
       "rgb": {
@@ -7472,7 +7472,7 @@
   },
   {
     "id": 586,
-    "name": "commissure du inferior colliculus",
+    "name": "Commissure du colliculus inférieur",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -7503,7 +7503,7 @@
   },
   {
     "id": 589,
-    "name": "noyau coeruleus",
+    "name": "Locus cœruleus",
     "color": {
       "hex": "#3a5680",
       "rgb": {
@@ -7534,7 +7534,7 @@
   },
   {
     "id": 591,
-    "name": "central tegmental tract",
+    "name": "Faisceau tegmental central",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -7565,7 +7565,7 @@
   },
   {
     "id": 592,
-    "name": "spinal lemniscus in hindbrain",
+    "name": "Lemniscus spinal dans le rhombencéphale",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -7596,7 +7596,7 @@
   },
   {
     "id": 595,
-    "name": "molecular layer du pva",
+    "name": "Couche moléculaire du noyau paraventriculaire antérieur",
     "color": {
       "hex": "#e1e8f6",
       "rgb": {
@@ -7627,7 +7627,7 @@
   },
   {
     "id": 597,
-    "name": "granular cell layer du pva",
+    "name": "Couche des cellules granulaires du noyau paraventriculaire antérieur",
     "color": {
       "hex": "#064f88",
       "rgb": {
@@ -7658,7 +7658,7 @@
   },
   {
     "id": 598,
-    "name": "dorsal noyau du latérale lemniscus",
+    "name": "Noyau dorsal du lemniscus latéral",
     "color": {
       "hex": "#4c72a8",
       "rgb": {
@@ -7689,7 +7689,7 @@
   },
   {
     "id": 599,
-    "name": "ventral noyau du latérale lemniscus",
+    "name": "Noyau ventral du lemniscus latéral",
     "color": {
       "hex": "#4c72a8",
       "rgb": {
@@ -7720,7 +7720,7 @@
   },
   {
     "id": 600,
-    "name": "mesencephalic trigeminal tract",
+    "name": "Faisceau mésencéphalique du nerf trijumeau",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -7751,7 +7751,7 @@
   },
   {
     "id": 610,
-    "name": "central gray du pons",
+    "name": "Substance grise centrale du pont",
     "color": {
       "hex": "#517dbe",
       "rgb": {
@@ -7782,7 +7782,7 @@
   },
   {
     "id": 611,
-    "name": "substance blanche du hindbrain",
+    "name": "Substance blanche du rhombencéphale",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -7813,7 +7813,7 @@
   },
   {
     "id": 617,
-    "name": "rostral (antérieur) medullary velum",
+    "name": "Voile médullaire rostral (antérieur)",
     "color": {
       "hex": "#d0d0d1",
       "rgb": {
@@ -7844,7 +7844,7 @@
   },
   {
     "id": 624,
-    "name": "root du facial nerf",
+    "name": "Racine du nerf facial",
     "color": {
       "hex": "#d0d0d1",
       "rgb": {
@@ -7875,7 +7875,7 @@
   },
   {
     "id": 630,
-    "name": "motor noyau du trigeminal nerf",
+    "name": "Noyau moteur du nerf trijumeau",
     "color": {
       "hex": "#476a9a",
       "rgb": {
@@ -7906,7 +7906,7 @@
   },
   {
     "id": 645,
-    "name": "mesencephalic trigeminal noyau",
+    "name": "Noyau mésencéphalique du nerf trijumeau",
     "color": {
       "hex": "#4d8da3",
       "rgb": {
@@ -7937,7 +7937,7 @@
   },
   {
     "id": 647,
-    "name": "noyau du trapezoid corps",
+    "name": "Noyau du corps trapézoïde",
     "color": {
       "hex": "#4e78b0",
       "rgb": {
@@ -7968,7 +7968,7 @@
   },
   {
     "id": 649,
-    "name": "médial superior olive",
+    "name": "Olive supérieure médiale",
     "color": {
       "hex": "#476a9a",
       "rgb": {
@@ -7999,7 +7999,7 @@
   },
   {
     "id": 654,
-    "name": "inferior olive principal noyau",
+    "name": "Olive inférieure - noyau principal",
     "color": {
       "hex": "#3e4d89",
       "rgb": {
@@ -8030,7 +8030,7 @@
   },
   {
     "id": 655,
-    "name": "amiculum du the olive",
+    "name": "Amiculum de l'olive",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -8061,7 +8061,7 @@
   },
   {
     "id": 659,
-    "name": "principal sensory noyau du trigeminal nerf",
+    "name": "Noyau sensitif principal du nerf trijumeau",
     "color": {
       "hex": "#406290",
       "rgb": {
@@ -8092,7 +8092,7 @@
   },
   {
     "id": 660,
-    "name": "latérale superior olivary noyau",
+    "name": "Noyau olivaire supérieur latéral",
     "color": {
       "hex": "#476a9a",
       "rgb": {
@@ -8123,7 +8123,7 @@
   },
   {
     "id": 662,
-    "name": "myelencephalon (medulla oblongata)",
+    "name": "Myélencéphale (moelle allongée)",
     "color": {
       "hex": "#d1d7e8",
       "rgb": {
@@ -8154,7 +8154,7 @@
   },
   {
     "id": 666,
-    "name": "facial noyau",
+    "name": "Noyau du nerf facial",
     "color": {
       "hex": "#476a9a",
       "rgb": {
@@ -8185,7 +8185,7 @@
   },
   {
     "id": 669,
-    "name": "spinal trigeminal noyau",
+    "name": "Noyau spinal du nerf trijumeau",
     "color": {
       "hex": "#475ca9",
       "rgb": {
@@ -8216,7 +8216,7 @@
   },
   {
     "id": 671,
-    "name": "inferior olive médial noyau",
+    "name": "Olive inférieure - noyau médial",
     "color": {
       "hex": "#3e4d89",
       "rgb": {
@@ -8247,7 +8247,7 @@
   },
   {
     "id": 677,
-    "name": "spinal trigeminal tract",
+    "name": "Faisceau spinal du nerf trijumeau",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -8278,7 +8278,7 @@
   },
   {
     "id": 682,
-    "name": "abducens noyau",
+    "name": "Noyau abducens",
     "color": {
       "hex": "#476a9a",
       "rgb": {
@@ -8309,7 +8309,7 @@
   },
   {
     "id": 683,
-    "name": "superior vestibular noyau",
+    "name": "Noyau vestibulaire supérieur",
     "color": {
       "hex": "#4c72a8",
       "rgb": {
@@ -8340,7 +8340,7 @@
   },
   {
     "id": 685,
-    "name": "inferior olive dorsal noyau",
+    "name": "Olive inférieure - noyau dorsal",
     "color": {
       "hex": "#3e4d89",
       "rgb": {
@@ -8371,7 +8371,7 @@
   },
   {
     "id": 687,
-    "name": "solitary tract",
+    "name": "Tractus solitaire",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -8402,7 +8402,7 @@
   },
   {
     "id": 689,
-    "name": "ventral cochlear noyau",
+    "name": "Noyau cochléaire ventral",
     "color": {
       "hex": "#476a9a",
       "rgb": {
@@ -8433,7 +8433,7 @@
   },
   {
     "id": 690,
-    "name": "latérale vestibular noyau",
+    "name": "Noyau vestibulaire latéral",
     "color": {
       "hex": "#476a9a",
       "rgb": {
@@ -8464,7 +8464,7 @@
   },
   {
     "id": 693,
-    "name": "ambiguus noyau",
+    "name": "Noyau ambigu",
     "color": {
       "hex": "#475ca9",
       "rgb": {
@@ -8495,7 +8495,7 @@
   },
   {
     "id": 694,
-    "name": "médial vestibular noyau",
+    "name": "Noyau vestibulaire médial",
     "color": {
       "hex": "#475ca9",
       "rgb": {
@@ -8526,7 +8526,7 @@
   },
   {
     "id": 695,
-    "name": "medullary reticular formation",
+    "name": "Formation réticulée bulbaire",
     "color": {
       "hex": "#979ecb",
       "rgb": {
@@ -8557,7 +8557,7 @@
   },
   {
     "id": 697,
-    "name": "inferior cerebellar peduncle",
+    "name": "Pédoncule cérébelleux inférieur",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -8588,7 +8588,7 @@
   },
   {
     "id": 703,
-    "name": "spinal (inferior) vestibular noyau",
+    "name": "Noyau vestibulaire spinal (inférieur)",
     "color": {
       "hex": "#475ca9",
       "rgb": {
@@ -8619,7 +8619,7 @@
   },
   {
     "id": 715,
-    "name": "fastigial (médial) noyau",
+    "name": "Noyau fastigial (médial)",
     "color": {
       "hex": "#3272ae",
       "rgb": {
@@ -8650,7 +8650,7 @@
   },
   {
     "id": 717,
-    "name": "solitary noyau",
+    "name": "Noyau du tractus solitaire",
     "color": {
       "hex": "#475ca9",
       "rgb": {
@@ -8681,7 +8681,7 @@
   },
   {
     "id": 721,
-    "name": "dentate (latérale) noyau",
+    "name": "Noyau dentelé (latéral)",
     "color": {
       "hex": "#19457e",
       "rgb": {
@@ -8712,7 +8712,7 @@
   },
   {
     "id": 724,
-    "name": "hypoglossal noyau",
+    "name": "Noyau du nerf hypoglosse",
     "color": {
       "hex": "#415492",
       "rgb": {
@@ -8743,7 +8743,7 @@
   },
   {
     "id": 725,
-    "name": "dorsal motor noyau du the vagus (vagal noyau)",
+    "name": "Noyau moteur dorsal du nerf vague",
     "color": {
       "hex": "#45599d",
       "rgb": {
@@ -8774,7 +8774,7 @@
   },
   {
     "id": 726,
-    "name": "externe (accessory/latérale) cuneate noyau",
+    "name": "Noyau cunéiforme externe (accessoire/latéral)",
     "color": {
       "hex": "#838bc1",
       "rgb": {
@@ -8805,7 +8805,7 @@
   },
   {
     "id": 731,
-    "name": "dorsal cochlear noyau",
+    "name": "Noyau cochléaire dorsal",
     "color": {
       "hex": "#476a9a",
       "rgb": {
@@ -8836,7 +8836,7 @@
   },
   {
     "id": 751,
-    "name": "médial interpositus (globose) noyau",
+    "name": "Noyau interposé médial (globuleux)",
     "color": {
       "hex": "#115a95",
       "rgb": {
@@ -8867,7 +8867,7 @@
   },
   {
     "id": 752,
-    "name": "latérale interpositus (emboliform) noyau",
+    "name": "Noyau interposé latéral (emboliforme)",
     "color": {
       "hex": "#115a95",
       "rgb": {
@@ -8898,7 +8898,7 @@
   },
   {
     "id": 755,
-    "name": "cuneate noyau",
+    "name": "Noyau cunéiforme",
     "color": {
       "hex": "#5d6cb2",
       "rgb": {
@@ -8929,7 +8929,7 @@
   },
   {
     "id": 756,
-    "name": "gracile noyau",
+    "name": "Noyau gracile",
     "color": {
       "hex": "#475ca9",
       "rgb": {
@@ -8960,7 +8960,7 @@
   },
   {
     "id": 765,
-    "name": "central gray du medulla oblongata",
+    "name": "Substance grise centrale de la moelle allongée",
     "color": {
       "hex": "#5d6cb2",
       "rgb": {
@@ -8991,7 +8991,7 @@
   },
   {
     "id": 779,
-    "name": "corticospinal tract",
+    "name": "Faisceau corticospinal",
     "color": {
       "hex": "#f2f1f0",
       "rgb": {
@@ -9022,7 +9022,7 @@
   },
   {
     "id": 811,
-    "name": "superficial pulvinar noyau",
+    "name": "Noyau superficiel du pulvinar",
     "color": {
       "hex": "#008080",
       "rgb": {
@@ -9053,7 +9053,7 @@
   },
   {
     "id": 813,
-    "name": "diffuse pulvinar noyau",
+    "name": "Noyau diffus du pulvinar",
     "color": {
       "hex": "#ff69b4",
       "rgb": {
@@ -9084,7 +9084,7 @@
   },
   {
     "id": 827,
-    "name": "parietotemporopontine tract",
+    "name": "Faisceau pariéto-temporo-pontique",
     "color": {
       "hex": "#ff9999",
       "rgb": {
@@ -9115,7 +9115,7 @@
   },
   {
     "id": 828,
-    "name": "corticonuclear tract",
+    "name": "Faisceau cortico-nucléaire",
     "color": {
       "hex": "#ffff99",
       "rgb": {
@@ -9146,7 +9146,7 @@
   },
   {
     "id": 829,
-    "name": "frontopontine tract",
+    "name": "Faisceau fronto-pontique",
     "color": {
       "hex": "#99ff99",
       "rgb": {
@@ -9177,7 +9177,7 @@
   },
   {
     "id": 842,
-    "name": "decussation du trochlear nerf fibres",
+    "name": "Décussation des fibres du nerf trochléaire",
     "color": {
       "hex": "#daa520",
       "rgb": {
@@ -9208,7 +9208,7 @@
   },
   {
     "id": 843,
-    "name": "infundibular stalk",
+    "name": "Tige infundibulaire (tige pituitaire)",
     "color": {
       "hex": "#018a41",
       "rgb": {
@@ -9239,7 +9239,7 @@
   },
   {
     "id": 844,
-    "name": "reticular formation / cuneiform zone",
+    "name": "Formation réticulée / aire cunéiforme",
     "color": {
       "hex": "#f294df",
       "rgb": {
@@ -9270,7 +9270,7 @@
   },
   {
     "id": 2001,
-    "name": "ctx-rh-bankssts",
+    "name": "Cortex hémisphère droit - rives du sillon temporal supérieur",
     "color": {
       "hex": "#196428",
       "rgb": {
@@ -9301,7 +9301,7 @@
   },
   {
     "id": 2002,
-    "name": "ctx-rh-caudalanteriorcingulate",
+    "name": "Cortex hémisphère droit - gyrus cingulaire antérieur caudal",
     "color": {
       "hex": "#7d64a0",
       "rgb": {
@@ -9332,7 +9332,7 @@
   },
   {
     "id": 2003,
-    "name": "ctx-rh-caudalmiddlefrontal",
+    "name": "Cortex hémisphère droit - gyrus frontal moyen caudal",
     "color": {
       "hex": "#641900",
       "rgb": {
@@ -9363,7 +9363,7 @@
   },
   {
     "id": 2005,
-    "name": "ctx-rh-cuneus",
+    "name": "Cortex hémisphère droit - cunéus",
     "color": {
       "hex": "#dc1464",
       "rgb": {
@@ -9394,7 +9394,7 @@
   },
   {
     "id": 2006,
-    "name": "ctx-rh-entorhinal",
+    "name": "Cortex hémisphère droit - cortex entorhinal",
     "color": {
       "hex": "#dc140a",
       "rgb": {
@@ -9425,7 +9425,7 @@
   },
   {
     "id": 2007,
-    "name": "ctx-rh-fusiform",
+    "name": "Cortex hémisphère droit - gyrus fusiforme",
     "color": {
       "hex": "#b4dc8c",
       "rgb": {
@@ -9456,7 +9456,7 @@
   },
   {
     "id": 2008,
-    "name": "ctx-rh-inferiorparietal",
+    "name": "Cortex hémisphère droit - lobule pariétal inférieur",
     "color": {
       "hex": "#dc3cdc",
       "rgb": {
@@ -9487,7 +9487,7 @@
   },
   {
     "id": 2009,
-    "name": "ctx-rh-inferiortemporal",
+    "name": "Cortex hémisphère droit - gyrus temporal inférieur",
     "color": {
       "hex": "#b42878",
       "rgb": {
@@ -9518,7 +9518,7 @@
   },
   {
     "id": 2010,
-    "name": "ctx-rh-isthmuscingulate",
+    "name": "Cortex hémisphère droit - isthme du gyrus cingulaire",
     "color": {
       "hex": "#8c148c",
       "rgb": {
@@ -9549,7 +9549,7 @@
   },
   {
     "id": 2011,
-    "name": "ctx-rh-lateraloccipital",
+    "name": "Cortex hémisphère droit - cortex occipital latéral",
     "color": {
       "hex": "#141e8c",
       "rgb": {
@@ -9580,7 +9580,7 @@
   },
   {
     "id": 2012,
-    "name": "ctx-rh-lateralorbitofrontal",
+    "name": "Cortex hémisphère droit - cortex orbito-frontal latéral",
     "color": {
       "hex": "#234b32",
       "rgb": {
@@ -9611,7 +9611,7 @@
   },
   {
     "id": 2013,
-    "name": "ctx-rh-lingual",
+    "name": "Cortex hémisphère droit - gyrus lingual",
     "color": {
       "hex": "#e18c8c",
       "rgb": {
@@ -9642,7 +9642,7 @@
   },
   {
     "id": 2014,
-    "name": "ctx-rh-medialorbitofrontal",
+    "name": "Cortex hémisphère droit - cortex orbito-frontal médial",
     "color": {
       "hex": "#c8234b",
       "rgb": {
@@ -9673,7 +9673,7 @@
   },
   {
     "id": 2015,
-    "name": "ctx-rh-middletemporal",
+    "name": "Cortex hémisphère droit - gyrus temporal moyen",
     "color": {
       "hex": "#a06432",
       "rgb": {
@@ -9704,7 +9704,7 @@
   },
   {
     "id": 2016,
-    "name": "ctx-rh-parahippocampal",
+    "name": "Cortex hémisphère droit - gyrus parahippocampique",
     "color": {
       "hex": "#14dc3c",
       "rgb": {
@@ -9735,7 +9735,7 @@
   },
   {
     "id": 2017,
-    "name": "ctx-rh-paracentral",
+    "name": "Cortex hémisphère droit - lobule paracentral",
     "color": {
       "hex": "#3cdc3c",
       "rgb": {
@@ -9766,7 +9766,7 @@
   },
   {
     "id": 2018,
-    "name": "ctx-rh-parsopercularis",
+    "name": "Cortex hémisphère droit - partie operculaire",
     "color": {
       "hex": "#dcb48c",
       "rgb": {
@@ -9797,7 +9797,7 @@
   },
   {
     "id": 2019,
-    "name": "ctx-rh-parsorbitalis",
+    "name": "Cortex hémisphère droit - partie orbitaire",
     "color": {
       "hex": "#146432",
       "rgb": {
@@ -9828,7 +9828,7 @@
   },
   {
     "id": 2020,
-    "name": "ctx-rh-parstriangularis",
+    "name": "Cortex hémisphère droit - partie triangulaire",
     "color": {
       "hex": "#dc3c14",
       "rgb": {
@@ -9859,7 +9859,7 @@
   },
   {
     "id": 2021,
-    "name": "ctx-rh-pericalcarine",
+    "name": "Cortex hémisphère droit - cortex péricarin",
     "color": {
       "hex": "#78643c",
       "rgb": {
@@ -9890,7 +9890,7 @@
   },
   {
     "id": 2022,
-    "name": "ctx-rh-postcentral",
+    "name": "Cortex hémisphère droit - gyrus postcentral",
     "color": {
       "hex": "#dc1414",
       "rgb": {
@@ -9921,7 +9921,7 @@
   },
   {
     "id": 2023,
-    "name": "ctx-rh-posteriorcingulate",
+    "name": "Cortex hémisphère droit - gyrus cingulaire postérieur",
     "color": {
       "hex": "#dcb4dc",
       "rgb": {
@@ -9952,7 +9952,7 @@
   },
   {
     "id": 2024,
-    "name": "ctx-rh-precentral",
+    "name": "Cortex hémisphère droit - gyrus précentral",
     "color": {
       "hex": "#3c14dc",
       "rgb": {
@@ -9983,7 +9983,7 @@
   },
   {
     "id": 2025,
-    "name": "ctx-rh-precuneus",
+    "name": "Cortex hémisphère droit - précunéus",
     "color": {
       "hex": "#a08cb4",
       "rgb": {
@@ -10014,7 +10014,7 @@
   },
   {
     "id": 2026,
-    "name": "ctx-rh-rostralanteriorcingulate",
+    "name": "Cortex hémisphère droit - gyrus cingulaire antérieur rostral",
     "color": {
       "hex": "#50148c",
       "rgb": {
@@ -10045,7 +10045,7 @@
   },
   {
     "id": 2027,
-    "name": "ctx-rh-rostralmiddlefrontal",
+    "name": "Cortex hémisphère droit - gyrus frontal moyen rostral",
     "color": {
       "hex": "#4b327d",
       "rgb": {
@@ -10076,7 +10076,7 @@
   },
   {
     "id": 2028,
-    "name": "ctx-rh-superiorfrontal",
+    "name": "Cortex hémisphère droit - gyrus frontal supérieur",
     "color": {
       "hex": "#14dca0",
       "rgb": {
@@ -10107,7 +10107,7 @@
   },
   {
     "id": 2029,
-    "name": "ctx-rh-superiorparietal",
+    "name": "Cortex hémisphère droit - lobule pariétal supérieur",
     "color": {
       "hex": "#14b48c",
       "rgb": {
@@ -10138,7 +10138,7 @@
   },
   {
     "id": 2030,
-    "name": "ctx-rh-superiortemporal",
+    "name": "Cortex hémisphère droit - gyrus temporal supérieur",
     "color": {
       "hex": "#8cdcdc",
       "rgb": {
@@ -10169,7 +10169,7 @@
   },
   {
     "id": 2031,
-    "name": "ctx-rh-supramarginal",
+    "name": "Cortex hémisphère droit - gyrus supramarginal",
     "color": {
       "hex": "#50a014",
       "rgb": {
@@ -10200,7 +10200,7 @@
   },
   {
     "id": 2032,
-    "name": "ctx-rh-frontalpole",
+    "name": "Cortex hémisphère droit - pôle frontal",
     "color": {
       "hex": "#640064",
       "rgb": {
@@ -10231,7 +10231,7 @@
   },
   {
     "id": 2033,
-    "name": "ctx-rh-temporalpole",
+    "name": "Cortex hémisphère droit - pôle temporal",
     "color": {
       "hex": "#074646",
       "rgb": {
@@ -10262,7 +10262,7 @@
   },
   {
     "id": 2034,
-    "name": "ctx-rh-transversetemporal",
+    "name": "Cortex hémisphère droit - gyrus temporal transverse",
     "color": {
       "hex": "#9696c8",
       "rgb": {
@@ -10293,7 +10293,7 @@
   },
   {
     "id": 2035,
-    "name": "ctx-rh-insula",
+    "name": "Cortex hémisphère droit - insula",
     "color": {
       "hex": "#ffc020",
       "rgb": {

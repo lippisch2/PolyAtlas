@@ -1,0 +1,126 @@
+{
+  "atlas": "innerear",
+  "total": 15,
+  "labels": {
+    "Cochlear Nerve": {
+      "en": "Cochlear Nerve",
+      "fr": "",
+      "atlas": "innerear",
+      "id": 9,
+      "hemisphere": "unknown",
+      "group": "Structures"
+    },
+    "Facial Nerve": {
+      "en": "Facial Nerve",
+      "fr": "",
+      "atlas": "innerear",
+      "id": 5,
+      "hemisphere": "unknown",
+      "group": "Structures"
+    },
+    "Fenestra Rotunda (Round Window)": {
+      "en": "Fenestra Rotunda (Round Window)",
+      "fr": "",
+      "atlas": "innerear",
+      "id": 12,
+      "hemisphere": "unknown",
+      "group": "Structures"
+    },
+    "Incus Bone": {
+      "en": "Incus Bone",
+      "fr": "",
+      "atlas": "innerear",
+      "id": 14,
+      "hemisphere": "unknown",
+      "group": "Structures"
+    },
+    "Internal Carotid Artery": {
+      "en": "Internal Carotid Artery",
+      "fr": "",
+      "atlas": "innerear",
+      "id": 24,
+      "hemisphere": "unknown",
+      "group": "Structures"
+    },
+    "Internal Jugular Vein": {
+      "en": "Internal Jugular Vein",
+      "fr": "",
+      "atlas": "innerear",
+      "id": 21,
+      "hemisphere": "unknown",
+      "group": "Structures"
+    },
+    "Labyrinth": {
+      "en": "Labyrinth",
+      "fr": "",
+      "atlas": "innerear",
+      "id": 10,
+      "hemisphere": "unknown",
+      "group": "Structures"
+    },
+    "Malleus Bone": {
+      "en": "Malleus Bone",
+      "fr": "",
+      "atlas": "innerear",
+      "id": 140,
+      "hemisphere": "unknown",
+      "group": "Structures"
+    },
+    "Osseous Spiral Lamina": {
+      "en": "Osseous Spiral Lamina",
+      "fr": "",
+      "atlas": "innerear",
+      "id": 23,
+      "hemisphere": "unknown",
+      "group": "Structures"
+    },
+    "Stapedius Muscle": {
+      "en": "Stapedius Muscle",
+      "fr": "",
+      "atlas": "innerear",
+      "id": 28,
+      "hemisphere": "unknown",
+      "group": "Structures"
+    },
+    "Stapes Bone": {
+      "en": "Stapes Bone",
+      "fr": "",
+      "atlas": "innerear",
+      "id": 17,
+      "hemisphere": "unknown",
+      "group": "Structures"
+    },
+    "Temporal Bone": {
+      "en": "Temporal Bone",
+      "fr": "",
+      "atlas": "innerear",
+      "id": 3,
+      "hemisphere": "unknown",
+      "group": "Structures"
+    },
+    "Tensor Tympani Muscle": {
+      "en": "Tensor Tympani Muscle",
+      "fr": "",
+      "atlas": "innerear",
+      "id": 19,
+      "hemisphere": "unknown",
+      "group": "Structures"
+    },
+    "Tympanic Membrane": {
+      "en": "Tympanic Membrane",
+      "fr": "",
+      "atlas": "innerear",
+      "id": 4,
+      "hemisphere": "unknown",
+      "group": "Structures"
+    },
+    "Vestibular Nerve": {
+      "en": "Vestibular Nerve",
+      "fr": "",
+      "atlas": "innerear",
+      "id": 25,
+      "hemisphere": "unknown",
+      "group": "Structures"
+    }
+  }
+}

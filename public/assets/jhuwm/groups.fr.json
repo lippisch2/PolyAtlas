@@ -1,0 +1,340 @@
+[
+  {
+    "name": "Tronc cérébral",
+    "structures": [
+      {
+        "id": 1,
+        "name": "Middle cerebellar peduncle L",
+        "parent_structure": "Middle cerebellar peduncle L"
+      },
+      {
+        "id": 2,
+        "name": "Middle cerebellar peduncle R",
+        "parent_structure": "Middle cerebellar peduncle R"
+      },
+      {
+        "id": 3,
+        "name": "Pontine crossing tract L",
+        "parent_structure": "Pontine crossing tract L"
+      },
+      {
+        "id": 4,
+        "name": "Pontine crossing tract R",
+        "parent_structure": "Pontine crossing tract R"
+      },
+      {
+        "id": 12,
+        "name": "Medial lemniscus L",
+        "parent_structure": "Medial lemniscus L"
+      },
+      {
+        "id": 13,
+        "name": "Medial lemniscus R",
+        "parent_structure": "Medial lemniscus R"
+      },
+      {
+        "id": 14,
+        "name": "Superior cerebellar peduncle L",
+        "parent_structure": "Superior cerebellar peduncle L"
+      },
+      {
+        "id": 15,
+        "name": "Superior cerebellar peduncle R",
+        "parent_structure": "Superior cerebellar peduncle R"
+      },
+      {
+        "id": 16,
+        "name": "Cerebral peduncle L",
+        "parent_structure": "Cerebral peduncle L"
+      },
+      {
+        "id": 17,
+        "name": "Cerebral peduncle R",
+        "parent_structure": "Cerebral peduncle R"
+      }
+    ],
+    "color": "#4473e5",
+    "tissue_type": "White Matter"
+  },
+  {
+    "name": "Cingulum",
+    "structures": [
+      {
+        "id": 36,
+        "name": "Cingulum (cingulate gyrus) L",
+        "parent_structure": "Cingulum (cingulate gyrus) L"
+      },
+      {
+        "id": 37,
+        "name": "Cingulum (cingulate gyrus) R",
+        "parent_structure": "Cingulum (cingulate gyrus) R"
+      },
+      {
+        "id": 38,
+        "name": "Cingulum (hippocampus) L",
+        "parent_structure": "Cingulum (hippocampus) L"
+      },
+      {
+        "id": 39,
+        "name": "Cingulum (hippocampus) R",
+        "parent_structure": "Cingulum (hippocampus) R"
+      }
+    ],
+    "color": "#95e544",
+    "tissue_type": "White Matter"
+  },
+  {
+    "name": "Radiée couronne",
+    "structures": [
+      {
+        "id": 24,
+        "name": "Anterior corona radiata L",
+        "parent_structure": "Anterior corona radiata L"
+      },
+      {
+        "id": 25,
+        "name": "Anterior corona radiata R",
+        "parent_structure": "Anterior corona radiata R"
+      },
+      {
+        "id": 26,
+        "name": "Superior corona radiata L",
+        "parent_structure": "Superior corona radiata L"
+      },
+      {
+        "id": 27,
+        "name": "Superior corona radiata R",
+        "parent_structure": "Superior corona radiata R"
+      },
+      {
+        "id": 28,
+        "name": "Posterior corona radiata L",
+        "parent_structure": "Posterior corona radiata L"
+      },
+      {
+        "id": 29,
+        "name": "Posterior corona radiata R",
+        "parent_structure": "Posterior corona radiata R"
+      }
+    ],
+    "color": "#e544e5",
+    "tissue_type": "White Matter"
+  },
+  {
+    "name": "Corps calleux",
+    "structures": [
+      {
+        "id": 5,
+        "name": "Genu of corpus callosum",
+        "parent_structure": "Genu of corpus callosum"
+      },
+      {
+        "id": 6,
+        "name": "Body of corpus callosum",
+        "parent_structure": "Body of corpus callosum"
+      },
+      {
+        "id": 7,
+        "name": "Splenium of corpus callosum",
+        "parent_structure": "Splenium of corpus callosum"
+      }
+    ],
+    "color": "#e59b44",
+    "tissue_type": "White Matter"
+  },
+  {
+    "name": "Cortico-spinal",
+    "structures": [
+      {
+        "id": 10,
+        "name": "Corticospinal tract L",
+        "parent_structure": "Corticospinal tract L"
+      },
+      {
+        "id": 11,
+        "name": "Corticospinal tract R",
+        "parent_structure": "Corticospinal tract R"
+      }
+    ],
+    "color": "#d8e544",
+    "tissue_type": "White Matter"
+  },
+  {
+    "name": "Capsule externe",
+    "structures": [
+      {
+        "id": 34,
+        "name": "External capsule L",
+        "parent_structure": "External capsule L"
+      },
+      {
+        "id": 35,
+        "name": "External capsule R",
+        "parent_structure": "External capsule R"
+      }
+    ],
+    "color": "#e55144",
+    "tissue_type": "White Matter"
+  },
+  {
+    "name": "Fourche",
+    "structures": [
+      {
+        "id": 8,
+        "name": "Fornix (column and body) L",
+        "parent_structure": "Fornix (column and body) L"
+      },
+      {
+        "id": 9,
+        "name": "Fornix (column and body) R",
+        "parent_structure": "Fornix (column and body) R"
+      },
+      {
+        "id": 40,
+        "name": "Fornix (cres)/Stria terminalis L",
+        "parent_structure": "Fornix (cres)/Stria terminalis L"
+      },
+      {
+        "id": 41,
+        "name": "Fornix (cres)/Stria terminalis R",
+        "parent_structure": "Fornix (cres)/Stria terminalis R"
+      }
+    ],
+    "color": "#e5447a",
+    "tissue_type": "White Matter"
+  },
+  {
+    "name": "Capsule interne",
+    "structures": [
+      {
+        "id": 18,
+        "name": "Anterior limb of internal capsule L",
+        "parent_structure": "Anterior limb of internal capsule L"
+      },
+      {
+        "id": 19,
+        "name": "Anterior limb of internal capsule R",
+        "parent_structure": "Anterior limb of internal capsule R"
+      },
+      {
+        "id": 20,
+        "name": "Posterior limb of internal capsule L",
+        "parent_structure": "Posterior limb of internal capsule L"
+      },
+      {
+        "id": 21,
+        "name": "Posterior limb of internal capsule R",
+        "parent_structure": "Posterior limb of internal capsule R"
+      },
+      {
+        "id": 22,
+        "name": "Retrolenticular part of internal capsule L",
+        "parent_structure": "Retrolenticular part of internal capsule L"
+      },
+      {
+        "id": 23,
+        "name": "Retrolenticular part of internal capsule R",
+        "parent_structure": "Retrolenticular part of internal capsule R"
+      }
+    ],
+    "color": "#e5bc44",
+    "tissue_type": "White Matter"
+  },
+  {
+    "name": "Strate sagittale",
+    "structures": [
+      {
+        "id": 32,
+        "name": "Sagittal stratum L",
+        "parent_structure": "Sagittal stratum L"
+      },
+      {
+        "id": 33,
+        "name": "Sagittal stratum R",
+        "parent_structure": "Sagittal stratum R"
+      }
+    ],
+    "color": "#af44e5",
+    "tissue_type": "White Matter"
+  },
+  {
+    "name": "Fascicule fronto-occipital supérieur",
+    "structures": [
+      {
+        "id": 44,
+        "name": "Superior fronto-occipital fasciculus L",
+        "parent_structure": "Superior fronto-occipital fasciculus L"
+      },
+      {
+        "id": 45,
+        "name": "Superior fronto-occipital fasciculus R",
+        "parent_structure": "Superior fronto-occipital fasciculus R"
+      }
+    ],
+    "color": "#cbe544",
+    "tissue_type": "White Matter"
+  },
+  {
+    "name": "Fascicule longitudinal supérieur",
+    "structures": [
+      {
+        "id": 42,
+        "name": "Superior longitudinal fasciculus L",
+        "parent_structure": "Superior longitudinal fasciculus L"
+      },
+      {
+        "id": 43,
+        "name": "Superior longitudinal fasciculus R",
+        "parent_structure": "Superior longitudinal fasciculus R"
+      }
+    ],
+    "color": "#e5446d",
+    "tissue_type": "White Matter"
+  },
+  {
+    "name": "Tapetum",
+    "structures": [
+      {
+        "id": 48,
+        "name": "Tapetum",
+        "parent_structure": "Tapetum"
+      }
+    ],
+    "color": "#4445e5",
+    "tissue_type": "White Matter"
+  },
+  {
+    "name": "Radiation thalamique",
+    "structures": [
+      {
+        "id": 30,
+        "name": "Posterior thalamic radiation L",
+        "parent_structure": "Posterior thalamic radiation L"
+      },
+      {
+        "id": 31,
+        "name": "Posterior thalamic radiation R",
+        "parent_structure": "Posterior thalamic radiation R"
+      }
+    ],
+    "color": "#44bde5",
+    "tissue_type": "White Matter"
+  },
+  {
+    "name": "Fascicule unciné",
+    "structures": [
+      {
+        "id": 46,
+        "name": "Uncinate fasciculus L",
+        "parent_structure": "Uncinate fasciculus L"
+      },
+      {
+        "id": 47,
+        "name": "Uncinate fasciculus R",
+        "parent_structure": "Uncinate fasciculus R"
+      }
+    ],
+    "color": "#44e5a1",
+    "tissue_type": "White Matter"
+  }
+]

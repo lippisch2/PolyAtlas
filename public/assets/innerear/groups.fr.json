@@ -1,0 +1,84 @@
+[
+  {
+    "name": "Structures",
+    "structures": [
+      {
+        "id": 3,
+        "name": "Temporal Bone",
+        "parent_structure": ""
+      },
+      {
+        "id": 4,
+        "name": "Tympanic Membrane",
+        "parent_structure": ""
+      },
+      {
+        "id": 5,
+        "name": "Facial Nerve",
+        "parent_structure": ""
+      },
+      {
+        "id": 9,
+        "name": "Cochlear Nerve",
+        "parent_structure": ""
+      },
+      {
+        "id": 10,
+        "name": "Labyrinth",
+        "parent_structure": ""
+      },
+      {
+        "id": 12,
+        "name": "Fenestra Rotunda (Round Window)",
+        "parent_structure": ""
+      },
+      {
+        "id": 14,
+        "name": "Incus Bone",
+        "parent_structure": ""
+      },
+      {
+        "id": 17,
+        "name": "Stapes Bone",
+        "parent_structure": ""
+      },
+      {
+        "id": 19,
+        "name": "Tensor Tympani Muscle",
+        "parent_structure": ""
+      },
+      {
+        "id": 21,
+        "name": "Internal Jugular Vein",
+        "parent_structure": ""
+      },
+      {
+        "id": 23,
+        "name": "Osseous Spiral Lamina",
+        "parent_structure": ""
+      },
+      {
+        "id": 24,
+        "name": "Internal Carotid Artery",
+        "parent_structure": ""
+      },
+      {
+        "id": 25,
+        "name": "Vestibular Nerve",
+        "parent_structure": ""
+      },
+      {
+        "id": 28,
+        "name": "Stapedius Muscle",
+        "parent_structure": ""
+      },
+      {
+        "id": 140,
+        "name": "Malleus Bone",
+        "parent_structure": ""
+      }
+    ],
+    "color": "#808080",
+    "tissue_type": "unknown"
+  }
+]

@@ -1,0 +1,2662 @@
+{
+  "atlas": "nextbrain",
+  "total": 332,
+  "labels": {
+    "abducens_nucleus": {
+      "en": "abducens_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 682,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "alveus": {
+      "en": "alveus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 354,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "ambiguus_nucleus": {
+      "en": "ambiguus_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 693,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "amiculum_of_the_olive": {
+      "en": "amiculum_of_the_olive",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 655,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "amygdalocortical_(corticoamygdaloid)_transition_area": {
+      "en": "amygdalocortical_(corticoamygdaloid)_transition_area",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 242,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "amygdalohippocampal_area": {
+      "en": "amygdalohippocampal_area",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 301,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "amygdalohippocampal_transition_area": {
+      "en": "amygdalohippocampal_transition_area",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 320,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "amygdaloid_complex": {
+      "en": "amygdaloid_complex",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 214,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "amygdalostriatal_transition_area": {
+      "en": "amygdalostriatal_transition_area",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 295,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "anterior_amygdaloid_area": {
+      "en": "anterior_amygdaloid_area",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 215,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "anterior_commissure": {
+      "en": "anterior_commissure",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 130,
+      "hemisphere": "unknown",
+      "group": "White Matter"
+    },
+    "anterior_horn_of_lateral_ventricle": {
+      "en": "anterior_horn_of_lateral_ventricle",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 50,
+      "hemisphere": "unknown",
+      "group": "CSF/Ventricles"
+    },
+    "anterior_hypothalamic_nucleus": {
+      "en": "anterior_hypothalamic_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 193,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "anterior_nucleus_of_pulvinar": {
+      "en": "anterior_nucleus_of_pulvinar",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 454,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "anterior_olfactory_nucleus": {
+      "en": "anterior_olfactory_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 99,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "anterodorsal_nucleus_of_thalamus": {
+      "en": "anterodorsal_nucleus_of_thalamus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 219,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "anteromedial_nucleus_of_thalamus": {
+      "en": "anteromedial_nucleus_of_thalamus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 252,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "anteroventral_nucleus_of_thalamus": {
+      "en": "anteroventral_nucleus_of_thalamus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 220,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "arcuate_nucleus_of_hypothalamus": {
+      "en": "arcuate_nucleus_of_hypothalamus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 245,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "basal_division_of_medial_mammillary_nucleus": {
+      "en": "basal_division_of_medial_mammillary_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 307,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "basal_nucleus_of_meynert": {
+      "en": "basal_nucleus_of_meynert",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 108,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "basal_ventral_medial_nucleus": {
+      "en": "basal_ventral_medial_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 442,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "basolateral_nucleus_(basal_nucleus)": {
+      "en": "basolateral_nucleus_(basal_nucleus)",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 216,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "bed_nucleus_of_stria_terminalis": {
+      "en": "bed_nucleus_of_stria_terminalis",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 117,
+      "hemisphere": "unknown",
+      "group": "White Matter"
+    },
+    "body_of_caudate": {
+      "en": "body_of_caudate",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 118,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "brachium_of_inferior_colliculus": {
+      "en": "brachium_of_inferior_colliculus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 525,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "brachium_of_superior_colliculus": {
+      "en": "brachium_of_superior_colliculus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 526,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "caudal_division_of_ventral_posterior_lateral_nucleus": {
+      "en": "caudal_division_of_ventral_posterior_lateral_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 458,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "caudal_subiculum": {
+      "en": "caudal_subiculum",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 576,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "central_dorsal_nucleus_of_thalamus": {
+      "en": "central_dorsal_nucleus_of_thalamus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 303,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "central_gray_of_medulla_oblongata": {
+      "en": "central_gray_of_medulla_oblongata",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 765,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "central_gray_of_pons": {
+      "en": "central_gray_of_pons",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 610,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "central_medial_nucleus_of_thalamus": {
+      "en": "central_medial_nucleus_of_thalamus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 284,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "central_nucleus_of_inferior_colliculus": {
+      "en": "central_nucleus_of_inferior_colliculus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 541,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "central_part_of_medial_division_of_md": {
+      "en": "central_part_of_medial_division_of_md",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 312,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "central_part_of_ventromedial_hypothalamic_nucleus": {
+      "en": "central_part_of_ventromedial_hypothalamic_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 255,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "central_tegmental_tract": {
+      "en": "central_tegmental_tract",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 591,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "centromedian_nucleus_of_thalamus": {
+      "en": "centromedian_nucleus_of_thalamus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 479,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "cerebellothalamic_tract": {
+      "en": "cerebellothalamic_tract",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 403,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "claustrum": {
+      "en": "claustrum",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 102,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "commissure_of_inferior_colliculus": {
+      "en": "commissure_of_inferior_colliculus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 586,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "core_of_nucleus_accumbens": {
+      "en": "core_of_nucleus_accumbens",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 101,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "corticonuclear_tract": {
+      "en": "corticonuclear_tract",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 828,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "corticospinal_tract": {
+      "en": "corticospinal_tract",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 779,
+      "hemisphere": "unknown",
+      "group": "Brainstem"
+    },
+    "ctx-rh-bankssts": {
+      "en": "ctx-rh-bankssts",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2001,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-caudalanteriorcingulate": {
+      "en": "ctx-rh-caudalanteriorcingulate",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2002,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-caudalmiddlefrontal": {
+      "en": "ctx-rh-caudalmiddlefrontal",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2003,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-cuneus": {
+      "en": "ctx-rh-cuneus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2005,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-entorhinal": {
+      "en": "ctx-rh-entorhinal",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2006,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-frontalpole": {
+      "en": "ctx-rh-frontalpole",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2032,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-fusiform": {
+      "en": "ctx-rh-fusiform",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2007,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-inferiorparietal": {
+      "en": "ctx-rh-inferiorparietal",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2008,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-inferiortemporal": {
+      "en": "ctx-rh-inferiortemporal",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2009,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-insula": {
+      "en": "ctx-rh-insula",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2035,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "ctx-rh-isthmuscingulate": {
+      "en": "ctx-rh-isthmuscingulate",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2010,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-lateraloccipital": {
+      "en": "ctx-rh-lateraloccipital",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2011,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-lateralorbitofrontal": {
+      "en": "ctx-rh-lateralorbitofrontal",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2012,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-lingual": {
+      "en": "ctx-rh-lingual",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2013,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-medialorbitofrontal": {
+      "en": "ctx-rh-medialorbitofrontal",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2014,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-middletemporal": {
+      "en": "ctx-rh-middletemporal",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2015,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-paracentral": {
+      "en": "ctx-rh-paracentral",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2017,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-parahippocampal": {
+      "en": "ctx-rh-parahippocampal",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2016,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-parsopercularis": {
+      "en": "ctx-rh-parsopercularis",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2018,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-parsorbitalis": {
+      "en": "ctx-rh-parsorbitalis",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2019,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-parstriangularis": {
+      "en": "ctx-rh-parstriangularis",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2020,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-pericalcarine": {
+      "en": "ctx-rh-pericalcarine",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2021,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-postcentral": {
+      "en": "ctx-rh-postcentral",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2022,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-posteriorcingulate": {
+      "en": "ctx-rh-posteriorcingulate",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2023,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-precentral": {
+      "en": "ctx-rh-precentral",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2024,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-precuneus": {
+      "en": "ctx-rh-precuneus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2025,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-rostralanteriorcingulate": {
+      "en": "ctx-rh-rostralanteriorcingulate",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2026,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-rostralmiddlefrontal": {
+      "en": "ctx-rh-rostralmiddlefrontal",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2027,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-superiorfrontal": {
+      "en": "ctx-rh-superiorfrontal",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2028,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-superiorparietal": {
+      "en": "ctx-rh-superiorparietal",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2029,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-superiortemporal": {
+      "en": "ctx-rh-superiortemporal",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2030,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-supramarginal": {
+      "en": "ctx-rh-supramarginal",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2031,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-temporalpole": {
+      "en": "ctx-rh-temporalpole",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2033,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ctx-rh-transversetemporal": {
+      "en": "ctx-rh-transversetemporal",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 2034,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "cuneate_nucleus": {
+      "en": "cuneate_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 755,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "decussation_of_superior_cerebellar_peduncle": {
+      "en": "decussation_of_superior_cerebellar_peduncle",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 471,
+      "hemisphere": "unknown",
+      "group": "Cerebellum"
+    },
+    "decussation_of_trochlear_nerve_fibres": {
+      "en": "decussation_of_trochlear_nerve_fibres",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 842,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "densocelllular_(paralamellar)_division_of_md": {
+      "en": "densocelllular_(paralamellar)_division_of_md",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 379,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "dentate_(lateral)_nucleus": {
+      "en": "dentate_(lateral)_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 721,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "diagonal_band": {
+      "en": "diagonal_band",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 111,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "diffuse_pulvinar_nucleus": {
+      "en": "diffuse_pulvinar_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 813,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "dorsal_cochlear_nucleus": {
+      "en": "dorsal_cochlear_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 731,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "dorsal_division_of_central_lateral_nucleus": {
+      "en": "dorsal_division_of_central_lateral_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 443,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "dorsal_lateral_geniculate_nucleus": {
+      "en": "dorsal_lateral_geniculate_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 484,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "dorsal_medial_geniculate_nucleus": {
+      "en": "dorsal_medial_geniculate_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 504,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "dorsal_motor_nucleus_of_the_vagus_(vagal_nucleus)": {
+      "en": "dorsal_motor_nucleus_of_the_vagus_(vagal_nucleus)",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 725,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "dorsal_nucleus_of_lateral_lemniscus": {
+      "en": "dorsal_nucleus_of_lateral_lemniscus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 598,
+      "hemisphere": "unknown",
+      "group": "Brainstem"
+    },
+    "dorsal_part_of_ventromedial_hypothalamic_nucleus": {
+      "en": "dorsal_part_of_ventromedial_hypothalamic_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 243,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "dorsal_raphe_nucleus": {
+      "en": "dorsal_raphe_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 521,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "dorsal_subdivision_of_vlc": {
+      "en": "dorsal_subdivision_of_vlc",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 350,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "dorsomedial_hypothalamic_nucleus": {
+      "en": "dorsomedial_hypothalamic_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 229,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "edinger-westphal_nucleus_(accessory_oculomotor_nucleus)": {
+      "en": "edinger-westphal_nucleus_(accessory_oculomotor_nucleus)",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 447,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "external_(accessory/lateral)_cuneate_nucleus": {
+      "en": "external_(accessory/lateral)_cuneate_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 726,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "external_segment_of_globus_pallidus": {
+      "en": "external_segment_of_globus_pallidus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 119,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "facial_nucleus": {
+      "en": "facial_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 666,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "fasciculosus_nucleus_of_thalamus": {
+      "en": "fasciculosus_nucleus_of_thalamus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 223,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "fasciculus_retroflexus_(habenuno-interpeduncular_tract)": {
+      "en": "fasciculus_retroflexus_(habenuno-interpeduncular_tract)",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 412,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "fastigial_(medial)_nucleus": {
+      "en": "fastigial_(medial)_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 715,
+      "hemisphere": "unknown",
+      "group": "Cerebellum"
+    },
+    "fimbria": {
+      "en": "fimbria",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 461,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "fornix": {
+      "en": "fornix",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 199,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "frontopontine_tract": {
+      "en": "frontopontine_tract",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 829,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "gracile_nucleus": {
+      "en": "gracile_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 756,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "granular_cell_layer_of_pva": {
+      "en": "granular_cell_layer_of_pva",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 597,
+      "hemisphere": "unknown",
+      "group": "Cerebellum"
+    },
+    "granular_layer_of_caudal_dentate_gyrus": {
+      "en": "granular_layer_of_caudal_dentate_gyrus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 559,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "granular_layer_of_rostral_dentate_gyrus": {
+      "en": "granular_layer_of_rostral_dentate_gyrus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 405,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "granular_layer_of_uncal_dentate_gyrus": {
+      "en": "granular_layer_of_uncal_dentate_gyrus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 365,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "habenular_commissure": {
+      "en": "habenular_commissure",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 493,
+      "hemisphere": "unknown",
+      "group": "White Matter"
+    },
+    "head_of_caudate": {
+      "en": "head_of_caudate",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 48,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "hypoglossal_nucleus": {
+      "en": "hypoglossal_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 724,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "inferior_cerebellar_peduncle": {
+      "en": "inferior_cerebellar_peduncle",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 697,
+      "hemisphere": "unknown",
+      "group": "Cerebellum"
+    },
+    "inferior_nucleus_of_pulvinar": {
+      "en": "inferior_nucleus_of_pulvinar",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 519,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "inferior_olive__dorsal_nucleus": {
+      "en": "inferior_olive__dorsal_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 685,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "inferior_olive__medial_nucleus": {
+      "en": "inferior_olive__medial_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 671,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "inferior_olive__principal_nucleus": {
+      "en": "inferior_olive__principal_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 654,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "inferior_thalamic_peduncle": {
+      "en": "inferior_thalamic_peduncle",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 246,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "infundibular_stalk": {
+      "en": "infundibular_stalk",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 843,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "intermediodorsal__nucleus_of_thalamus": {
+      "en": "intermediodorsal__nucleus_of_thalamus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 286,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "internal_segment_of_globus_pallidus": {
+      "en": "internal_segment_of_globus_pallidus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 206,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "interpeduncular_nucleus": {
+      "en": "interpeduncular_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 436,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "interstitial_nucleus_of_cajal": {
+      "en": "interstitial_nucleus_of_cajal",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 451,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "interstitial_nucleus_of_posterior_commissure": {
+      "en": "interstitial_nucleus_of_posterior_commissure",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 469,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "juxtaparaventricular_lateral_hypothalamic_area": {
+      "en": "juxtaparaventricular_lateral_hypothalamic_area",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 228,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "lateral__hypothalamic_area__posterior_part": {
+      "en": "lateral__hypothalamic_area__posterior_part",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 297,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "lateral_division_of_central_lateral_nucleus": {
+      "en": "lateral_division_of_central_lateral_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 425,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "lateral_division_of_centromedian_nucleus_of_thalamus": {
+      "en": "lateral_division_of_centromedian_nucleus_of_thalamus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 396,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "lateral_dorsal_nucleus_of_thalamus": {
+      "en": "lateral_dorsal_nucleus_of_thalamus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 378,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "lateral_habenular_nucleus": {
+      "en": "lateral_habenular_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 430,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "lateral_hypothalamic_area__tuberal_part": {
+      "en": "lateral_hypothalamic_area__tuberal_part",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 230,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "lateral_interpositus_(emboliform)_nucleus": {
+      "en": "lateral_interpositus_(emboliform)_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 752,
+      "hemisphere": "unknown",
+      "group": "Cerebellum"
+    },
+    "lateral_lemniscus": {
+      "en": "lateral_lemniscus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 515,
+      "hemisphere": "unknown",
+      "group": "Brainstem"
+    },
+    "lateral_mammillary_nucleus": {
+      "en": "lateral_mammillary_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 308,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "lateral_nucleus": {
+      "en": "lateral_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 377,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "lateral_nucleus_of_pulvinar": {
+      "en": "lateral_nucleus_of_pulvinar",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 517,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "lateral_olfactory_area": {
+      "en": "lateral_olfactory_area",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 125,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "lateral_olfactory_stria": {
+      "en": "lateral_olfactory_stria",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 113,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "lateral_parabrachial_nucleus": {
+      "en": "lateral_parabrachial_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 546,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "lateral_part_of_medial_mammillary_nucleus": {
+      "en": "lateral_part_of_medial_mammillary_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 305,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "lateral_posterior_nucleus_of_thalamus": {
+      "en": "lateral_posterior_nucleus_of_thalamus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 441,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "lateral_preoptic_area": {
+      "en": "lateral_preoptic_area",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 149,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "lateral_subdivision_of_central_nucleus": {
+      "en": "lateral_subdivision_of_central_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 278,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "lateral_superior_olivary_nucleus": {
+      "en": "lateral_superior_olivary_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 660,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "lateral_tuberal_nuclei": {
+      "en": "lateral_tuberal_nuclei",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 268,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "lateral_vestibular_nucleus": {
+      "en": "lateral_vestibular_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 690,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "laterodorsal_portion_of_sth": {
+      "en": "laterodorsal_portion_of_sth",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 316,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "lateroventral_portion_of_sth": {
+      "en": "lateroventral_portion_of_sth",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 321,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "layer_iii_of_piriform_cortex": {
+      "en": "layer_iii_of_piriform_cortex",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 157,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "lenticular_fasciculus": {
+      "en": "lenticular_fasciculus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 309,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "limitans_nucleus": {
+      "en": "limitans_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 492,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "magnocellular_(medial)_division_of_md": {
+      "en": "magnocellular_(medial)_division_of_md",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 282,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "magnocellular_(medial)_nucleus": {
+      "en": "magnocellular_(medial)_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 510,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "magnocellular_division_of_reticular_nucleus": {
+      "en": "magnocellular_division_of_reticular_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 190,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "magnocellular_division_of_va": {
+      "en": "magnocellular_division_of_va",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 283,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "mammillary_peduncle": {
+      "en": "mammillary_peduncle",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 298,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "mammillothalamic_tract": {
+      "en": "mammillothalamic_tract",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 276,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "medial_corticohypothalamic_tract": {
+      "en": "medial_corticohypothalamic_tract",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 234,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "medial_division_of_centromedian_nucleus_of_thalamus": {
+      "en": "medial_division_of_centromedian_nucleus_of_thalamus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 397,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "medial_habenular_nucleus": {
+      "en": "medial_habenular_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 444,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "medial_interpositus_(globose)_nucleus": {
+      "en": "medial_interpositus_(globose)_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 751,
+      "hemisphere": "unknown",
+      "group": "Cerebellum"
+    },
+    "medial_lemniscus": {
+      "en": "medial_lemniscus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 499,
+      "hemisphere": "unknown",
+      "group": "Brainstem"
+    },
+    "medial_longitudinal_fasciculus": {
+      "en": "medial_longitudinal_fasciculus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 528,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "medial_nucleus_of_pulvinar": {
+      "en": "medial_nucleus_of_pulvinar",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 508,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "medial_parabrachial_nucleus": {
+      "en": "medial_parabrachial_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 581,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "medial_part_of_medial_mammillary_nucleus": {
+      "en": "medial_part_of_medial_mammillary_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 306,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "medial_portion_of_sth": {
+      "en": "medial_portion_of_sth",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 315,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "medial_preoptic_nucleus": {
+      "en": "medial_preoptic_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 192,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "medial_septal_nucleus": {
+      "en": "medial_septal_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 103,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "medial_subdivision_of_central_nucleus": {
+      "en": "medial_subdivision_of_central_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 277,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "medial_subdivision_of_vlc_(area_x)": {
+      "en": "medial_subdivision_of_vlc_(area_x)",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 382,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "medial_superior_olive": {
+      "en": "medial_superior_olive",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 649,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "medial_vestibular_nucleus": {
+      "en": "medial_vestibular_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 694,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "median_preoptic_nucleus": {
+      "en": "median_preoptic_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 150,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "medullary_reticular_formation": {
+      "en": "medullary_reticular_formation",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 695,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "mesencephalic_trigeminal_nucleus": {
+      "en": "mesencephalic_trigeminal_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 645,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "mesencephalic_trigeminal_tract": {
+      "en": "mesencephalic_trigeminal_tract",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 600,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "midbrain_(mesencephalon)": {
+      "en": "midbrain_(mesencephalon)",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 384,
+      "hemisphere": "unknown",
+      "group": "Brainstem"
+    },
+    "middle_cerebellar_peduncle": {
+      "en": "middle_cerebellar_peduncle",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 543,
+      "hemisphere": "unknown",
+      "group": "Cerebellum"
+    },
+    "molecular_layer_of_caudal_dentate_gyrus": {
+      "en": "molecular_layer_of_caudal_dentate_gyrus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 558,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "molecular_layer_of_pva": {
+      "en": "molecular_layer_of_pva",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 595,
+      "hemisphere": "unknown",
+      "group": "Cerebellum"
+    },
+    "molecular_layer_of_rostral_dentate_gyrus": {
+      "en": "molecular_layer_of_rostral_dentate_gyrus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 404,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "molecular_layer_of_uncal_dentate_gyrus": {
+      "en": "molecular_layer_of_uncal_dentate_gyrus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 364,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "motor_nucleus_of_trigeminal_nerve": {
+      "en": "motor_nucleus_of_trigeminal_nerve",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 630,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "multiform_(lateral)_division_of_md": {
+      "en": "multiform_(lateral)_division_of_md",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 380,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "myelencephalon_(medulla_oblongata)": {
+      "en": "myelencephalon_(medulla_oblongata)",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 662,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "nucleus_coeruleus": {
+      "en": "nucleus_coeruleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 589,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "nucleus_of_the_field_of_forel": {
+      "en": "nucleus_of_the_field_of_forel",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 400,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "nucleus_of_trapezoid_body": {
+      "en": "nucleus_of_trapezoid_body",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 647,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "oculomotor_nucleus": {
+      "en": "oculomotor_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 464,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "olfactory_tubercle": {
+      "en": "olfactory_tubercle",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 100,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "optic_chiasm": {
+      "en": "optic_chiasm",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 161,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "optic_nerve": {
+      "en": "optic_nerve",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 114,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "optic_tract": {
+      "en": "optic_tract",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 208,
+      "hemisphere": "unknown",
+      "group": "White Matter"
+    },
+    "pallidohypothalamic_area": {
+      "en": "pallidohypothalamic_area",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 232,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "parabigeminal_nucleus": {
+      "en": "parabigeminal_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 542,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "parabrachial_pigmented_nucleus": {
+      "en": "parabrachial_pigmented_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 401,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "paracentral_nucleus_of_thalamus": {
+      "en": "paracentral_nucleus_of_thalamus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 285,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "parafascicular_nucleus_of_thalamus": {
+      "en": "parafascicular_nucleus_of_thalamus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 398,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "paralaminar_nucleus": {
+      "en": "paralaminar_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 240,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "parasubthalamic_nucleus": {
+      "en": "parasubthalamic_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 433,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "parataenial_nucleus_of_thalamus": {
+      "en": "parataenial_nucleus_of_thalamus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 221,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "paraventricular_nucleus": {
+      "en": "paraventricular_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 225,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "paraventricular_nucleus_of_hypothalamus": {
+      "en": "paraventricular_nucleus_of_hypothalamus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 194,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "parietotemporopontine_tract": {
+      "en": "parietotemporopontine_tract",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 827,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "parvocellular_(central)_division_of_md": {
+      "en": "parvocellular_(central)_division_of_md",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 313,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "parvocellular_division_of_reticular_nucleus_(perireticular_nucleus)": {
+      "en": "parvocellular_division_of_reticular_nucleus_(perireticular_nucleus)",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 191,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "parvocellular_division_of_va": {
+      "en": "parvocellular_division_of_va",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 222,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "parvocellular_division_of_vpm": {
+      "en": "parvocellular_division_of_vpm",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 395,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "periaqueductal_gray_substance": {
+      "en": "periaqueductal_gray_substance",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 465,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "peripeduncular_nucleus": {
+      "en": "peripeduncular_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 498,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "periventricular_area_of_thalamus": {
+      "en": "periventricular_area_of_thalamus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 399,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "periventricular_nucleus__supraoptic_portion": {
+      "en": "periventricular_nucleus__supraoptic_portion",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 207,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "periventricular_nucleus__tuberal_portion": {
+      "en": "periventricular_nucleus__tuberal_portion",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 227,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "pineal_body": {
+      "en": "pineal_body",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 506,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "polyform_layer_of_caudal_dentate_gyrus": {
+      "en": "polyform_layer_of_caudal_dentate_gyrus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 561,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "polyform_layer_of_rostral_dentate_gyrus": {
+      "en": "polyform_layer_of_rostral_dentate_gyrus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 407,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "polyform_layer_of_uncal_dentate_gyrus": {
+      "en": "polyform_layer_of_uncal_dentate_gyrus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 367,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "pons": {
+      "en": "pons",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 580,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "pontine_nucleus": {
+      "en": "pontine_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 414,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "pontine_reticular_formation": {
+      "en": "pontine_reticular_formation",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 527,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "pontocerebellar_tract": {
+      "en": "pontocerebellar_tract",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 415,
+      "hemisphere": "unknown",
+      "group": "Cerebellum"
+    },
+    "posterior_commissure": {
+      "en": "posterior_commissure",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 472,
+      "hemisphere": "unknown",
+      "group": "White Matter"
+    },
+    "posterior_hypothalamic_nucleus": {
+      "en": "posterior_hypothalamic_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 275,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "posterior_nucleus_of_thalamus": {
+      "en": "posterior_nucleus_of_thalamus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 478,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "posteroventral_putamen": {
+      "en": "posteroventral_putamen",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 349,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "precommissural_nucleus": {
+      "en": "precommissural_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 468,
+      "hemisphere": "unknown",
+      "group": "White Matter"
+    },
+    "preoptic_region_of_hth": {
+      "en": "preoptic_region_of_hth",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 147,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "pretectal_region": {
+      "en": "pretectal_region",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 496,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "principal_sensory_nucleus_of_trigeminal_nerve": {
+      "en": "principal_sensory_nucleus_of_trigeminal_nerve",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 659,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "pulvinar_of_thalamus": {
+      "en": "pulvinar_of_thalamus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 578,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "putamen": {
+      "en": "putamen",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 79,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "pyramidal_cells_of_caudal_ca4": {
+      "en": "pyramidal_cells_of_caudal_ca4",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 575,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "pyramidal_cells_of_rostral_ca4": {
+      "en": "pyramidal_cells_of_rostral_ca4",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 432,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "pyramidal_cells_of_uncal_ca4": {
+      "en": "pyramidal_cells_of_uncal_ca4",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 422,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "red_nucleus": {
+      "en": "red_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 385,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "reticular_formation_/_cuneiform_area": {
+      "en": "reticular_formation_/_cuneiform_area",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 844,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "reticular_nucleus_of_thalamus": {
+      "en": "reticular_nucleus_of_thalamus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 254,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "reuniens_nucleus_(medioventral_nucleus)_of_thalamus": {
+      "en": "reuniens_nucleus_(medioventral_nucleus)_of_thalamus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 253,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "rhomboid_(central)_nucleus_of_thalamus": {
+      "en": "rhomboid_(central)_nucleus_of_thalamus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 224,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "root_of_facial_nerve": {
+      "en": "root_of_facial_nerve",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 624,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "root_of_oculomotor_nerve": {
+      "en": "root_of_oculomotor_nerve",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 386,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "root_of_trochlear_nerve": {
+      "en": "root_of_trochlear_nerve",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 535,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "rostral_(anterior)_medullary_velum": {
+      "en": "rostral_(anterior)_medullary_velum",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 617,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "rostral_division_of_ventral_posterior_lateral_nucleus": {
+      "en": "rostral_division_of_ventral_posterior_lateral_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 394,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "rostral_division_of_vl": {
+      "en": "rostral_division_of_vl",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 314,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "rostral_subdivision_of_medial_nucleus": {
+      "en": "rostral_subdivision_of_medial_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 279,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "rostral_subiculum": {
+      "en": "rostral_subiculum",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 347,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "septum_pellucidum": {
+      "en": "septum_pellucidum",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 68,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "solitary_nucleus": {
+      "en": "solitary_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 717,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "solitary_tract": {
+      "en": "solitary_tract",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 687,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "spinal_(inferior)_vestibular_nucleus": {
+      "en": "spinal_(inferior)_vestibular_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 703,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "spinal_lemniscus_in_hindbrain": {
+      "en": "spinal_lemniscus_in_hindbrain",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 592,
+      "hemisphere": "unknown",
+      "group": "Brainstem"
+    },
+    "spinal_trigeminal_nucleus": {
+      "en": "spinal_trigeminal_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 669,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "spinal_trigeminal_tract": {
+      "en": "spinal_trigeminal_tract",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 677,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "stratum_lacunosum-moleculare_of_caudal_ca1": {
+      "en": "stratum_lacunosum-moleculare_of_caudal_ca1",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 562,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_lacunosum-moleculare_of_caudal_ca2": {
+      "en": "stratum_lacunosum-moleculare_of_caudal_ca2",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 566,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_lacunosum-moleculare_of_caudal_ca3": {
+      "en": "stratum_lacunosum-moleculare_of_caudal_ca3",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 571,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_lacunosum-moleculare_of_rostral_ca1": {
+      "en": "stratum_lacunosum-moleculare_of_rostral_ca1",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 343,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_lacunosum-moleculare_of_rostral_ca2": {
+      "en": "stratum_lacunosum-moleculare_of_rostral_ca2",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 408,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_lacunosum-moleculare_of_rostral_ca3": {
+      "en": "stratum_lacunosum-moleculare_of_rostral_ca3",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 418,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_lacunosum-moleculare_of_uncal_ca1": {
+      "en": "stratum_lacunosum-moleculare_of_uncal_ca1",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 339,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_lacunosum-moleculare_of_uncal_ca2": {
+      "en": "stratum_lacunosum-moleculare_of_uncal_ca2",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 368,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_lacunosum-moleculare_of_uncal_ca3": {
+      "en": "stratum_lacunosum-moleculare_of_uncal_ca3",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 372,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_lucidum__of_caudal_ca3": {
+      "en": "stratum_lucidum__of_caudal_ca3",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 572,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_lucidum__of_rostral_ca3": {
+      "en": "stratum_lucidum__of_rostral_ca3",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 419,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_lucidum__of_uncal_ca3": {
+      "en": "stratum_lucidum__of_uncal_ca3",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 373,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_oriens_of_caudal_ca1": {
+      "en": "stratum_oriens_of_caudal_ca1",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 565,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_oriens_of_caudal_ca2": {
+      "en": "stratum_oriens_of_caudal_ca2",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 569,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_oriens_of_caudal_ca3": {
+      "en": "stratum_oriens_of_caudal_ca3",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 574,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_oriens_of_rostral_ca1": {
+      "en": "stratum_oriens_of_rostral_ca1",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 346,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_oriens_of_rostral_ca2": {
+      "en": "stratum_oriens_of_rostral_ca2",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 411,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_oriens_of_rostral_ca3": {
+      "en": "stratum_oriens_of_rostral_ca3",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 421,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_oriens_of_uncal_ca1": {
+      "en": "stratum_oriens_of_uncal_ca1",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 342,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_oriens_of_uncal_ca2": {
+      "en": "stratum_oriens_of_uncal_ca2",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 371,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_oriens_of_uncal_ca3": {
+      "en": "stratum_oriens_of_uncal_ca3",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 375,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_pyramidale_of_caudal_ca1": {
+      "en": "stratum_pyramidale_of_caudal_ca1",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 564,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_pyramidale_of_caudal_ca2": {
+      "en": "stratum_pyramidale_of_caudal_ca2",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 568,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_pyramidale_of_caudal_ca3": {
+      "en": "stratum_pyramidale_of_caudal_ca3",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 573,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_pyramidale_of_rostral_ca1": {
+      "en": "stratum_pyramidale_of_rostral_ca1",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 345,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_pyramidale_of_rostral_ca2": {
+      "en": "stratum_pyramidale_of_rostral_ca2",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 410,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_pyramidale_of_rostral_ca3": {
+      "en": "stratum_pyramidale_of_rostral_ca3",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 420,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_pyramidale_of_uncal_ca1": {
+      "en": "stratum_pyramidale_of_uncal_ca1",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 341,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_pyramidale_of_uncal_ca2": {
+      "en": "stratum_pyramidale_of_uncal_ca2",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 370,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_pyramidale_of_uncal_ca3": {
+      "en": "stratum_pyramidale_of_uncal_ca3",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 374,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_radiatum_of_caudal_ca1": {
+      "en": "stratum_radiatum_of_caudal_ca1",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 563,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_radiatum_of_caudal_ca2": {
+      "en": "stratum_radiatum_of_caudal_ca2",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 567,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_radiatum_of_rostral_ca1": {
+      "en": "stratum_radiatum_of_rostral_ca1",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 344,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_radiatum_of_rostral_ca2": {
+      "en": "stratum_radiatum_of_rostral_ca2",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 409,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_radiatum_of_uncal_ca1": {
+      "en": "stratum_radiatum_of_uncal_ca1",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 340,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stratum_radiatum_of_uncal_ca2": {
+      "en": "stratum_radiatum_of_uncal_ca2",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 369,
+      "hemisphere": "unknown",
+      "group": "Hippocampus/Limbic"
+    },
+    "stria_medullaris_of_thalamus": {
+      "en": "stria_medullaris_of_thalamus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 201,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "stria_terminalis": {
+      "en": "stria_terminalis",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 184,
+      "hemisphere": "unknown",
+      "group": "White Matter"
+    },
+    "subcommissural_organ": {
+      "en": "subcommissural_organ",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 470,
+      "hemisphere": "unknown",
+      "group": "White Matter"
+    },
+    "subparafascicular_nucleus_of_thalamus": {
+      "en": "subparafascicular_nucleus_of_thalamus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 426,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "substantia_innominata": {
+      "en": "substantia_innominata",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 128,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "substantia_nigra__compact_part": {
+      "en": "substantia_nigra__compact_part",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 352,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "substantia_nigra__reticular_part": {
+      "en": "substantia_nigra__reticular_part",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 310,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "superficial_pulvinar_nucleus": {
+      "en": "superficial_pulvinar_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 811,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "superior_cerebellar_peduncle_(brachium_conjunctivum)": {
+      "en": "superior_cerebellar_peduncle_(brachium_conjunctivum)",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 531,
+      "hemisphere": "unknown",
+      "group": "Cerebellum"
+    },
+    "superior_colliculus": {
+      "en": "superior_colliculus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 507,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "superior_vestibular_nucleus": {
+      "en": "superior_vestibular_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 683,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "suprachiasmatic_nucleus": {
+      "en": "suprachiasmatic_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 160,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "suprageniculate_nucleus_of_thalamus": {
+      "en": "suprageniculate_nucleus_of_thalamus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 512,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "supramammillary_nucleus": {
+      "en": "supramammillary_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 304,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "supraoptic_dicussation": {
+      "en": "supraoptic_dicussation",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 209,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "supraoptic_nucleus": {
+      "en": "supraoptic_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 196,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "supraoptic_region_of_hth": {
+      "en": "supraoptic_region_of_hth",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 181,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "tail_of_caudate": {
+      "en": "tail_of_caudate",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 393,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "temporal_claustrum": {
+      "en": "temporal_claustrum",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 174,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "thalamic_fasciculus": {
+      "en": "thalamic_fasciculus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 322,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "thalamus": {
+      "en": "thalamus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 218,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "trochlear_nucleus": {
+      "en": "trochlear_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 520,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "tuberomammillary_nucleus": {
+      "en": "tuberomammillary_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 256,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "uncal_subiculum": {
+      "en": "uncal_subiculum",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 326,
+      "hemisphere": "unknown",
+      "group": "Neocortex"
+    },
+    "ventral_cochlear_nucleus": {
+      "en": "ventral_cochlear_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 689,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "ventral_division_of_basomedial_nucleus": {
+      "en": "ventral_division_of_basomedial_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 217,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "ventral_medial_geniculate_nucleus": {
+      "en": "ventral_medial_geniculate_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 505,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "ventral_medial_nucleus_of_thalamus": {
+      "en": "ventral_medial_nucleus_of_thalamus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 274,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "ventral_nucleus_of_lateral_lemniscus": {
+      "en": "ventral_nucleus_of_lateral_lemniscus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 599,
+      "hemisphere": "unknown",
+      "group": "Brainstem"
+    },
+    "ventral_pallidus": {
+      "en": "ventral_pallidus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 120,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "ventral_part_of_ventromedial_hypothalamic_nucleus": {
+      "en": "ventral_part_of_ventromedial_hypothalamic_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 244,
+      "hemisphere": "unknown",
+      "group": "Subcortical Nuclei"
+    },
+    "ventral_posterior_inferior_nucleus": {
+      "en": "ventral_posterior_inferior_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 424,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "ventral_posterior_medial_nucleus": {
+      "en": "ventral_posterior_medial_nucleus",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 423,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "ventral_subdivision_of_coa": {
+      "en": "ventral_subdivision_of_coa",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 238,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "ventral_subdivision_of_vlc": {
+      "en": "ventral_subdivision_of_vlc",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 381,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "ventral_tegmental_area": {
+      "en": "ventral_tegmental_area",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 435,
+      "hemisphere": "unknown",
+      "group": "Other"
+    },
+    "white_matter_of_forebrain": {
+      "en": "white_matter_of_forebrain",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 7,
+      "hemisphere": "unknown",
+      "group": "White Matter"
+    },
+    "white_matter_of_hindbrain": {
+      "en": "white_matter_of_hindbrain",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 611,
+      "hemisphere": "unknown",
+      "group": "White Matter"
+    },
+    "white_matter_of_midbrain": {
+      "en": "white_matter_of_midbrain",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 431,
+      "hemisphere": "unknown",
+      "group": "Brainstem"
+    },
+    "zona_incerta": {
+      "en": "zona_incerta",
+      "fr": "",
+      "atlas": "nextbrain",
+      "id": 226,
+      "hemisphere": "unknown",
+      "group": "Other"
+    }
+  }
+}

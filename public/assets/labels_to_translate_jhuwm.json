@@ -1,0 +1,390 @@
+{
+  "atlas": "jhuwm",
+  "total": 48,
+  "labels": {
+    "Anterior corona radiata L": {
+      "en": "Anterior corona radiata L",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 24,
+      "hemisphere": "Left",
+      "group": "Corona Radiata"
+    },
+    "Anterior corona radiata R": {
+      "en": "Anterior corona radiata R",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 25,
+      "hemisphere": "Right",
+      "group": "Corona Radiata"
+    },
+    "Anterior limb of internal capsule L": {
+      "en": "Anterior limb of internal capsule L",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 18,
+      "hemisphere": "Left",
+      "group": "Internal Capsule"
+    },
+    "Anterior limb of internal capsule R": {
+      "en": "Anterior limb of internal capsule R",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 19,
+      "hemisphere": "Right",
+      "group": "Internal Capsule"
+    },
+    "Body of corpus callosum": {
+      "en": "Body of corpus callosum",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 6,
+      "hemisphere": "Center",
+      "group": "Corpus Callosum"
+    },
+    "Cerebral peduncle L": {
+      "en": "Cerebral peduncle L",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 16,
+      "hemisphere": "Left",
+      "group": "Brainstem"
+    },
+    "Cerebral peduncle R": {
+      "en": "Cerebral peduncle R",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 17,
+      "hemisphere": "Right",
+      "group": "Brainstem"
+    },
+    "Cingulum (cingulate gyrus) L": {
+      "en": "Cingulum (cingulate gyrus) L",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 36,
+      "hemisphere": "Left",
+      "group": "Cingulum"
+    },
+    "Cingulum (cingulate gyrus) R": {
+      "en": "Cingulum (cingulate gyrus) R",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 37,
+      "hemisphere": "Right",
+      "group": "Cingulum"
+    },
+    "Cingulum (hippocampus) L": {
+      "en": "Cingulum (hippocampus) L",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 38,
+      "hemisphere": "Left",
+      "group": "Cingulum"
+    },
+    "Cingulum (hippocampus) R": {
+      "en": "Cingulum (hippocampus) R",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 39,
+      "hemisphere": "Right",
+      "group": "Cingulum"
+    },
+    "Corticospinal tract L": {
+      "en": "Corticospinal tract L",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 10,
+      "hemisphere": "Left",
+      "group": "Corticospinal"
+    },
+    "Corticospinal tract R": {
+      "en": "Corticospinal tract R",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 11,
+      "hemisphere": "Right",
+      "group": "Corticospinal"
+    },
+    "External capsule L": {
+      "en": "External capsule L",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 34,
+      "hemisphere": "Left",
+      "group": "External Capsule"
+    },
+    "External capsule R": {
+      "en": "External capsule R",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 35,
+      "hemisphere": "Right",
+      "group": "External Capsule"
+    },
+    "Fornix (column and body) L": {
+      "en": "Fornix (column and body) L",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 8,
+      "hemisphere": "Left",
+      "group": "Fornix"
+    },
+    "Fornix (column and body) R": {
+      "en": "Fornix (column and body) R",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 9,
+      "hemisphere": "Right",
+      "group": "Fornix"
+    },
+    "Fornix (cres)/Stria terminalis L": {
+      "en": "Fornix (cres)/Stria terminalis L",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 40,
+      "hemisphere": "Left",
+      "group": "Fornix"
+    },
+    "Fornix (cres)/Stria terminalis R": {
+      "en": "Fornix (cres)/Stria terminalis R",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 41,
+      "hemisphere": "Right",
+      "group": "Fornix"
+    },
+    "Genu of corpus callosum": {
+      "en": "Genu of corpus callosum",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 5,
+      "hemisphere": "Center",
+      "group": "Corpus Callosum"
+    },
+    "Medial lemniscus L": {
+      "en": "Medial lemniscus L",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 12,
+      "hemisphere": "Left",
+      "group": "Brainstem"
+    },
+    "Medial lemniscus R": {
+      "en": "Medial lemniscus R",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 13,
+      "hemisphere": "Right",
+      "group": "Brainstem"
+    },
+    "Middle cerebellar peduncle L": {
+      "en": "Middle cerebellar peduncle L",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 1,
+      "hemisphere": "Left",
+      "group": "Brainstem"
+    },
+    "Middle cerebellar peduncle R": {
+      "en": "Middle cerebellar peduncle R",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 2,
+      "hemisphere": "Right",
+      "group": "Brainstem"
+    },
+    "Pontine crossing tract L": {
+      "en": "Pontine crossing tract L",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 3,
+      "hemisphere": "Left",
+      "group": "Brainstem"
+    },
+    "Pontine crossing tract R": {
+      "en": "Pontine crossing tract R",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 4,
+      "hemisphere": "Right",
+      "group": "Brainstem"
+    },
+    "Posterior corona radiata L": {
+      "en": "Posterior corona radiata L",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 28,
+      "hemisphere": "Left",
+      "group": "Corona Radiata"
+    },
+    "Posterior corona radiata R": {
+      "en": "Posterior corona radiata R",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 29,
+      "hemisphere": "Right",
+      "group": "Corona Radiata"
+    },
+    "Posterior limb of internal capsule L": {
+      "en": "Posterior limb of internal capsule L",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 20,
+      "hemisphere": "Left",
+      "group": "Internal Capsule"
+    },
+    "Posterior limb of internal capsule R": {
+      "en": "Posterior limb of internal capsule R",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 21,
+      "hemisphere": "Right",
+      "group": "Internal Capsule"
+    },
+    "Posterior thalamic radiation L": {
+      "en": "Posterior thalamic radiation L",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 30,
+      "hemisphere": "Left",
+      "group": "Thalamic Radiation"
+    },
+    "Posterior thalamic radiation R": {
+      "en": "Posterior thalamic radiation R",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 31,
+      "hemisphere": "Right",
+      "group": "Thalamic Radiation"
+    },
+    "Retrolenticular part of internal capsule L": {
+      "en": "Retrolenticular part of internal capsule L",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 22,
+      "hemisphere": "Left",
+      "group": "Internal Capsule"
+    },
+    "Retrolenticular part of internal capsule R": {
+      "en": "Retrolenticular part of internal capsule R",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 23,
+      "hemisphere": "Right",
+      "group": "Internal Capsule"
+    },
+    "Sagittal stratum L": {
+      "en": "Sagittal stratum L",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 32,
+      "hemisphere": "Left",
+      "group": "Sagittal Stratum"
+    },
+    "Sagittal stratum R": {
+      "en": "Sagittal stratum R",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 33,
+      "hemisphere": "Right",
+      "group": "Sagittal Stratum"
+    },
+    "Splenium of corpus callosum": {
+      "en": "Splenium of corpus callosum",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 7,
+      "hemisphere": "Center",
+      "group": "Corpus Callosum"
+    },
+    "Superior cerebellar peduncle L": {
+      "en": "Superior cerebellar peduncle L",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 14,
+      "hemisphere": "Left",
+      "group": "Brainstem"
+    },
+    "Superior cerebellar peduncle R": {
+      "en": "Superior cerebellar peduncle R",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 15,
+      "hemisphere": "Right",
+      "group": "Brainstem"
+    },
+    "Superior corona radiata L": {
+      "en": "Superior corona radiata L",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 26,
+      "hemisphere": "Left",
+      "group": "Corona Radiata"
+    },
+    "Superior corona radiata R": {
+      "en": "Superior corona radiata R",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 27,
+      "hemisphere": "Right",
+      "group": "Corona Radiata"
+    },
+    "Superior fronto-occipital fasciculus L": {
+      "en": "Superior fronto-occipital fasciculus L",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 44,
+      "hemisphere": "Left",
+      "group": "Superior Fronto-Occipital Fasciculus"
+    },
+    "Superior fronto-occipital fasciculus R": {
+      "en": "Superior fronto-occipital fasciculus R",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 45,
+      "hemisphere": "Right",
+      "group": "Superior Fronto-Occipital Fasciculus"
+    },
+    "Superior longitudinal fasciculus L": {
+      "en": "Superior longitudinal fasciculus L",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 42,
+      "hemisphere": "Left",
+      "group": "Superior Longitudinal Fasciculus"
+    },
+    "Superior longitudinal fasciculus R": {
+      "en": "Superior longitudinal fasciculus R",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 43,
+      "hemisphere": "Right",
+      "group": "Superior Longitudinal Fasciculus"
+    },
+    "Tapetum": {
+      "en": "Tapetum",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 48,
+      "hemisphere": "Center",
+      "group": "Tapetum"
+    },
+    "Uncinate fasciculus L": {
+      "en": "Uncinate fasciculus L",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 46,
+      "hemisphere": "Left",
+      "group": "Uncinate Fasciculus"
+    },
+    "Uncinate fasciculus R": {
+      "en": "Uncinate fasciculus R",
+      "fr": "",
+      "atlas": "jhuwm",
+      "id": 47,
+      "hemisphere": "Right",
+      "group": "Uncinate Fasciculus"
+    }
+  }
+}
