@@ -152,7 +152,7 @@ export async function loadWebPVolume(
     }
   }
 
-  const fortranOrder = true;
+  const fortranOrder = false;
   const shapeOut = hasRgb ? [zDim, yDim, xDim, 3] : [zDim, yDim, xDim];
   const dtype = is_uint16 ? '<u2' : '|u1';
 
