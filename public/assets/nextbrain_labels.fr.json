@@ -1,0 +1,10325 @@
+[
+  {
+    "id": 0,
+    "name": "Inconnu",
+    "color": {
+      "hex": "#000000",
+      "rgb": {
+        "r": 0,
+        "g": 0,
+        "b": 0
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 7,
+    "name": "substance blanche du cerveau antérieur",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "White Matter",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 48,
+    "name": "tête du caudé",
+    "color": {
+      "hex": "#91a06e",
+      "rgb": {
+        "r": 145,
+        "g": 160,
+        "b": 110
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 50,
+    "name": "corne antérieure du ventricule latérale",
+    "color": {
+      "hex": "#231f20",
+      "rgb": {
+        "r": 35,
+        "g": 31,
+        "b": 32
+      }
+    },
+    "group": "CSF/Ventricles",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 68,
+    "name": "cloison pellucide",
+    "color": {
+      "hex": "#6d6e70",
+      "rgb": {
+        "r": 109,
+        "g": 110,
+        "b": 112
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 79,
+    "name": "putamen",
+    "color": {
+      "hex": "#a8b485",
+      "rgb": {
+        "r": 168,
+        "g": 180,
+        "b": 133
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 99,
+    "name": "noyau olfactif antérieur",
+    "color": {
+      "hex": "#aa9dc6",
+      "rgb": {
+        "r": 170,
+        "g": 157,
+        "b": 198
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 100,
+    "name": "tubercule olfactif",
+    "color": {
+      "hex": "#9988bb",
+      "rgb": {
+        "r": 153,
+        "g": 136,
+        "b": 187
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 101,
+    "name": "noyau du noyau accumbens",
+    "color": {
+      "hex": "#91a06e",
+      "rgb": {
+        "r": 145,
+        "g": 160,
+        "b": 110
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 102,
+    "name": "claustrum",
+    "color": {
+      "hex": "#aadbce",
+      "rgb": {
+        "r": 170,
+        "g": 219,
+        "b": 206
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 103,
+    "name": "noyau septal médial",
+    "color": {
+      "hex": "#c3c286",
+      "rgb": {
+        "r": 195,
+        "g": 194,
+        "b": 134
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 108,
+    "name": "noyau basal de Meynert",
+    "color": {
+      "hex": "#8f8e42",
+      "rgb": {
+        "r": 143,
+        "g": 142,
+        "b": 66
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 111,
+    "name": "bande diagonale",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 113,
+    "name": "strie olfactif latérale",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 114,
+    "name": "nerf optique",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 117,
+    "name": "lit du noyau de la strie terminale",
+    "color": {
+      "hex": "#a9d7ae",
+      "rgb": {
+        "r": 169,
+        "g": 215,
+        "b": 174
+      }
+    },
+    "group": "White Matter",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 118,
+    "name": "corps du caudé",
+    "color": {
+      "hex": "#99a677",
+      "rgb": {
+        "r": 153,
+        "g": 166,
+        "b": 119
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 119,
+    "name": "segment externe du globus pallidus",
+    "color": {
+      "hex": "#d7e0bf",
+      "rgb": {
+        "r": 215,
+        "g": 224,
+        "b": 191
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 120,
+    "name": "pallidus ventral",
+    "color": {
+      "hex": "#c1cea7",
+      "rgb": {
+        "r": 193,
+        "g": 206,
+        "b": 167
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 125,
+    "name": "zone olfactif latérale",
+    "color": {
+      "hex": "#8a7ab1",
+      "rgb": {
+        "r": 138,
+        "g": 122,
+        "b": 177
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 128,
+    "name": "substance innominée",
+    "color": {
+      "hex": "#caca92",
+      "rgb": {
+        "r": 202,
+        "g": 202,
+        "b": 146
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 130,
+    "name": "commissure antérieure",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "White Matter",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 147,
+    "name": "région préoptique du thalamus",
+    "color": {
+      "hex": "#dbabc8",
+      "rgb": {
+        "r": 219,
+        "g": 171,
+        "b": 200
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 149,
+    "name": "zone préoptique latérale",
+    "color": {
+      "hex": "#dbabc8",
+      "rgb": {
+        "r": 219,
+        "g": 171,
+        "b": 200
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 150,
+    "name": "noyau préoptique médian",
+    "color": {
+      "hex": "#c178a2",
+      "rgb": {
+        "r": 193,
+        "g": 120,
+        "b": 162
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 157,
+    "name": "layer iii du piriform cortex",
+    "color": {
+      "hex": "#9988bb",
+      "rgb": {
+        "r": 153,
+        "g": 136,
+        "b": 187
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 160,
+    "name": "suprachiasmatic noyau",
+    "color": {
+      "hex": "#cf97b9",
+      "rgb": {
+        "r": 207,
+        "g": 151,
+        "b": 185
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 161,
+    "name": "optique chiasm",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 174,
+    "name": "temporal claustrum",
+    "color": {
+      "hex": "#66c4af",
+      "rgb": {
+        "r": 102,
+        "g": 196,
+        "b": 175
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 181,
+    "name": "supraoptic région du thalamus",
+    "color": {
+      "hex": "#cf97b9",
+      "rgb": {
+        "r": 207,
+        "g": 151,
+        "b": 185
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 184,
+    "name": "strie terminale",
+    "color": {
+      "hex": "#c7c7c7",
+      "rgb": {
+        "r": 199,
+        "g": 199,
+        "b": 199
+      }
+    },
+    "group": "White Matter",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 190,
+    "name": "magnocellular division du reticular noyau",
+    "color": {
+      "hex": "#b067a9",
+      "rgb": {
+        "r": 176,
+        "g": 103,
+        "b": 169
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 191,
+    "name": "parvocellular division du reticular noyau (perireticular noyau)",
+    "color": {
+      "hex": "#bf89bc",
+      "rgb": {
+        "r": 191,
+        "g": 137,
+        "b": 188
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 192,
+    "name": "médial préoptique noyau",
+    "color": {
+      "hex": "#cf97b9",
+      "rgb": {
+        "r": 207,
+        "g": 151,
+        "b": 185
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 193,
+    "name": "antérieur hypothalamic noyau",
+    "color": {
+      "hex": "#cf97b9",
+      "rgb": {
+        "r": 207,
+        "g": 151,
+        "b": 185
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 194,
+    "name": "paraventricular noyau du hypothalamus",
+    "color": {
+      "hex": "#a66b8e",
+      "rgb": {
+        "r": 166,
+        "g": 107,
+        "b": 142
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 196,
+    "name": "supraoptic noyau",
+    "color": {
+      "hex": "#7d526f",
+      "rgb": {
+        "r": 125,
+        "g": 82,
+        "b": 111
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 199,
+    "name": "fornix",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 201,
+    "name": "strie medullaris du thalamus",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 206,
+    "name": "internal segment du globus pallidus",
+    "color": {
+      "hex": "#d0d9b2",
+      "rgb": {
+        "r": 208,
+        "g": 217,
+        "b": 178
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 207,
+    "name": "periventricular noyau supraoptic portion",
+    "color": {
+      "hex": "#dbabc8",
+      "rgb": {
+        "r": 219,
+        "g": 171,
+        "b": 200
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 208,
+    "name": "optique tract",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "White Matter",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 209,
+    "name": "supraoptic dicussation",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 214,
+    "name": "amygdaloid complex",
+    "color": {
+      "hex": "#c9e2b1",
+      "rgb": {
+        "r": 201,
+        "g": 226,
+        "b": 177
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 215,
+    "name": "antérieur amygdaloid zone",
+    "color": {
+      "hex": "#c0dd9d",
+      "rgb": {
+        "r": 192,
+        "g": 221,
+        "b": 157
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 216,
+    "name": "basolateral noyau (basal noyau)",
+    "color": {
+      "hex": "#89ba46",
+      "rgb": {
+        "r": 137,
+        "g": 186,
+        "b": 70
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 217,
+    "name": "ventral division du basomedial noyau",
+    "color": {
+      "hex": "#89ba46",
+      "rgb": {
+        "r": 137,
+        "g": 186,
+        "b": 70
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 218,
+    "name": "thalamus",
+    "color": {
+      "hex": "#e4cce3",
+      "rgb": {
+        "r": 228,
+        "g": 204,
+        "b": 227
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 219,
+    "name": "anterodorsal noyau du thalamus",
+    "color": {
+      "hex": "#b67bb4",
+      "rgb": {
+        "r": 182,
+        "g": 123,
+        "b": 180
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 220,
+    "name": "anteroventral noyau du thalamus",
+    "color": {
+      "hex": "#b067a9",
+      "rgb": {
+        "r": 176,
+        "g": 103,
+        "b": 169
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 221,
+    "name": "parataenial noyau du thalamus",
+    "color": {
+      "hex": "#b67bb4",
+      "rgb": {
+        "r": 182,
+        "g": 123,
+        "b": 180
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 222,
+    "name": "parvocellular division du va",
+    "color": {
+      "hex": "#a554a0",
+      "rgb": {
+        "r": 165,
+        "g": 84,
+        "b": 160
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 223,
+    "name": "fasciculosus noyau du thalamus",
+    "color": {
+      "hex": "#b67bb4",
+      "rgb": {
+        "r": 182,
+        "g": 123,
+        "b": 180
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 224,
+    "name": "rhomboid (central) noyau du thalamus",
+    "color": {
+      "hex": "#b67bb4",
+      "rgb": {
+        "r": 182,
+        "g": 123,
+        "b": 180
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 225,
+    "name": "paraventricular noyau",
+    "color": {
+      "hex": "#b067a9",
+      "rgb": {
+        "r": 176,
+        "g": 103,
+        "b": 169
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 226,
+    "name": "zona incerta",
+    "color": {
+      "hex": "#b067a9",
+      "rgb": {
+        "r": 176,
+        "g": 103,
+        "b": 169
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 227,
+    "name": "periventricular noyau tuberal portion",
+    "color": {
+      "hex": "#ddb5ce",
+      "rgb": {
+        "r": 221,
+        "g": 181,
+        "b": 206
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 228,
+    "name": "juxtaparaventricular latérale hypothalamic zone",
+    "color": {
+      "hex": "#cf97b9",
+      "rgb": {
+        "r": 207,
+        "g": 151,
+        "b": 185
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 229,
+    "name": "dorsomedial hypothalamic noyau",
+    "color": {
+      "hex": "#cf97b9",
+      "rgb": {
+        "r": 207,
+        "g": 151,
+        "b": 185
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 230,
+    "name": "latérale hypothalamic zone tuberal part",
+    "color": {
+      "hex": "#dbabc8",
+      "rgb": {
+        "r": 219,
+        "g": 171,
+        "b": 200
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 232,
+    "name": "pallidohypothalamic zone",
+    "color": {
+      "hex": "#cf97b9",
+      "rgb": {
+        "r": 207,
+        "g": 151,
+        "b": 185
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 234,
+    "name": "médial corticohypothalamic tract",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 238,
+    "name": "ventral subdivision du coa",
+    "color": {
+      "hex": "#89ba46",
+      "rgb": {
+        "r": 137,
+        "g": 186,
+        "b": 70
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 240,
+    "name": "paralaminar noyau",
+    "color": {
+      "hex": "#92c851",
+      "rgb": {
+        "r": 146,
+        "g": 200,
+        "b": 81
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 242,
+    "name": "amygdalocortical (corticoamygdaloid) transition zone",
+    "color": {
+      "hex": "#e39e67",
+      "rgb": {
+        "r": 227,
+        "g": 158,
+        "b": 103
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 243,
+    "name": "dorsal part du ventromedial hypothalamic noyau",
+    "color": {
+      "hex": "#c178a2",
+      "rgb": {
+        "r": 193,
+        "g": 120,
+        "b": 162
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 244,
+    "name": "ventral part du ventromedial hypothalamic noyau",
+    "color": {
+      "hex": "#a66b8e",
+      "rgb": {
+        "r": 166,
+        "g": 107,
+        "b": 142
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 245,
+    "name": "arcuate noyau du hypothalamus",
+    "color": {
+      "hex": "#c484a9",
+      "rgb": {
+        "r": 196,
+        "g": 132,
+        "b": 169
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 246,
+    "name": "inferior thalamic peduncle",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 252,
+    "name": "anteromedial noyau du thalamus",
+    "color": {
+      "hex": "#b67bb4",
+      "rgb": {
+        "r": 182,
+        "g": 123,
+        "b": 180
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 253,
+    "name": "reuniens noyau (medioventral noyau) du thalamus",
+    "color": {
+      "hex": "#95498a",
+      "rgb": {
+        "r": 149,
+        "g": 73,
+        "b": 138
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 254,
+    "name": "reticular noyau du thalamus",
+    "color": {
+      "hex": "#a554a0",
+      "rgb": {
+        "r": 165,
+        "g": 84,
+        "b": 160
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 255,
+    "name": "central part du ventromedial hypothalamic noyau",
+    "color": {
+      "hex": "#b57197",
+      "rgb": {
+        "r": 181,
+        "g": 113,
+        "b": 151
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 256,
+    "name": "tuberomammillary noyau",
+    "color": {
+      "hex": "#b57197",
+      "rgb": {
+        "r": 181,
+        "g": 113,
+        "b": 151
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 268,
+    "name": "latérale tuberal nuclei",
+    "color": {
+      "hex": "#915e7e",
+      "rgb": {
+        "r": 145,
+        "g": 94,
+        "b": 126
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 274,
+    "name": "ventral médial noyau du thalamus",
+    "color": {
+      "hex": "#9e4c94",
+      "rgb": {
+        "r": 158,
+        "g": 76,
+        "b": 148
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 275,
+    "name": "posterior hypothalamic noyau",
+    "color": {
+      "hex": "#d692ba",
+      "rgb": {
+        "r": 214,
+        "g": 146,
+        "b": 186
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 276,
+    "name": "mammillothalamic tract",
+    "color": {
+      "hex": "#bebebe",
+      "rgb": {
+        "r": 190,
+        "g": 190,
+        "b": 190
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 277,
+    "name": "médial subdivision du central noyau",
+    "color": {
+      "hex": "#afd58a",
+      "rgb": {
+        "r": 175,
+        "g": 213,
+        "b": 138
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 278,
+    "name": "latérale subdivision du central noyau",
+    "color": {
+      "hex": "#afd58a",
+      "rgb": {
+        "r": 175,
+        "g": 213,
+        "b": 138
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 279,
+    "name": "rostral subdivision du médial noyau",
+    "color": {
+      "hex": "#9ccc66",
+      "rgb": {
+        "r": 156,
+        "g": 204,
+        "b": 102
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 282,
+    "name": "magnocellular (médial) division du md",
+    "color": {
+      "hex": "#a554a0",
+      "rgb": {
+        "r": 165,
+        "g": 84,
+        "b": 160
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 283,
+    "name": "magnocellular division du va",
+    "color": {
+      "hex": "#9e4c94",
+      "rgb": {
+        "r": 158,
+        "g": 76,
+        "b": 148
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 284,
+    "name": "central médial noyau du thalamus",
+    "color": {
+      "hex": "#b67bb4",
+      "rgb": {
+        "r": 182,
+        "g": 123,
+        "b": 180
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 285,
+    "name": "paracentral noyau du thalamus",
+    "color": {
+      "hex": "#b67bb4",
+      "rgb": {
+        "r": 182,
+        "g": 123,
+        "b": 180
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 286,
+    "name": "intermediodorsal noyau du thalamus",
+    "color": {
+      "hex": "#b067a9",
+      "rgb": {
+        "r": 176,
+        "g": 103,
+        "b": 169
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 295,
+    "name": "amygdalostriatal transition zone",
+    "color": {
+      "hex": "#e3a675",
+      "rgb": {
+        "r": 227,
+        "g": 166,
+        "b": 117
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 297,
+    "name": "latérale hypothalamic zone posterior part",
+    "color": {
+      "hex": "#c484a9",
+      "rgb": {
+        "r": 196,
+        "g": 132,
+        "b": 169
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 298,
+    "name": "mammillary peduncle",
+    "color": {
+      "hex": "#6e6e6e",
+      "rgb": {
+        "r": 110,
+        "g": 110,
+        "b": 110
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 301,
+    "name": "amygdalohippocampal zone",
+    "color": {
+      "hex": "#89ba46",
+      "rgb": {
+        "r": 137,
+        "g": 186,
+        "b": 70
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 303,
+    "name": "central dorsal noyau du thalamus",
+    "color": {
+      "hex": "#b67bb4",
+      "rgb": {
+        "r": 182,
+        "g": 123,
+        "b": 180
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 304,
+    "name": "supramammillary noyau",
+    "color": {
+      "hex": "#a66b8e",
+      "rgb": {
+        "r": 166,
+        "g": 107,
+        "b": 142
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 305,
+    "name": "latérale part du médial mammillary noyau",
+    "color": {
+      "hex": "#9c6a86",
+      "rgb": {
+        "r": 156,
+        "g": 106,
+        "b": 134
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 306,
+    "name": "médial part du médial mammillary noyau",
+    "color": {
+      "hex": "#b57197",
+      "rgb": {
+        "r": 181,
+        "g": 113,
+        "b": 151
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 307,
+    "name": "basal division du médial mammillary noyau",
+    "color": {
+      "hex": "#a05a82",
+      "rgb": {
+        "r": 160,
+        "g": 90,
+        "b": 130
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 308,
+    "name": "latérale mammillary noyau",
+    "color": {
+      "hex": "#9d6585",
+      "rgb": {
+        "r": 157,
+        "g": 101,
+        "b": 133
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 309,
+    "name": "lenticular fasciculus",
+    "color": {
+      "hex": "#878787",
+      "rgb": {
+        "r": 135,
+        "g": 135,
+        "b": 135
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 310,
+    "name": "substantia nigra reticular part",
+    "color": {
+      "hex": "#6ca9bf",
+      "rgb": {
+        "r": 108,
+        "g": 169,
+        "b": 191
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 312,
+    "name": "central part du médial division du md",
+    "color": {
+      "hex": "#9f4d95",
+      "rgb": {
+        "r": 159,
+        "g": 77,
+        "b": 149
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 313,
+    "name": "parvocellular (central) division du md",
+    "color": {
+      "hex": "#b067a9",
+      "rgb": {
+        "r": 176,
+        "g": 103,
+        "b": 169
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 314,
+    "name": "rostral division du vl",
+    "color": {
+      "hex": "#b067a9",
+      "rgb": {
+        "r": 176,
+        "g": 103,
+        "b": 169
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 315,
+    "name": "médial portion du sth",
+    "color": {
+      "hex": "#a78db4",
+      "rgb": {
+        "r": 167,
+        "g": 141,
+        "b": 180
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 316,
+    "name": "laterodorsal portion du sth",
+    "color": {
+      "hex": "#9881a5",
+      "rgb": {
+        "r": 152,
+        "g": 129,
+        "b": 165
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 320,
+    "name": "amygdalohippocampal transition zone",
+    "color": {
+      "hex": "#e7b080",
+      "rgb": {
+        "r": 231,
+        "g": 176,
+        "b": 128
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 321,
+    "name": "lateroventral portion du sth",
+    "color": {
+      "hex": "#8a7595",
+      "rgb": {
+        "r": 138,
+        "g": 117,
+        "b": 149
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 322,
+    "name": "thalamic fasciculus",
+    "color": {
+      "hex": "#aaaaaa",
+      "rgb": {
+        "r": 170,
+        "g": 170,
+        "b": 170
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 326,
+    "name": "uncal subiculum",
+    "color": {
+      "hex": "#9988bb",
+      "rgb": {
+        "r": 153,
+        "g": 136,
+        "b": 187
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 339,
+    "name": "stratum lacunosum-moleculare du uncal ca1",
+    "color": {
+      "hex": "#d1cee2",
+      "rgb": {
+        "r": 209,
+        "g": 206,
+        "b": 226
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 340,
+    "name": "stratum radiatum du uncal ca1",
+    "color": {
+      "hex": "#e6e6ec",
+      "rgb": {
+        "r": 230,
+        "g": 230,
+        "b": 236
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 341,
+    "name": "stratum pyramidale du uncal ca1",
+    "color": {
+      "hex": "#694f8c",
+      "rgb": {
+        "r": 105,
+        "g": 79,
+        "b": 140
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 342,
+    "name": "stratum oriens du uncal ca1",
+    "color": {
+      "hex": "#8a7ab1",
+      "rgb": {
+        "r": 138,
+        "g": 122,
+        "b": 177
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 343,
+    "name": "stratum lacunosum-moleculare du rostral ca1",
+    "color": {
+      "hex": "#d1cee2",
+      "rgb": {
+        "r": 209,
+        "g": 206,
+        "b": 226
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 344,
+    "name": "stratum radiatum du rostral ca1",
+    "color": {
+      "hex": "#e6e6ec",
+      "rgb": {
+        "r": 230,
+        "g": 230,
+        "b": 236
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 345,
+    "name": "stratum pyramidale du rostral ca1",
+    "color": {
+      "hex": "#694f8c",
+      "rgb": {
+        "r": 105,
+        "g": 79,
+        "b": 140
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 346,
+    "name": "stratum oriens du rostral ca1",
+    "color": {
+      "hex": "#8a7ab1",
+      "rgb": {
+        "r": 138,
+        "g": 122,
+        "b": 177
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 347,
+    "name": "rostral subiculum",
+    "color": {
+      "hex": "#9988bb",
+      "rgb": {
+        "r": 153,
+        "g": 136,
+        "b": 187
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 349,
+    "name": "posteroventral putamen",
+    "color": {
+      "hex": "#a8b485",
+      "rgb": {
+        "r": 168,
+        "g": 180,
+        "b": 133
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 350,
+    "name": "dorsal subdivision du vlc",
+    "color": {
+      "hex": "#b067a9",
+      "rgb": {
+        "r": 176,
+        "g": 103,
+        "b": 169
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 352,
+    "name": "substantia nigra compact part",
+    "color": {
+      "hex": "#43808f",
+      "rgb": {
+        "r": 67,
+        "g": 128,
+        "b": 143
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 354,
+    "name": "alveus",
+    "color": {
+      "hex": "#cfcfcf",
+      "rgb": {
+        "r": 207,
+        "g": 207,
+        "b": 207
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 364,
+    "name": "molecular layer du uncal dentate gyrus",
+    "color": {
+      "hex": "#e6e6ec",
+      "rgb": {
+        "r": 230,
+        "g": 230,
+        "b": 236
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 365,
+    "name": "granular layer du uncal dentate gyrus",
+    "color": {
+      "hex": "#543e74",
+      "rgb": {
+        "r": 84,
+        "g": 62,
+        "b": 116
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 367,
+    "name": "polyform layer du uncal dentate gyrus",
+    "color": {
+      "hex": "#aa9dc6",
+      "rgb": {
+        "r": 170,
+        "g": 157,
+        "b": 198
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 368,
+    "name": "stratum lacunosum-moleculare du uncal ca2",
+    "color": {
+      "hex": "#d1cee2",
+      "rgb": {
+        "r": 209,
+        "g": 206,
+        "b": 226
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 369,
+    "name": "stratum radiatum du uncal ca2",
+    "color": {
+      "hex": "#e6e6ec",
+      "rgb": {
+        "r": 230,
+        "g": 230,
+        "b": 236
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 370,
+    "name": "stratum pyramidale du uncal ca2",
+    "color": {
+      "hex": "#5d457f",
+      "rgb": {
+        "r": 93,
+        "g": 69,
+        "b": 127
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 371,
+    "name": "stratum oriens du uncal ca2",
+    "color": {
+      "hex": "#8a7ab1",
+      "rgb": {
+        "r": 138,
+        "g": 122,
+        "b": 177
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 372,
+    "name": "stratum lacunosum-moleculare du uncal ca3",
+    "color": {
+      "hex": "#d1cee2",
+      "rgb": {
+        "r": 209,
+        "g": 206,
+        "b": 226
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 373,
+    "name": "stratum lucidum du uncal ca3",
+    "color": {
+      "hex": "#e6e6ec",
+      "rgb": {
+        "r": 230,
+        "g": 230,
+        "b": 236
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 374,
+    "name": "stratum pyramidale du uncal ca3",
+    "color": {
+      "hex": "#614884",
+      "rgb": {
+        "r": 97,
+        "g": 72,
+        "b": 132
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 375,
+    "name": "stratum oriens du uncal ca3",
+    "color": {
+      "hex": "#8a7ab1",
+      "rgb": {
+        "r": 138,
+        "g": 122,
+        "b": 177
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 377,
+    "name": "latérale noyau",
+    "color": {
+      "hex": "#a6d17a",
+      "rgb": {
+        "r": 166,
+        "g": 209,
+        "b": 122
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 378,
+    "name": "latérale dorsal noyau du thalamus",
+    "color": {
+      "hex": "#b67bb4",
+      "rgb": {
+        "r": 182,
+        "g": 123,
+        "b": 180
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 379,
+    "name": "densocelllular (paralamellar) division du md",
+    "color": {
+      "hex": "#b067a9",
+      "rgb": {
+        "r": 176,
+        "g": 103,
+        "b": 169
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 380,
+    "name": "multiform (latérale) division du md",
+    "color": {
+      "hex": "#b067a9",
+      "rgb": {
+        "r": 176,
+        "g": 103,
+        "b": 169
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 381,
+    "name": "ventral subdivision du vlc",
+    "color": {
+      "hex": "#b67bb4",
+      "rgb": {
+        "r": 182,
+        "g": 123,
+        "b": 180
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 382,
+    "name": "médial subdivision du vlc (zone x)",
+    "color": {
+      "hex": "#bf89bc",
+      "rgb": {
+        "r": 191,
+        "g": 137,
+        "b": 188
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 384,
+    "name": "midbrain (mesencephalon)",
+    "color": {
+      "hex": "#afd0dd",
+      "rgb": {
+        "r": 175,
+        "g": 208,
+        "b": 221
+      }
+    },
+    "group": "Brainstem",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 385,
+    "name": "red noyau",
+    "color": {
+      "hex": "#6ca9bf",
+      "rgb": {
+        "r": 108,
+        "g": 169,
+        "b": 191
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 386,
+    "name": "root du oculomotor nerf",
+    "color": {
+      "hex": "#d0d0d1",
+      "rgb": {
+        "r": 208,
+        "g": 208,
+        "b": 209
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 393,
+    "name": "tail du caudé",
+    "color": {
+      "hex": "#91a06e",
+      "rgb": {
+        "r": 145,
+        "g": 160,
+        "b": 110
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 394,
+    "name": "rostral division du ventral posterior latérale noyau",
+    "color": {
+      "hex": "#9e4c94",
+      "rgb": {
+        "r": 158,
+        "g": 76,
+        "b": 148
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 395,
+    "name": "parvocellular division du vpm",
+    "color": {
+      "hex": "#8c4685",
+      "rgb": {
+        "r": 140,
+        "g": 70,
+        "b": 133
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 396,
+    "name": "latérale division du centromedian noyau du thalamus",
+    "color": {
+      "hex": "#b67bb4",
+      "rgb": {
+        "r": 182,
+        "g": 123,
+        "b": 180
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 397,
+    "name": "médial division du centromedian noyau du thalamus",
+    "color": {
+      "hex": "#bf89bc",
+      "rgb": {
+        "r": 191,
+        "g": 137,
+        "b": 188
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 398,
+    "name": "parafascicular noyau du thalamus",
+    "color": {
+      "hex": "#b067a9",
+      "rgb": {
+        "r": 176,
+        "g": 103,
+        "b": 169
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 399,
+    "name": "periventricular zone du thalamus",
+    "color": {
+      "hex": "#b067a9",
+      "rgb": {
+        "r": 176,
+        "g": 103,
+        "b": 169
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 400,
+    "name": "noyau du the field du forel",
+    "color": {
+      "hex": "#b67bb4",
+      "rgb": {
+        "r": 182,
+        "g": 123,
+        "b": 180
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 401,
+    "name": "parabrachial pigmented noyau",
+    "color": {
+      "hex": "#56a1bb",
+      "rgb": {
+        "r": 86,
+        "g": 161,
+        "b": 187
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 403,
+    "name": "cerebellothalamic tract",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 404,
+    "name": "molecular layer du rostral dentate gyrus",
+    "color": {
+      "hex": "#e6e6ec",
+      "rgb": {
+        "r": 230,
+        "g": 230,
+        "b": 236
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 405,
+    "name": "granular layer du rostral dentate gyrus",
+    "color": {
+      "hex": "#543e74",
+      "rgb": {
+        "r": 84,
+        "g": 62,
+        "b": 116
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 407,
+    "name": "polyform layer du rostral dentate gyrus",
+    "color": {
+      "hex": "#aa9dc6",
+      "rgb": {
+        "r": 170,
+        "g": 157,
+        "b": 198
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 408,
+    "name": "stratum lacunosum-moleculare du rostral ca2",
+    "color": {
+      "hex": "#d1cee2",
+      "rgb": {
+        "r": 209,
+        "g": 206,
+        "b": 226
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 409,
+    "name": "stratum radiatum du rostral ca2",
+    "color": {
+      "hex": "#e6e6ec",
+      "rgb": {
+        "r": 230,
+        "g": 230,
+        "b": 236
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 410,
+    "name": "stratum pyramidale du rostral ca2",
+    "color": {
+      "hex": "#5d457f",
+      "rgb": {
+        "r": 93,
+        "g": 69,
+        "b": 127
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 411,
+    "name": "stratum oriens du rostral ca2",
+    "color": {
+      "hex": "#8a7ab1",
+      "rgb": {
+        "r": 138,
+        "g": 122,
+        "b": 177
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 412,
+    "name": "fasciculus retroflexus (habenuno-interpeduncular tract)",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 414,
+    "name": "pontine noyau",
+    "color": {
+      "hex": "#6586bf",
+      "rgb": {
+        "r": 101,
+        "g": 134,
+        "b": 191
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 415,
+    "name": "pontocerebellar tract",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Cerebellum",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 418,
+    "name": "stratum lacunosum-moleculare du rostral ca3",
+    "color": {
+      "hex": "#d1cee2",
+      "rgb": {
+        "r": 209,
+        "g": 206,
+        "b": 226
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 419,
+    "name": "stratum lucidum du rostral ca3",
+    "color": {
+      "hex": "#e6e6ec",
+      "rgb": {
+        "r": 230,
+        "g": 230,
+        "b": 236
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 420,
+    "name": "stratum pyramidale du rostral ca3",
+    "color": {
+      "hex": "#614884",
+      "rgb": {
+        "r": 97,
+        "g": 72,
+        "b": 132
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 421,
+    "name": "stratum oriens du rostral ca3",
+    "color": {
+      "hex": "#8a7ab1",
+      "rgb": {
+        "r": 138,
+        "g": 122,
+        "b": 177
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 422,
+    "name": "pyramidal cells du uncal ca4",
+    "color": {
+      "hex": "#725398",
+      "rgb": {
+        "r": 114,
+        "g": 83,
+        "b": 152
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 423,
+    "name": "ventral posterior médial noyau",
+    "color": {
+      "hex": "#9e4c94",
+      "rgb": {
+        "r": 158,
+        "g": 76,
+        "b": 148
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 424,
+    "name": "ventral posterior inferior noyau",
+    "color": {
+      "hex": "#9e4c94",
+      "rgb": {
+        "r": 158,
+        "g": 76,
+        "b": 148
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 425,
+    "name": "latérale division du central latérale noyau",
+    "color": {
+      "hex": "#b67bb4",
+      "rgb": {
+        "r": 182,
+        "g": 123,
+        "b": 180
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 426,
+    "name": "subparafascicular noyau du thalamus",
+    "color": {
+      "hex": "#bf89bc",
+      "rgb": {
+        "r": 191,
+        "g": 137,
+        "b": 188
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 430,
+    "name": "latérale habenular noyau",
+    "color": {
+      "hex": "#b67bb4",
+      "rgb": {
+        "r": 182,
+        "g": 123,
+        "b": 180
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 431,
+    "name": "substance blanche du midbrain",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Brainstem",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 432,
+    "name": "pyramidal cells du rostral ca4",
+    "color": {
+      "hex": "#725398",
+      "rgb": {
+        "r": 114,
+        "g": 83,
+        "b": 152
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 433,
+    "name": "parasubthalamic noyau",
+    "color": {
+      "hex": "#bf89bc",
+      "rgb": {
+        "r": 191,
+        "g": 137,
+        "b": 188
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 435,
+    "name": "ventral tegmental zone",
+    "color": {
+      "hex": "#7eb3c9",
+      "rgb": {
+        "r": 126,
+        "g": 179,
+        "b": 201
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 436,
+    "name": "interpeduncular noyau",
+    "color": {
+      "hex": "#8ebdcd",
+      "rgb": {
+        "r": 142,
+        "g": 189,
+        "b": 205
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 441,
+    "name": "latérale posterior noyau du thalamus",
+    "color": {
+      "hex": "#b067a9",
+      "rgb": {
+        "r": 176,
+        "g": 103,
+        "b": 169
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 442,
+    "name": "basal ventral médial noyau",
+    "color": {
+      "hex": "#9e4c94",
+      "rgb": {
+        "r": 158,
+        "g": 76,
+        "b": 148
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 443,
+    "name": "dorsal division du central latérale noyau",
+    "color": {
+      "hex": "#b67bb4",
+      "rgb": {
+        "r": 182,
+        "g": 123,
+        "b": 180
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 444,
+    "name": "médial habenular noyau",
+    "color": {
+      "hex": "#9e4c94",
+      "rgb": {
+        "r": 158,
+        "g": 76,
+        "b": 148
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 447,
+    "name": "edinger-westphal noyau (accessory oculomotor noyau)",
+    "color": {
+      "hex": "#56a1bb",
+      "rgb": {
+        "r": 86,
+        "g": 161,
+        "b": 187
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 451,
+    "name": "interstitial noyau du cajal",
+    "color": {
+      "hex": "#5298ae",
+      "rgb": {
+        "r": 82,
+        "g": 152,
+        "b": 174
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 454,
+    "name": "antérieur noyau du pulvinar",
+    "color": {
+      "hex": "#b067a9",
+      "rgb": {
+        "r": 176,
+        "g": 103,
+        "b": 169
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 458,
+    "name": "caudal division du ventral posterior latérale noyau",
+    "color": {
+      "hex": "#9e4c94",
+      "rgb": {
+        "r": 158,
+        "g": 76,
+        "b": 148
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 461,
+    "name": "fimbria",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 464,
+    "name": "oculomotor noyau",
+    "color": {
+      "hex": "#478599",
+      "rgb": {
+        "r": 71,
+        "g": 133,
+        "b": 153
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 465,
+    "name": "periaqueductal gray substance",
+    "color": {
+      "hex": "#8ebdcd",
+      "rgb": {
+        "r": 142,
+        "g": 189,
+        "b": 205
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 468,
+    "name": "precommissural noyau",
+    "color": {
+      "hex": "#5298ae",
+      "rgb": {
+        "r": 82,
+        "g": 152,
+        "b": 174
+      }
+    },
+    "group": "White Matter",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 469,
+    "name": "interstitial noyau du posterior commissure",
+    "color": {
+      "hex": "#56a1bb",
+      "rgb": {
+        "r": 86,
+        "g": 161,
+        "b": 187
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 470,
+    "name": "subcommissural organ",
+    "color": {
+      "hex": "#87281a",
+      "rgb": {
+        "r": 135,
+        "g": 40,
+        "b": 26
+      }
+    },
+    "group": "White Matter",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 471,
+    "name": "decussation du superior cerebellar peduncle",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Cerebellum",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 472,
+    "name": "posterior commissure",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "White Matter",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 478,
+    "name": "posterior noyau du thalamus",
+    "color": {
+      "hex": "#b67bb4",
+      "rgb": {
+        "r": 182,
+        "g": 123,
+        "b": 180
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 479,
+    "name": "centromedian noyau du thalamus",
+    "color": {
+      "hex": "#b67bb4",
+      "rgb": {
+        "r": 182,
+        "g": 123,
+        "b": 180
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 484,
+    "name": "dorsal latérale geniculate noyau",
+    "color": {
+      "hex": "#8c4685",
+      "rgb": {
+        "r": 140,
+        "g": 70,
+        "b": 133
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 492,
+    "name": "limitans noyau",
+    "color": {
+      "hex": "#95498a",
+      "rgb": {
+        "r": 149,
+        "g": 73,
+        "b": 138
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 493,
+    "name": "habenular commissure",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "White Matter",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 496,
+    "name": "pretectal région",
+    "color": {
+      "hex": "#a0c7d5",
+      "rgb": {
+        "r": 160,
+        "g": 199,
+        "b": 213
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 498,
+    "name": "peripeduncular noyau",
+    "color": {
+      "hex": "#56a1bb",
+      "rgb": {
+        "r": 86,
+        "g": 161,
+        "b": 187
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 499,
+    "name": "médial lemniscus",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Brainstem",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 504,
+    "name": "dorsal médial geniculate noyau",
+    "color": {
+      "hex": "#b67bb4",
+      "rgb": {
+        "r": 182,
+        "g": 123,
+        "b": 180
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 505,
+    "name": "ventral médial geniculate noyau",
+    "color": {
+      "hex": "#bf89bc",
+      "rgb": {
+        "r": 191,
+        "g": 137,
+        "b": 188
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 506,
+    "name": "pineal corps",
+    "color": {
+      "hex": "#773671",
+      "rgb": {
+        "r": 119,
+        "g": 54,
+        "b": 113
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 507,
+    "name": "superior colliculus",
+    "color": {
+      "hex": "#7eb3c9",
+      "rgb": {
+        "r": 126,
+        "g": 179,
+        "b": 201
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 508,
+    "name": "médial noyau du pulvinar",
+    "color": {
+      "hex": "#b067a9",
+      "rgb": {
+        "r": 176,
+        "g": 103,
+        "b": 169
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 510,
+    "name": "magnocellular (médial) noyau",
+    "color": {
+      "hex": "#b067a9",
+      "rgb": {
+        "r": 176,
+        "g": 103,
+        "b": 169
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 512,
+    "name": "suprageniculate noyau du thalamus",
+    "color": {
+      "hex": "#95498a",
+      "rgb": {
+        "r": 149,
+        "g": 73,
+        "b": 138
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 515,
+    "name": "latérale lemniscus",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Brainstem",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 517,
+    "name": "latérale noyau du pulvinar",
+    "color": {
+      "hex": "#b067a9",
+      "rgb": {
+        "r": 176,
+        "g": 103,
+        "b": 169
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 519,
+    "name": "inferior noyau du pulvinar",
+    "color": {
+      "hex": "#b067a9",
+      "rgb": {
+        "r": 176,
+        "g": 103,
+        "b": 169
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 520,
+    "name": "trochlear noyau",
+    "color": {
+      "hex": "#478599",
+      "rgb": {
+        "r": 71,
+        "g": 133,
+        "b": 153
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 521,
+    "name": "dorsal raphe noyau",
+    "color": {
+      "hex": "#6ca9bf",
+      "rgb": {
+        "r": 108,
+        "g": 169,
+        "b": 191
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 525,
+    "name": "brachium du inferior colliculus",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 526,
+    "name": "brachium du superior colliculus",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 527,
+    "name": "pontine reticular formation",
+    "color": {
+      "hex": "#7893c7",
+      "rgb": {
+        "r": 120,
+        "g": 147,
+        "b": 199
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 528,
+    "name": "médial longitudinal fasciculus",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 531,
+    "name": "superior cerebellar peduncle (brachium conjunctivum)",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Cerebellum",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 535,
+    "name": "root du trochlear nerf",
+    "color": {
+      "hex": "#d0d0d1",
+      "rgb": {
+        "r": 208,
+        "g": 208,
+        "b": 209
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 541,
+    "name": "central noyau du inferior colliculus",
+    "color": {
+      "hex": "#5298ae",
+      "rgb": {
+        "r": 82,
+        "g": 152,
+        "b": 174
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 542,
+    "name": "parabigeminal noyau",
+    "color": {
+      "hex": "#5298ae",
+      "rgb": {
+        "r": 82,
+        "g": 152,
+        "b": 174
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 543,
+    "name": "middle cerebellar peduncle",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Cerebellum",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 546,
+    "name": "latérale parabrachial noyau",
+    "color": {
+      "hex": "#4e78b0",
+      "rgb": {
+        "r": 78,
+        "g": 120,
+        "b": 176
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 558,
+    "name": "molecular layer du caudal dentate gyrus",
+    "color": {
+      "hex": "#e6e6ec",
+      "rgb": {
+        "r": 230,
+        "g": 230,
+        "b": 236
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 559,
+    "name": "granular layer du caudal dentate gyrus",
+    "color": {
+      "hex": "#543e74",
+      "rgb": {
+        "r": 84,
+        "g": 62,
+        "b": 116
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 561,
+    "name": "polyform layer du caudal dentate gyrus",
+    "color": {
+      "hex": "#aa9dc6",
+      "rgb": {
+        "r": 170,
+        "g": 157,
+        "b": 198
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 562,
+    "name": "stratum lacunosum-moleculare du caudal ca1",
+    "color": {
+      "hex": "#d1cee2",
+      "rgb": {
+        "r": 209,
+        "g": 206,
+        "b": 226
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 563,
+    "name": "stratum radiatum du caudal ca1",
+    "color": {
+      "hex": "#e6e6ec",
+      "rgb": {
+        "r": 230,
+        "g": 230,
+        "b": 236
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 564,
+    "name": "stratum pyramidale du caudal ca1",
+    "color": {
+      "hex": "#694f8c",
+      "rgb": {
+        "r": 105,
+        "g": 79,
+        "b": 140
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 565,
+    "name": "stratum oriens du caudal ca1",
+    "color": {
+      "hex": "#8a7ab1",
+      "rgb": {
+        "r": 138,
+        "g": 122,
+        "b": 177
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 566,
+    "name": "stratum lacunosum-moleculare du caudal ca2",
+    "color": {
+      "hex": "#d1cee2",
+      "rgb": {
+        "r": 209,
+        "g": 206,
+        "b": 226
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 567,
+    "name": "stratum radiatum du caudal ca2",
+    "color": {
+      "hex": "#e6e6ec",
+      "rgb": {
+        "r": 230,
+        "g": 230,
+        "b": 236
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 568,
+    "name": "stratum pyramidale du caudal ca2",
+    "color": {
+      "hex": "#614884",
+      "rgb": {
+        "r": 97,
+        "g": 72,
+        "b": 132
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 569,
+    "name": "stratum oriens du caudal ca2",
+    "color": {
+      "hex": "#8a7ab1",
+      "rgb": {
+        "r": 138,
+        "g": 122,
+        "b": 177
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 571,
+    "name": "stratum lacunosum-moleculare du caudal ca3",
+    "color": {
+      "hex": "#d1cee2",
+      "rgb": {
+        "r": 209,
+        "g": 206,
+        "b": 226
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 572,
+    "name": "stratum lucidum du caudal ca3",
+    "color": {
+      "hex": "#e6e6ec",
+      "rgb": {
+        "r": 230,
+        "g": 230,
+        "b": 236
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 573,
+    "name": "stratum pyramidale du caudal ca3",
+    "color": {
+      "hex": "#5d457f",
+      "rgb": {
+        "r": 93,
+        "g": 69,
+        "b": 127
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 574,
+    "name": "stratum oriens du caudal ca3",
+    "color": {
+      "hex": "#8a7ab1",
+      "rgb": {
+        "r": 138,
+        "g": 122,
+        "b": 177
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 575,
+    "name": "pyramidal cells du caudal ca4",
+    "color": {
+      "hex": "#725398",
+      "rgb": {
+        "r": 114,
+        "g": 83,
+        "b": 152
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 576,
+    "name": "caudal subiculum",
+    "color": {
+      "hex": "#9988bb",
+      "rgb": {
+        "r": 153,
+        "g": 136,
+        "b": 187
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 578,
+    "name": "pulvinar du thalamus",
+    "color": {
+      "hex": "#b067a9",
+      "rgb": {
+        "r": 176,
+        "g": 103,
+        "b": 169
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 580,
+    "name": "pons",
+    "color": {
+      "hex": "#afc3db",
+      "rgb": {
+        "r": 175,
+        "g": 195,
+        "b": 219
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 581,
+    "name": "médial parabrachial noyau",
+    "color": {
+      "hex": "#517dbe",
+      "rgb": {
+        "r": 81,
+        "g": 125,
+        "b": 190
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 586,
+    "name": "commissure du inferior colliculus",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 589,
+    "name": "noyau coeruleus",
+    "color": {
+      "hex": "#3a5680",
+      "rgb": {
+        "r": 58,
+        "g": 86,
+        "b": 128
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 591,
+    "name": "central tegmental tract",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 592,
+    "name": "spinal lemniscus in hindbrain",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Brainstem",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 595,
+    "name": "molecular layer du pva",
+    "color": {
+      "hex": "#e1e8f6",
+      "rgb": {
+        "r": 225,
+        "g": 232,
+        "b": 246
+      }
+    },
+    "group": "Cerebellum",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 597,
+    "name": "granular cell layer du pva",
+    "color": {
+      "hex": "#064f88",
+      "rgb": {
+        "r": 6,
+        "g": 79,
+        "b": 136
+      }
+    },
+    "group": "Cerebellum",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 598,
+    "name": "dorsal noyau du latérale lemniscus",
+    "color": {
+      "hex": "#4c72a8",
+      "rgb": {
+        "r": 76,
+        "g": 114,
+        "b": 168
+      }
+    },
+    "group": "Brainstem",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 599,
+    "name": "ventral noyau du latérale lemniscus",
+    "color": {
+      "hex": "#4c72a8",
+      "rgb": {
+        "r": 76,
+        "g": 114,
+        "b": 168
+      }
+    },
+    "group": "Brainstem",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 600,
+    "name": "mesencephalic trigeminal tract",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 610,
+    "name": "central gray du pons",
+    "color": {
+      "hex": "#517dbe",
+      "rgb": {
+        "r": 81,
+        "g": 125,
+        "b": 190
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 611,
+    "name": "substance blanche du hindbrain",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "White Matter",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 617,
+    "name": "rostral (antérieur) medullary velum",
+    "color": {
+      "hex": "#d0d0d1",
+      "rgb": {
+        "r": 208,
+        "g": 208,
+        "b": 209
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 624,
+    "name": "root du facial nerf",
+    "color": {
+      "hex": "#d0d0d1",
+      "rgb": {
+        "r": 208,
+        "g": 208,
+        "b": 209
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 630,
+    "name": "motor noyau du trigeminal nerf",
+    "color": {
+      "hex": "#476a9a",
+      "rgb": {
+        "r": 71,
+        "g": 106,
+        "b": 154
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 645,
+    "name": "mesencephalic trigeminal noyau",
+    "color": {
+      "hex": "#4d8da3",
+      "rgb": {
+        "r": 77,
+        "g": 141,
+        "b": 163
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 647,
+    "name": "noyau du trapezoid corps",
+    "color": {
+      "hex": "#4e78b0",
+      "rgb": {
+        "r": 78,
+        "g": 120,
+        "b": 176
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 649,
+    "name": "médial superior olive",
+    "color": {
+      "hex": "#476a9a",
+      "rgb": {
+        "r": 71,
+        "g": 106,
+        "b": 154
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 654,
+    "name": "inferior olive principal noyau",
+    "color": {
+      "hex": "#3e4d89",
+      "rgb": {
+        "r": 62,
+        "g": 77,
+        "b": 137
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 655,
+    "name": "amiculum du the olive",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 659,
+    "name": "principal sensory noyau du trigeminal nerf",
+    "color": {
+      "hex": "#406290",
+      "rgb": {
+        "r": 64,
+        "g": 98,
+        "b": 144
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 660,
+    "name": "latérale superior olivary noyau",
+    "color": {
+      "hex": "#476a9a",
+      "rgb": {
+        "r": 71,
+        "g": 106,
+        "b": 154
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 662,
+    "name": "myelencephalon (medulla oblongata)",
+    "color": {
+      "hex": "#d1d7e8",
+      "rgb": {
+        "r": 209,
+        "g": 215,
+        "b": 232
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 666,
+    "name": "facial noyau",
+    "color": {
+      "hex": "#476a9a",
+      "rgb": {
+        "r": 71,
+        "g": 106,
+        "b": 154
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 669,
+    "name": "spinal trigeminal noyau",
+    "color": {
+      "hex": "#475ca9",
+      "rgb": {
+        "r": 71,
+        "g": 92,
+        "b": 169
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 671,
+    "name": "inferior olive médial noyau",
+    "color": {
+      "hex": "#3e4d89",
+      "rgb": {
+        "r": 62,
+        "g": 77,
+        "b": 137
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 677,
+    "name": "spinal trigeminal tract",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 682,
+    "name": "abducens noyau",
+    "color": {
+      "hex": "#476a9a",
+      "rgb": {
+        "r": 71,
+        "g": 106,
+        "b": 154
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 683,
+    "name": "superior vestibular noyau",
+    "color": {
+      "hex": "#4c72a8",
+      "rgb": {
+        "r": 76,
+        "g": 114,
+        "b": 168
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 685,
+    "name": "inferior olive dorsal noyau",
+    "color": {
+      "hex": "#3e4d89",
+      "rgb": {
+        "r": 62,
+        "g": 77,
+        "b": 137
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 687,
+    "name": "solitary tract",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 689,
+    "name": "ventral cochlear noyau",
+    "color": {
+      "hex": "#476a9a",
+      "rgb": {
+        "r": 71,
+        "g": 106,
+        "b": 154
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 690,
+    "name": "latérale vestibular noyau",
+    "color": {
+      "hex": "#476a9a",
+      "rgb": {
+        "r": 71,
+        "g": 106,
+        "b": 154
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 693,
+    "name": "ambiguus noyau",
+    "color": {
+      "hex": "#475ca9",
+      "rgb": {
+        "r": 71,
+        "g": 92,
+        "b": 169
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 694,
+    "name": "médial vestibular noyau",
+    "color": {
+      "hex": "#475ca9",
+      "rgb": {
+        "r": 71,
+        "g": 92,
+        "b": 169
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 695,
+    "name": "medullary reticular formation",
+    "color": {
+      "hex": "#979ecb",
+      "rgb": {
+        "r": 151,
+        "g": 158,
+        "b": 203
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 697,
+    "name": "inferior cerebellar peduncle",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Cerebellum",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 703,
+    "name": "spinal (inferior) vestibular noyau",
+    "color": {
+      "hex": "#475ca9",
+      "rgb": {
+        "r": 71,
+        "g": 92,
+        "b": 169
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 715,
+    "name": "fastigial (médial) noyau",
+    "color": {
+      "hex": "#3272ae",
+      "rgb": {
+        "r": 50,
+        "g": 114,
+        "b": 174
+      }
+    },
+    "group": "Cerebellum",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 717,
+    "name": "solitary noyau",
+    "color": {
+      "hex": "#475ca9",
+      "rgb": {
+        "r": 71,
+        "g": 92,
+        "b": 169
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 721,
+    "name": "dentate (latérale) noyau",
+    "color": {
+      "hex": "#19457e",
+      "rgb": {
+        "r": 25,
+        "g": 69,
+        "b": 126
+      }
+    },
+    "group": "Hippocampus/Limbic",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 724,
+    "name": "hypoglossal noyau",
+    "color": {
+      "hex": "#415492",
+      "rgb": {
+        "r": 65,
+        "g": 84,
+        "b": 146
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 725,
+    "name": "dorsal motor noyau du the vagus (vagal noyau)",
+    "color": {
+      "hex": "#45599d",
+      "rgb": {
+        "r": 69,
+        "g": 89,
+        "b": 157
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 726,
+    "name": "externe (accessory/latérale) cuneate noyau",
+    "color": {
+      "hex": "#838bc1",
+      "rgb": {
+        "r": 131,
+        "g": 139,
+        "b": 193
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 731,
+    "name": "dorsal cochlear noyau",
+    "color": {
+      "hex": "#476a9a",
+      "rgb": {
+        "r": 71,
+        "g": 106,
+        "b": 154
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 751,
+    "name": "médial interpositus (globose) noyau",
+    "color": {
+      "hex": "#115a95",
+      "rgb": {
+        "r": 17,
+        "g": 90,
+        "b": 149
+      }
+    },
+    "group": "Cerebellum",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 752,
+    "name": "latérale interpositus (emboliform) noyau",
+    "color": {
+      "hex": "#115a95",
+      "rgb": {
+        "r": 17,
+        "g": 90,
+        "b": 149
+      }
+    },
+    "group": "Cerebellum",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 755,
+    "name": "cuneate noyau",
+    "color": {
+      "hex": "#5d6cb2",
+      "rgb": {
+        "r": 93,
+        "g": 108,
+        "b": 178
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 756,
+    "name": "gracile noyau",
+    "color": {
+      "hex": "#475ca9",
+      "rgb": {
+        "r": 71,
+        "g": 92,
+        "b": 169
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 765,
+    "name": "central gray du medulla oblongata",
+    "color": {
+      "hex": "#5d6cb2",
+      "rgb": {
+        "r": 93,
+        "g": 108,
+        "b": 178
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 779,
+    "name": "corticospinal tract",
+    "color": {
+      "hex": "#f2f1f0",
+      "rgb": {
+        "r": 242,
+        "g": 241,
+        "b": 240
+      }
+    },
+    "group": "Brainstem",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 811,
+    "name": "superficial pulvinar noyau",
+    "color": {
+      "hex": "#008080",
+      "rgb": {
+        "r": 0,
+        "g": 128,
+        "b": 128
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 813,
+    "name": "diffuse pulvinar noyau",
+    "color": {
+      "hex": "#ff69b4",
+      "rgb": {
+        "r": 255,
+        "g": 105,
+        "b": 180
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 827,
+    "name": "parietotemporopontine tract",
+    "color": {
+      "hex": "#ff9999",
+      "rgb": {
+        "r": 255,
+        "g": 153,
+        "b": 153
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 828,
+    "name": "corticonuclear tract",
+    "color": {
+      "hex": "#ffff99",
+      "rgb": {
+        "r": 255,
+        "g": 255,
+        "b": 153
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 829,
+    "name": "frontopontine tract",
+    "color": {
+      "hex": "#99ff99",
+      "rgb": {
+        "r": 153,
+        "g": 255,
+        "b": 153
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 842,
+    "name": "decussation du trochlear nerf fibres",
+    "color": {
+      "hex": "#daa520",
+      "rgb": {
+        "r": 218,
+        "g": 165,
+        "b": 32
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 843,
+    "name": "infundibular stalk",
+    "color": {
+      "hex": "#018a41",
+      "rgb": {
+        "r": 1,
+        "g": 138,
+        "b": 65
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 844,
+    "name": "reticular formation / cuneiform zone",
+    "color": {
+      "hex": "#f294df",
+      "rgb": {
+        "r": 242,
+        "g": 148,
+        "b": 223
+      }
+    },
+    "group": "Subcortical Nuclei",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2001,
+    "name": "ctx-rh-bankssts",
+    "color": {
+      "hex": "#196428",
+      "rgb": {
+        "r": 25,
+        "g": 100,
+        "b": 40
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2002,
+    "name": "ctx-rh-caudalanteriorcingulate",
+    "color": {
+      "hex": "#7d64a0",
+      "rgb": {
+        "r": 125,
+        "g": 100,
+        "b": 160
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2003,
+    "name": "ctx-rh-caudalmiddlefrontal",
+    "color": {
+      "hex": "#641900",
+      "rgb": {
+        "r": 100,
+        "g": 25,
+        "b": 0
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2005,
+    "name": "ctx-rh-cuneus",
+    "color": {
+      "hex": "#dc1464",
+      "rgb": {
+        "r": 220,
+        "g": 20,
+        "b": 100
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2006,
+    "name": "ctx-rh-entorhinal",
+    "color": {
+      "hex": "#dc140a",
+      "rgb": {
+        "r": 220,
+        "g": 20,
+        "b": 10
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2007,
+    "name": "ctx-rh-fusiform",
+    "color": {
+      "hex": "#b4dc8c",
+      "rgb": {
+        "r": 180,
+        "g": 220,
+        "b": 140
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2008,
+    "name": "ctx-rh-inferiorparietal",
+    "color": {
+      "hex": "#dc3cdc",
+      "rgb": {
+        "r": 220,
+        "g": 60,
+        "b": 220
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2009,
+    "name": "ctx-rh-inferiortemporal",
+    "color": {
+      "hex": "#b42878",
+      "rgb": {
+        "r": 180,
+        "g": 40,
+        "b": 120
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2010,
+    "name": "ctx-rh-isthmuscingulate",
+    "color": {
+      "hex": "#8c148c",
+      "rgb": {
+        "r": 140,
+        "g": 20,
+        "b": 140
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2011,
+    "name": "ctx-rh-lateraloccipital",
+    "color": {
+      "hex": "#141e8c",
+      "rgb": {
+        "r": 20,
+        "g": 30,
+        "b": 140
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2012,
+    "name": "ctx-rh-lateralorbitofrontal",
+    "color": {
+      "hex": "#234b32",
+      "rgb": {
+        "r": 35,
+        "g": 75,
+        "b": 50
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2013,
+    "name": "ctx-rh-lingual",
+    "color": {
+      "hex": "#e18c8c",
+      "rgb": {
+        "r": 225,
+        "g": 140,
+        "b": 140
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2014,
+    "name": "ctx-rh-medialorbitofrontal",
+    "color": {
+      "hex": "#c8234b",
+      "rgb": {
+        "r": 200,
+        "g": 35,
+        "b": 75
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2015,
+    "name": "ctx-rh-middletemporal",
+    "color": {
+      "hex": "#a06432",
+      "rgb": {
+        "r": 160,
+        "g": 100,
+        "b": 50
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2016,
+    "name": "ctx-rh-parahippocampal",
+    "color": {
+      "hex": "#14dc3c",
+      "rgb": {
+        "r": 20,
+        "g": 220,
+        "b": 60
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2017,
+    "name": "ctx-rh-paracentral",
+    "color": {
+      "hex": "#3cdc3c",
+      "rgb": {
+        "r": 60,
+        "g": 220,
+        "b": 60
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2018,
+    "name": "ctx-rh-parsopercularis",
+    "color": {
+      "hex": "#dcb48c",
+      "rgb": {
+        "r": 220,
+        "g": 180,
+        "b": 140
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2019,
+    "name": "ctx-rh-parsorbitalis",
+    "color": {
+      "hex": "#146432",
+      "rgb": {
+        "r": 20,
+        "g": 100,
+        "b": 50
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2020,
+    "name": "ctx-rh-parstriangularis",
+    "color": {
+      "hex": "#dc3c14",
+      "rgb": {
+        "r": 220,
+        "g": 60,
+        "b": 20
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2021,
+    "name": "ctx-rh-pericalcarine",
+    "color": {
+      "hex": "#78643c",
+      "rgb": {
+        "r": 120,
+        "g": 100,
+        "b": 60
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2022,
+    "name": "ctx-rh-postcentral",
+    "color": {
+      "hex": "#dc1414",
+      "rgb": {
+        "r": 220,
+        "g": 20,
+        "b": 20
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2023,
+    "name": "ctx-rh-posteriorcingulate",
+    "color": {
+      "hex": "#dcb4dc",
+      "rgb": {
+        "r": 220,
+        "g": 180,
+        "b": 220
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2024,
+    "name": "ctx-rh-precentral",
+    "color": {
+      "hex": "#3c14dc",
+      "rgb": {
+        "r": 60,
+        "g": 20,
+        "b": 220
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2025,
+    "name": "ctx-rh-precuneus",
+    "color": {
+      "hex": "#a08cb4",
+      "rgb": {
+        "r": 160,
+        "g": 140,
+        "b": 180
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2026,
+    "name": "ctx-rh-rostralanteriorcingulate",
+    "color": {
+      "hex": "#50148c",
+      "rgb": {
+        "r": 80,
+        "g": 20,
+        "b": 140
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2027,
+    "name": "ctx-rh-rostralmiddlefrontal",
+    "color": {
+      "hex": "#4b327d",
+      "rgb": {
+        "r": 75,
+        "g": 50,
+        "b": 125
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2028,
+    "name": "ctx-rh-superiorfrontal",
+    "color": {
+      "hex": "#14dca0",
+      "rgb": {
+        "r": 20,
+        "g": 220,
+        "b": 160
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2029,
+    "name": "ctx-rh-superiorparietal",
+    "color": {
+      "hex": "#14b48c",
+      "rgb": {
+        "r": 20,
+        "g": 180,
+        "b": 140
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2030,
+    "name": "ctx-rh-superiortemporal",
+    "color": {
+      "hex": "#8cdcdc",
+      "rgb": {
+        "r": 140,
+        "g": 220,
+        "b": 220
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2031,
+    "name": "ctx-rh-supramarginal",
+    "color": {
+      "hex": "#50a014",
+      "rgb": {
+        "r": 80,
+        "g": 160,
+        "b": 20
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2032,
+    "name": "ctx-rh-frontalpole",
+    "color": {
+      "hex": "#640064",
+      "rgb": {
+        "r": 100,
+        "g": 0,
+        "b": 100
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2033,
+    "name": "ctx-rh-temporalpole",
+    "color": {
+      "hex": "#074646",
+      "rgb": {
+        "r": 7,
+        "g": 70,
+        "b": 70
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2034,
+    "name": "ctx-rh-transversetemporal",
+    "color": {
+      "hex": "#9696c8",
+      "rgb": {
+        "r": 150,
+        "g": 150,
+        "b": 200
+      }
+    },
+    "group": "Neocortex",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  },
+  {
+    "id": 2035,
+    "name": "ctx-rh-insula",
+    "color": {
+      "hex": "#ffc020",
+      "rgb": {
+        "r": 255,
+        "g": 192,
+        "b": 32
+      }
+    },
+    "group": "Other",
+    "tissue_type": "histology",
+    "hemisphere": "unknown",
+    "bounding_box": {
+      "x_min": 0,
+      "x_max": 0,
+      "y_min": 0,
+      "y_max": 0,
+      "z_min": 0,
+      "z_max": 0
+    },
+    "centroid": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "voxel_count": 0,
+    "parent_structure": "",
+    "structure_name": ""
+  }
+]

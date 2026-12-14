@@ -790,16 +790,17 @@ const SliceCanvas: React.FC<SliceCanvasProps> = ({
     (async () => {
       try {
         const isWebP = dataUrl.includes('metadata.json');
-        let first: NpyArray | WebPVolume;
+        let first: NpyArray | WebPVolume | null = null;
         if (isWebP) {
           first = await loadWebPVolume(dataUrl);
         } else {
           const mriMap = await loadNpz(dataUrl);
-          first = mriMap.values().next().value as NpyArray | undefined;
-          if (!first) throw new Error('No array inside NPZ');
+          const vol = mriMap.values().next().value as NpyArray | undefined;
+          if (!vol) throw new Error('No array inside NPZ');
+          first = vol;
         }
 
-        if (cancelled) return;
+        if (cancelled || !first) return;
         const shape = first.shape;
         const isRgb = 'isRgb' in first ? first.isRgb : (shape.length === 4 && shape[3] === 3);
         const { lo, hi } = isRgb ? { lo: 0, hi: 255 } : computeWindow(first as NpyArray);

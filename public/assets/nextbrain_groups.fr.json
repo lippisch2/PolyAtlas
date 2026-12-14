@@ -1,0 +1,1723 @@
+[
+  {
+    "name": "Néocortex",
+    "structures": [
+      {
+        "id": 157,
+        "name": "layer iii du piriform cortex",
+        "parent_structure": ""
+      },
+      {
+        "id": 174,
+        "name": "temporal claustrum",
+        "parent_structure": ""
+      },
+      {
+        "id": 230,
+        "name": "latérale hypothalamic zone tuberal part",
+        "parent_structure": ""
+      },
+      {
+        "id": 285,
+        "name": "paracentral noyau du thalamus",
+        "parent_structure": ""
+      },
+      {
+        "id": 297,
+        "name": "latérale hypothalamic zone posterior part",
+        "parent_structure": ""
+      },
+      {
+        "id": 326,
+        "name": "uncal subiculum",
+        "parent_structure": ""
+      },
+      {
+        "id": 347,
+        "name": "rostral subiculum",
+        "parent_structure": ""
+      },
+      {
+        "id": 364,
+        "name": "molecular layer du uncal dentate gyrus",
+        "parent_structure": ""
+      },
+      {
+        "id": 365,
+        "name": "granular layer du uncal dentate gyrus",
+        "parent_structure": ""
+      },
+      {
+        "id": 367,
+        "name": "polyform layer du uncal dentate gyrus",
+        "parent_structure": ""
+      },
+      {
+        "id": 382,
+        "name": "médial subdivision du vlc (zone x)",
+        "parent_structure": ""
+      },
+      {
+        "id": 399,
+        "name": "periventricular zone du thalamus",
+        "parent_structure": ""
+      },
+      {
+        "id": 404,
+        "name": "molecular layer du rostral dentate gyrus",
+        "parent_structure": ""
+      },
+      {
+        "id": 405,
+        "name": "granular layer du rostral dentate gyrus",
+        "parent_structure": ""
+      },
+      {
+        "id": 407,
+        "name": "polyform layer du rostral dentate gyrus",
+        "parent_structure": ""
+      },
+      {
+        "id": 558,
+        "name": "molecular layer du caudal dentate gyrus",
+        "parent_structure": ""
+      },
+      {
+        "id": 559,
+        "name": "granular layer du caudal dentate gyrus",
+        "parent_structure": ""
+      },
+      {
+        "id": 561,
+        "name": "polyform layer du caudal dentate gyrus",
+        "parent_structure": ""
+      },
+      {
+        "id": 576,
+        "name": "caudal subiculum",
+        "parent_structure": ""
+      },
+      {
+        "id": 2001,
+        "name": "ctx-rh-bankssts",
+        "parent_structure": ""
+      },
+      {
+        "id": 2002,
+        "name": "ctx-rh-caudalanteriorcingulate",
+        "parent_structure": ""
+      },
+      {
+        "id": 2003,
+        "name": "ctx-rh-caudalmiddlefrontal",
+        "parent_structure": ""
+      },
+      {
+        "id": 2005,
+        "name": "ctx-rh-cuneus",
+        "parent_structure": ""
+      },
+      {
+        "id": 2006,
+        "name": "ctx-rh-entorhinal",
+        "parent_structure": ""
+      },
+      {
+        "id": 2007,
+        "name": "ctx-rh-fusiform",
+        "parent_structure": ""
+      },
+      {
+        "id": 2008,
+        "name": "ctx-rh-inferiorparietal",
+        "parent_structure": ""
+      },
+      {
+        "id": 2009,
+        "name": "ctx-rh-inferiortemporal",
+        "parent_structure": ""
+      },
+      {
+        "id": 2010,
+        "name": "ctx-rh-isthmuscingulate",
+        "parent_structure": ""
+      },
+      {
+        "id": 2011,
+        "name": "ctx-rh-lateraloccipital",
+        "parent_structure": ""
+      },
+      {
+        "id": 2012,
+        "name": "ctx-rh-lateralorbitofrontal",
+        "parent_structure": ""
+      },
+      {
+        "id": 2013,
+        "name": "ctx-rh-lingual",
+        "parent_structure": ""
+      },
+      {
+        "id": 2014,
+        "name": "ctx-rh-medialorbitofrontal",
+        "parent_structure": ""
+      },
+      {
+        "id": 2015,
+        "name": "ctx-rh-middletemporal",
+        "parent_structure": ""
+      },
+      {
+        "id": 2016,
+        "name": "ctx-rh-parahippocampal",
+        "parent_structure": ""
+      },
+      {
+        "id": 2017,
+        "name": "ctx-rh-paracentral",
+        "parent_structure": ""
+      },
+      {
+        "id": 2018,
+        "name": "ctx-rh-parsopercularis",
+        "parent_structure": ""
+      },
+      {
+        "id": 2019,
+        "name": "ctx-rh-parsorbitalis",
+        "parent_structure": ""
+      },
+      {
+        "id": 2020,
+        "name": "ctx-rh-parstriangularis",
+        "parent_structure": ""
+      },
+      {
+        "id": 2021,
+        "name": "ctx-rh-pericalcarine",
+        "parent_structure": ""
+      },
+      {
+        "id": 2022,
+        "name": "ctx-rh-postcentral",
+        "parent_structure": ""
+      },
+      {
+        "id": 2023,
+        "name": "ctx-rh-posteriorcingulate",
+        "parent_structure": ""
+      },
+      {
+        "id": 2024,
+        "name": "ctx-rh-precentral",
+        "parent_structure": ""
+      },
+      {
+        "id": 2025,
+        "name": "ctx-rh-precuneus",
+        "parent_structure": ""
+      },
+      {
+        "id": 2026,
+        "name": "ctx-rh-rostralanteriorcingulate",
+        "parent_structure": ""
+      },
+      {
+        "id": 2027,
+        "name": "ctx-rh-rostralmiddlefrontal",
+        "parent_structure": ""
+      },
+      {
+        "id": 2028,
+        "name": "ctx-rh-superiorfrontal",
+        "parent_structure": ""
+      },
+      {
+        "id": 2029,
+        "name": "ctx-rh-superiorparietal",
+        "parent_structure": ""
+      },
+      {
+        "id": 2030,
+        "name": "ctx-rh-superiortemporal",
+        "parent_structure": ""
+      },
+      {
+        "id": 2031,
+        "name": "ctx-rh-supramarginal",
+        "parent_structure": ""
+      },
+      {
+        "id": 2032,
+        "name": "ctx-rh-frontalpole",
+        "parent_structure": ""
+      },
+      {
+        "id": 2033,
+        "name": "ctx-rh-temporalpole",
+        "parent_structure": ""
+      },
+      {
+        "id": 2034,
+        "name": "ctx-rh-transversetemporal",
+        "parent_structure": ""
+      }
+    ],
+    "color": "#808080",
+    "tissue_type": "histology"
+  },
+  {
+    "name": "Noyaux sous-corticaux",
+    "structures": [
+      {
+        "id": 48,
+        "name": "tête du caudé",
+        "parent_structure": ""
+      },
+      {
+        "id": 79,
+        "name": "putamen",
+        "parent_structure": ""
+      },
+      {
+        "id": 101,
+        "name": "noyau du noyau accumbens",
+        "parent_structure": ""
+      },
+      {
+        "id": 118,
+        "name": "corps du caudé",
+        "parent_structure": ""
+      },
+      {
+        "id": 119,
+        "name": "segment externe du globus pallidus",
+        "parent_structure": ""
+      },
+      {
+        "id": 190,
+        "name": "magnocellular division du reticular noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 191,
+        "name": "parvocellular division du reticular noyau (perireticular noyau)",
+        "parent_structure": ""
+      },
+      {
+        "id": 193,
+        "name": "antérieur hypothalamic noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 194,
+        "name": "paraventricular noyau du hypothalamus",
+        "parent_structure": ""
+      },
+      {
+        "id": 201,
+        "name": "strie medullaris du thalamus",
+        "parent_structure": ""
+      },
+      {
+        "id": 206,
+        "name": "internal segment du globus pallidus",
+        "parent_structure": ""
+      },
+      {
+        "id": 218,
+        "name": "thalamus",
+        "parent_structure": ""
+      },
+      {
+        "id": 219,
+        "name": "anterodorsal noyau du thalamus",
+        "parent_structure": ""
+      },
+      {
+        "id": 220,
+        "name": "anteroventral noyau du thalamus",
+        "parent_structure": ""
+      },
+      {
+        "id": 221,
+        "name": "parataenial noyau du thalamus",
+        "parent_structure": ""
+      },
+      {
+        "id": 223,
+        "name": "fasciculosus noyau du thalamus",
+        "parent_structure": ""
+      },
+      {
+        "id": 224,
+        "name": "rhomboid (central) noyau du thalamus",
+        "parent_structure": ""
+      },
+      {
+        "id": 228,
+        "name": "juxtaparaventricular latérale hypothalamic zone",
+        "parent_structure": ""
+      },
+      {
+        "id": 229,
+        "name": "dorsomedial hypothalamic noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 232,
+        "name": "pallidohypothalamic zone",
+        "parent_structure": ""
+      },
+      {
+        "id": 234,
+        "name": "médial corticohypothalamic tract",
+        "parent_structure": ""
+      },
+      {
+        "id": 243,
+        "name": "dorsal part du ventromedial hypothalamic noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 244,
+        "name": "ventral part du ventromedial hypothalamic noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 245,
+        "name": "arcuate noyau du hypothalamus",
+        "parent_structure": ""
+      },
+      {
+        "id": 246,
+        "name": "inferior thalamic peduncle",
+        "parent_structure": ""
+      },
+      {
+        "id": 252,
+        "name": "anteromedial noyau du thalamus",
+        "parent_structure": ""
+      },
+      {
+        "id": 253,
+        "name": "reuniens noyau (medioventral noyau) du thalamus",
+        "parent_structure": ""
+      },
+      {
+        "id": 254,
+        "name": "reticular noyau du thalamus",
+        "parent_structure": ""
+      },
+      {
+        "id": 255,
+        "name": "central part du ventromedial hypothalamic noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 274,
+        "name": "ventral médial noyau du thalamus",
+        "parent_structure": ""
+      },
+      {
+        "id": 275,
+        "name": "posterior hypothalamic noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 276,
+        "name": "mammillothalamic tract",
+        "parent_structure": ""
+      },
+      {
+        "id": 284,
+        "name": "central médial noyau du thalamus",
+        "parent_structure": ""
+      },
+      {
+        "id": 286,
+        "name": "intermediodorsal noyau du thalamus",
+        "parent_structure": ""
+      },
+      {
+        "id": 303,
+        "name": "central dorsal noyau du thalamus",
+        "parent_structure": ""
+      },
+      {
+        "id": 310,
+        "name": "substantia nigra reticular part",
+        "parent_structure": ""
+      },
+      {
+        "id": 322,
+        "name": "thalamic fasciculus",
+        "parent_structure": ""
+      },
+      {
+        "id": 349,
+        "name": "posteroventral putamen",
+        "parent_structure": ""
+      },
+      {
+        "id": 352,
+        "name": "substantia nigra compact part",
+        "parent_structure": ""
+      },
+      {
+        "id": 378,
+        "name": "latérale dorsal noyau du thalamus",
+        "parent_structure": ""
+      },
+      {
+        "id": 385,
+        "name": "red noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 386,
+        "name": "root du oculomotor nerf",
+        "parent_structure": ""
+      },
+      {
+        "id": 393,
+        "name": "tail du caudé",
+        "parent_structure": ""
+      },
+      {
+        "id": 396,
+        "name": "latérale division du centromedian noyau du thalamus",
+        "parent_structure": ""
+      },
+      {
+        "id": 397,
+        "name": "médial division du centromedian noyau du thalamus",
+        "parent_structure": ""
+      },
+      {
+        "id": 398,
+        "name": "parafascicular noyau du thalamus",
+        "parent_structure": ""
+      },
+      {
+        "id": 401,
+        "name": "parabrachial pigmented noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 403,
+        "name": "cerebellothalamic tract",
+        "parent_structure": ""
+      },
+      {
+        "id": 414,
+        "name": "pontine noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 426,
+        "name": "subparafascicular noyau du thalamus",
+        "parent_structure": ""
+      },
+      {
+        "id": 433,
+        "name": "parasubthalamic noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 441,
+        "name": "latérale posterior noyau du thalamus",
+        "parent_structure": ""
+      },
+      {
+        "id": 447,
+        "name": "edinger-westphal noyau (accessory oculomotor noyau)",
+        "parent_structure": ""
+      },
+      {
+        "id": 451,
+        "name": "interstitial noyau du cajal",
+        "parent_structure": ""
+      },
+      {
+        "id": 464,
+        "name": "oculomotor noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 465,
+        "name": "periaqueductal gray substance",
+        "parent_structure": ""
+      },
+      {
+        "id": 469,
+        "name": "interstitial noyau du posterior commissure",
+        "parent_structure": ""
+      },
+      {
+        "id": 478,
+        "name": "posterior noyau du thalamus",
+        "parent_structure": ""
+      },
+      {
+        "id": 479,
+        "name": "centromedian noyau du thalamus",
+        "parent_structure": ""
+      },
+      {
+        "id": 484,
+        "name": "dorsal latérale geniculate noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 496,
+        "name": "pretectal région",
+        "parent_structure": ""
+      },
+      {
+        "id": 504,
+        "name": "dorsal médial geniculate noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 505,
+        "name": "ventral médial geniculate noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 507,
+        "name": "superior colliculus",
+        "parent_structure": ""
+      },
+      {
+        "id": 512,
+        "name": "suprageniculate noyau du thalamus",
+        "parent_structure": ""
+      },
+      {
+        "id": 520,
+        "name": "trochlear noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 521,
+        "name": "dorsal raphe noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 525,
+        "name": "brachium du inferior colliculus",
+        "parent_structure": ""
+      },
+      {
+        "id": 526,
+        "name": "brachium du superior colliculus",
+        "parent_structure": ""
+      },
+      {
+        "id": 527,
+        "name": "pontine reticular formation",
+        "parent_structure": ""
+      },
+      {
+        "id": 535,
+        "name": "root du trochlear nerf",
+        "parent_structure": ""
+      },
+      {
+        "id": 541,
+        "name": "central noyau du inferior colliculus",
+        "parent_structure": ""
+      },
+      {
+        "id": 542,
+        "name": "parabigeminal noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 546,
+        "name": "latérale parabrachial noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 578,
+        "name": "pulvinar du thalamus",
+        "parent_structure": ""
+      },
+      {
+        "id": 580,
+        "name": "pons",
+        "parent_structure": ""
+      },
+      {
+        "id": 581,
+        "name": "médial parabrachial noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 586,
+        "name": "commissure du inferior colliculus",
+        "parent_structure": ""
+      },
+      {
+        "id": 589,
+        "name": "noyau coeruleus",
+        "parent_structure": ""
+      },
+      {
+        "id": 600,
+        "name": "mesencephalic trigeminal tract",
+        "parent_structure": ""
+      },
+      {
+        "id": 610,
+        "name": "central gray du pons",
+        "parent_structure": ""
+      },
+      {
+        "id": 617,
+        "name": "rostral (antérieur) medullary velum",
+        "parent_structure": ""
+      },
+      {
+        "id": 624,
+        "name": "root du facial nerf",
+        "parent_structure": ""
+      },
+      {
+        "id": 630,
+        "name": "motor noyau du trigeminal nerf",
+        "parent_structure": ""
+      },
+      {
+        "id": 645,
+        "name": "mesencephalic trigeminal noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 649,
+        "name": "médial superior olive",
+        "parent_structure": ""
+      },
+      {
+        "id": 654,
+        "name": "inferior olive principal noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 655,
+        "name": "amiculum du the olive",
+        "parent_structure": ""
+      },
+      {
+        "id": 659,
+        "name": "principal sensory noyau du trigeminal nerf",
+        "parent_structure": ""
+      },
+      {
+        "id": 660,
+        "name": "latérale superior olivary noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 662,
+        "name": "myelencephalon (medulla oblongata)",
+        "parent_structure": ""
+      },
+      {
+        "id": 666,
+        "name": "facial noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 669,
+        "name": "spinal trigeminal noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 671,
+        "name": "inferior olive médial noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 677,
+        "name": "spinal trigeminal tract",
+        "parent_structure": ""
+      },
+      {
+        "id": 682,
+        "name": "abducens noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 685,
+        "name": "inferior olive dorsal noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 687,
+        "name": "solitary tract",
+        "parent_structure": ""
+      },
+      {
+        "id": 689,
+        "name": "ventral cochlear noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 693,
+        "name": "ambiguus noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 695,
+        "name": "medullary reticular formation",
+        "parent_structure": ""
+      },
+      {
+        "id": 717,
+        "name": "solitary noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 724,
+        "name": "hypoglossal noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 725,
+        "name": "dorsal motor noyau du the vagus (vagal noyau)",
+        "parent_structure": ""
+      },
+      {
+        "id": 726,
+        "name": "externe (accessory/latérale) cuneate noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 731,
+        "name": "dorsal cochlear noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 755,
+        "name": "cuneate noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 756,
+        "name": "gracile noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 765,
+        "name": "central gray du medulla oblongata",
+        "parent_structure": ""
+      },
+      {
+        "id": 827,
+        "name": "parietotemporopontine tract",
+        "parent_structure": ""
+      },
+      {
+        "id": 829,
+        "name": "frontopontine tract",
+        "parent_structure": ""
+      },
+      {
+        "id": 842,
+        "name": "decussation du trochlear nerf fibres",
+        "parent_structure": ""
+      },
+      {
+        "id": 844,
+        "name": "reticular formation / cuneiform zone",
+        "parent_structure": ""
+      }
+    ],
+    "color": "#808080",
+    "tissue_type": "histology"
+  },
+  {
+    "name": "Hippocampe / Limbique",
+    "structures": [
+      {
+        "id": 68,
+        "name": "cloison pellucide",
+        "parent_structure": ""
+      },
+      {
+        "id": 199,
+        "name": "fornix",
+        "parent_structure": ""
+      },
+      {
+        "id": 214,
+        "name": "amygdaloid complex",
+        "parent_structure": ""
+      },
+      {
+        "id": 215,
+        "name": "antérieur amygdaloid zone",
+        "parent_structure": ""
+      },
+      {
+        "id": 242,
+        "name": "amygdalocortical (corticoamygdaloid) transition zone",
+        "parent_structure": ""
+      },
+      {
+        "id": 301,
+        "name": "amygdalohippocampal zone",
+        "parent_structure": ""
+      },
+      {
+        "id": 320,
+        "name": "amygdalohippocampal transition zone",
+        "parent_structure": ""
+      },
+      {
+        "id": 339,
+        "name": "stratum lacunosum-moleculare du uncal ca1",
+        "parent_structure": ""
+      },
+      {
+        "id": 340,
+        "name": "stratum radiatum du uncal ca1",
+        "parent_structure": ""
+      },
+      {
+        "id": 341,
+        "name": "stratum pyramidale du uncal ca1",
+        "parent_structure": ""
+      },
+      {
+        "id": 342,
+        "name": "stratum oriens du uncal ca1",
+        "parent_structure": ""
+      },
+      {
+        "id": 343,
+        "name": "stratum lacunosum-moleculare du rostral ca1",
+        "parent_structure": ""
+      },
+      {
+        "id": 344,
+        "name": "stratum radiatum du rostral ca1",
+        "parent_structure": ""
+      },
+      {
+        "id": 345,
+        "name": "stratum pyramidale du rostral ca1",
+        "parent_structure": ""
+      },
+      {
+        "id": 346,
+        "name": "stratum oriens du rostral ca1",
+        "parent_structure": ""
+      },
+      {
+        "id": 368,
+        "name": "stratum lacunosum-moleculare du uncal ca2",
+        "parent_structure": ""
+      },
+      {
+        "id": 369,
+        "name": "stratum radiatum du uncal ca2",
+        "parent_structure": ""
+      },
+      {
+        "id": 370,
+        "name": "stratum pyramidale du uncal ca2",
+        "parent_structure": ""
+      },
+      {
+        "id": 371,
+        "name": "stratum oriens du uncal ca2",
+        "parent_structure": ""
+      },
+      {
+        "id": 372,
+        "name": "stratum lacunosum-moleculare du uncal ca3",
+        "parent_structure": ""
+      },
+      {
+        "id": 373,
+        "name": "stratum lucidum du uncal ca3",
+        "parent_structure": ""
+      },
+      {
+        "id": 374,
+        "name": "stratum pyramidale du uncal ca3",
+        "parent_structure": ""
+      },
+      {
+        "id": 375,
+        "name": "stratum oriens du uncal ca3",
+        "parent_structure": ""
+      },
+      {
+        "id": 408,
+        "name": "stratum lacunosum-moleculare du rostral ca2",
+        "parent_structure": ""
+      },
+      {
+        "id": 409,
+        "name": "stratum radiatum du rostral ca2",
+        "parent_structure": ""
+      },
+      {
+        "id": 410,
+        "name": "stratum pyramidale du rostral ca2",
+        "parent_structure": ""
+      },
+      {
+        "id": 411,
+        "name": "stratum oriens du rostral ca2",
+        "parent_structure": ""
+      },
+      {
+        "id": 418,
+        "name": "stratum lacunosum-moleculare du rostral ca3",
+        "parent_structure": ""
+      },
+      {
+        "id": 419,
+        "name": "stratum lucidum du rostral ca3",
+        "parent_structure": ""
+      },
+      {
+        "id": 420,
+        "name": "stratum pyramidale du rostral ca3",
+        "parent_structure": ""
+      },
+      {
+        "id": 421,
+        "name": "stratum oriens du rostral ca3",
+        "parent_structure": ""
+      },
+      {
+        "id": 422,
+        "name": "pyramidal cells du uncal ca4",
+        "parent_structure": ""
+      },
+      {
+        "id": 432,
+        "name": "pyramidal cells du rostral ca4",
+        "parent_structure": ""
+      },
+      {
+        "id": 461,
+        "name": "fimbria",
+        "parent_structure": ""
+      },
+      {
+        "id": 562,
+        "name": "stratum lacunosum-moleculare du caudal ca1",
+        "parent_structure": ""
+      },
+      {
+        "id": 563,
+        "name": "stratum radiatum du caudal ca1",
+        "parent_structure": ""
+      },
+      {
+        "id": 564,
+        "name": "stratum pyramidale du caudal ca1",
+        "parent_structure": ""
+      },
+      {
+        "id": 565,
+        "name": "stratum oriens du caudal ca1",
+        "parent_structure": ""
+      },
+      {
+        "id": 566,
+        "name": "stratum lacunosum-moleculare du caudal ca2",
+        "parent_structure": ""
+      },
+      {
+        "id": 567,
+        "name": "stratum radiatum du caudal ca2",
+        "parent_structure": ""
+      },
+      {
+        "id": 568,
+        "name": "stratum pyramidale du caudal ca2",
+        "parent_structure": ""
+      },
+      {
+        "id": 569,
+        "name": "stratum oriens du caudal ca2",
+        "parent_structure": ""
+      },
+      {
+        "id": 571,
+        "name": "stratum lacunosum-moleculare du caudal ca3",
+        "parent_structure": ""
+      },
+      {
+        "id": 572,
+        "name": "stratum lucidum du caudal ca3",
+        "parent_structure": ""
+      },
+      {
+        "id": 573,
+        "name": "stratum pyramidale du caudal ca3",
+        "parent_structure": ""
+      },
+      {
+        "id": 574,
+        "name": "stratum oriens du caudal ca3",
+        "parent_structure": ""
+      },
+      {
+        "id": 575,
+        "name": "pyramidal cells du caudal ca4",
+        "parent_structure": ""
+      },
+      {
+        "id": 721,
+        "name": "dentate (latérale) noyau",
+        "parent_structure": ""
+      }
+    ],
+    "color": "#808080",
+    "tissue_type": "histology"
+  },
+  {
+    "name": "Cervelet",
+    "structures": [
+      {
+        "id": 415,
+        "name": "pontocerebellar tract",
+        "parent_structure": ""
+      },
+      {
+        "id": 471,
+        "name": "decussation du superior cerebellar peduncle",
+        "parent_structure": ""
+      },
+      {
+        "id": 531,
+        "name": "superior cerebellar peduncle (brachium conjunctivum)",
+        "parent_structure": ""
+      },
+      {
+        "id": 543,
+        "name": "middle cerebellar peduncle",
+        "parent_structure": ""
+      },
+      {
+        "id": 595,
+        "name": "molecular layer du pva",
+        "parent_structure": ""
+      },
+      {
+        "id": 597,
+        "name": "granular cell layer du pva",
+        "parent_structure": ""
+      },
+      {
+        "id": 697,
+        "name": "inferior cerebellar peduncle",
+        "parent_structure": ""
+      },
+      {
+        "id": 715,
+        "name": "fastigial (médial) noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 751,
+        "name": "médial interpositus (globose) noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 752,
+        "name": "latérale interpositus (emboliform) noyau",
+        "parent_structure": ""
+      }
+    ],
+    "color": "#808080",
+    "tissue_type": "histology"
+  },
+  {
+    "name": "Tronc cérébral",
+    "structures": [
+      {
+        "id": 384,
+        "name": "midbrain (mesencephalon)",
+        "parent_structure": ""
+      },
+      {
+        "id": 431,
+        "name": "substance blanche du midbrain",
+        "parent_structure": ""
+      },
+      {
+        "id": 499,
+        "name": "médial lemniscus",
+        "parent_structure": ""
+      },
+      {
+        "id": 515,
+        "name": "latérale lemniscus",
+        "parent_structure": ""
+      },
+      {
+        "id": 592,
+        "name": "spinal lemniscus in hindbrain",
+        "parent_structure": ""
+      },
+      {
+        "id": 598,
+        "name": "dorsal noyau du latérale lemniscus",
+        "parent_structure": ""
+      },
+      {
+        "id": 599,
+        "name": "ventral noyau du latérale lemniscus",
+        "parent_structure": ""
+      },
+      {
+        "id": 779,
+        "name": "corticospinal tract",
+        "parent_structure": ""
+      }
+    ],
+    "color": "#808080",
+    "tissue_type": "histology"
+  },
+  {
+    "name": "Substance blanche",
+    "structures": [
+      {
+        "id": 7,
+        "name": "substance blanche du cerveau antérieur",
+        "parent_structure": ""
+      },
+      {
+        "id": 117,
+        "name": "lit du noyau de la strie terminale",
+        "parent_structure": ""
+      },
+      {
+        "id": 130,
+        "name": "commissure antérieure",
+        "parent_structure": ""
+      },
+      {
+        "id": 184,
+        "name": "strie terminale",
+        "parent_structure": ""
+      },
+      {
+        "id": 208,
+        "name": "optique tract",
+        "parent_structure": ""
+      },
+      {
+        "id": 468,
+        "name": "precommissural noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 470,
+        "name": "subcommissural organ",
+        "parent_structure": ""
+      },
+      {
+        "id": 472,
+        "name": "posterior commissure",
+        "parent_structure": ""
+      },
+      {
+        "id": 493,
+        "name": "habenular commissure",
+        "parent_structure": ""
+      },
+      {
+        "id": 611,
+        "name": "substance blanche du hindbrain",
+        "parent_structure": ""
+      }
+    ],
+    "color": "#808080",
+    "tissue_type": "histology"
+  },
+  {
+    "name": "LCS / Ventricules",
+    "structures": [
+      {
+        "id": 50,
+        "name": "corne antérieure du ventricule latérale",
+        "parent_structure": ""
+      }
+    ],
+    "color": "#808080",
+    "tissue_type": "histology"
+  },
+  {
+    "name": "Autre",
+    "structures": [
+      {
+        "id": 0,
+        "name": "Inconnu",
+        "parent_structure": ""
+      },
+      {
+        "id": 99,
+        "name": "noyau olfactif antérieur",
+        "parent_structure": ""
+      },
+      {
+        "id": 100,
+        "name": "tubercule olfactif",
+        "parent_structure": ""
+      },
+      {
+        "id": 102,
+        "name": "claustrum",
+        "parent_structure": ""
+      },
+      {
+        "id": 103,
+        "name": "noyau septal médial",
+        "parent_structure": ""
+      },
+      {
+        "id": 108,
+        "name": "noyau basal de Meynert",
+        "parent_structure": ""
+      },
+      {
+        "id": 111,
+        "name": "bande diagonale",
+        "parent_structure": ""
+      },
+      {
+        "id": 113,
+        "name": "strie olfactif latérale",
+        "parent_structure": ""
+      },
+      {
+        "id": 114,
+        "name": "nerf optique",
+        "parent_structure": ""
+      },
+      {
+        "id": 120,
+        "name": "pallidus ventral",
+        "parent_structure": ""
+      },
+      {
+        "id": 125,
+        "name": "zone olfactif latérale",
+        "parent_structure": ""
+      },
+      {
+        "id": 128,
+        "name": "substance innominée",
+        "parent_structure": ""
+      },
+      {
+        "id": 147,
+        "name": "région préoptique du thalamus",
+        "parent_structure": ""
+      },
+      {
+        "id": 149,
+        "name": "zone préoptique latérale",
+        "parent_structure": ""
+      },
+      {
+        "id": 150,
+        "name": "noyau préoptique médian",
+        "parent_structure": ""
+      },
+      {
+        "id": 160,
+        "name": "suprachiasmatic noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 161,
+        "name": "optique chiasm",
+        "parent_structure": ""
+      },
+      {
+        "id": 181,
+        "name": "supraoptic région du thalamus",
+        "parent_structure": ""
+      },
+      {
+        "id": 192,
+        "name": "médial préoptique noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 196,
+        "name": "supraoptic noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 207,
+        "name": "periventricular noyau supraoptic portion",
+        "parent_structure": ""
+      },
+      {
+        "id": 209,
+        "name": "supraoptic dicussation",
+        "parent_structure": ""
+      },
+      {
+        "id": 216,
+        "name": "basolateral noyau (basal noyau)",
+        "parent_structure": ""
+      },
+      {
+        "id": 217,
+        "name": "ventral division du basomedial noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 222,
+        "name": "parvocellular division du va",
+        "parent_structure": ""
+      },
+      {
+        "id": 225,
+        "name": "paraventricular noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 226,
+        "name": "zona incerta",
+        "parent_structure": ""
+      },
+      {
+        "id": 227,
+        "name": "periventricular noyau tuberal portion",
+        "parent_structure": ""
+      },
+      {
+        "id": 238,
+        "name": "ventral subdivision du coa",
+        "parent_structure": ""
+      },
+      {
+        "id": 240,
+        "name": "paralaminar noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 256,
+        "name": "tuberomammillary noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 268,
+        "name": "latérale tuberal nuclei",
+        "parent_structure": ""
+      },
+      {
+        "id": 277,
+        "name": "médial subdivision du central noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 278,
+        "name": "latérale subdivision du central noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 279,
+        "name": "rostral subdivision du médial noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 282,
+        "name": "magnocellular (médial) division du md",
+        "parent_structure": ""
+      },
+      {
+        "id": 283,
+        "name": "magnocellular division du va",
+        "parent_structure": ""
+      },
+      {
+        "id": 295,
+        "name": "amygdalostriatal transition zone",
+        "parent_structure": ""
+      },
+      {
+        "id": 298,
+        "name": "mammillary peduncle",
+        "parent_structure": ""
+      },
+      {
+        "id": 304,
+        "name": "supramammillary noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 305,
+        "name": "latérale part du médial mammillary noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 306,
+        "name": "médial part du médial mammillary noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 307,
+        "name": "basal division du médial mammillary noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 308,
+        "name": "latérale mammillary noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 309,
+        "name": "lenticular fasciculus",
+        "parent_structure": ""
+      },
+      {
+        "id": 312,
+        "name": "central part du médial division du md",
+        "parent_structure": ""
+      },
+      {
+        "id": 313,
+        "name": "parvocellular (central) division du md",
+        "parent_structure": ""
+      },
+      {
+        "id": 314,
+        "name": "rostral division du vl",
+        "parent_structure": ""
+      },
+      {
+        "id": 315,
+        "name": "médial portion du sth",
+        "parent_structure": ""
+      },
+      {
+        "id": 316,
+        "name": "laterodorsal portion du sth",
+        "parent_structure": ""
+      },
+      {
+        "id": 321,
+        "name": "lateroventral portion du sth",
+        "parent_structure": ""
+      },
+      {
+        "id": 350,
+        "name": "dorsal subdivision du vlc",
+        "parent_structure": ""
+      },
+      {
+        "id": 354,
+        "name": "alveus",
+        "parent_structure": ""
+      },
+      {
+        "id": 377,
+        "name": "latérale noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 379,
+        "name": "densocelllular (paralamellar) division du md",
+        "parent_structure": ""
+      },
+      {
+        "id": 380,
+        "name": "multiform (latérale) division du md",
+        "parent_structure": ""
+      },
+      {
+        "id": 381,
+        "name": "ventral subdivision du vlc",
+        "parent_structure": ""
+      },
+      {
+        "id": 394,
+        "name": "rostral division du ventral posterior latérale noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 395,
+        "name": "parvocellular division du vpm",
+        "parent_structure": ""
+      },
+      {
+        "id": 400,
+        "name": "noyau du the field du forel",
+        "parent_structure": ""
+      },
+      {
+        "id": 412,
+        "name": "fasciculus retroflexus (habenuno-interpeduncular tract)",
+        "parent_structure": ""
+      },
+      {
+        "id": 423,
+        "name": "ventral posterior médial noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 424,
+        "name": "ventral posterior inferior noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 425,
+        "name": "latérale division du central latérale noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 430,
+        "name": "latérale habenular noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 435,
+        "name": "ventral tegmental zone",
+        "parent_structure": ""
+      },
+      {
+        "id": 436,
+        "name": "interpeduncular noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 442,
+        "name": "basal ventral médial noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 443,
+        "name": "dorsal division du central latérale noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 444,
+        "name": "médial habenular noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 454,
+        "name": "antérieur noyau du pulvinar",
+        "parent_structure": ""
+      },
+      {
+        "id": 458,
+        "name": "caudal division du ventral posterior latérale noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 492,
+        "name": "limitans noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 498,
+        "name": "peripeduncular noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 506,
+        "name": "pineal corps",
+        "parent_structure": ""
+      },
+      {
+        "id": 508,
+        "name": "médial noyau du pulvinar",
+        "parent_structure": ""
+      },
+      {
+        "id": 510,
+        "name": "magnocellular (médial) noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 517,
+        "name": "latérale noyau du pulvinar",
+        "parent_structure": ""
+      },
+      {
+        "id": 519,
+        "name": "inferior noyau du pulvinar",
+        "parent_structure": ""
+      },
+      {
+        "id": 528,
+        "name": "médial longitudinal fasciculus",
+        "parent_structure": ""
+      },
+      {
+        "id": 591,
+        "name": "central tegmental tract",
+        "parent_structure": ""
+      },
+      {
+        "id": 647,
+        "name": "noyau du trapezoid corps",
+        "parent_structure": ""
+      },
+      {
+        "id": 683,
+        "name": "superior vestibular noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 690,
+        "name": "latérale vestibular noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 694,
+        "name": "médial vestibular noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 703,
+        "name": "spinal (inferior) vestibular noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 811,
+        "name": "superficial pulvinar noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 813,
+        "name": "diffuse pulvinar noyau",
+        "parent_structure": ""
+      },
+      {
+        "id": 828,
+        "name": "corticonuclear tract",
+        "parent_structure": ""
+      },
+      {
+        "id": 843,
+        "name": "infundibular stalk",
+        "parent_structure": ""
+      },
+      {
+        "id": 2035,
+        "name": "ctx-rh-insula",
+        "parent_structure": ""
+      }
+    ],
+    "color": "#808080",
+    "tissue_type": "histology"
+  }
+]

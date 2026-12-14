@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useCallback } from 'react';
+import React, { useState, useEffect, useCallback, useMemo } from 'react';
 import SliceCanvas from './viewer/SliceCanvas';
 import ContrastSwitch from './components/ContrastSwitch';
 import AtlasSourceSwitch from './components/AtlasSourceSwitch';
@@ -79,6 +79,10 @@ interface AtlasLoadState {
   coordinateSystem: CoordinateSystem | null;
   dimensions: [number, number, number];
   atlasSource: AtlasSourceId;
+  // French label translations (keyed arrays for Map serialization in state)
+  frNameById: [number, string][];
+  frGroupByName: [string, string][];
+  wmNamesFr: [number, string][];
 }
 
 function App() {
@@ -92,6 +96,7 @@ function App() {
   const [visibleGroups, setVisibleGroups] = useState<Record<string, boolean>>({});
   const [colorSeed, setColorSeed] = useState<number>(0);
   const [wmNames, setWmNames] = useState<Map<number, string>>(new Map());
+  const [wmNamesFr, setWmNamesFr] = useState<Map<number, string>>(new Map());
   const [lang, setLang] = useState<Lang>('en');
   const [loadError, setLoadError] = useState<string | null>(null);
 
@@ -111,14 +116,34 @@ function App() {
       try {
         const cfg = atlasConfig(atlasSource);
 
-        const [labelsResp, groupsResp, contrastsResp] = await Promise.all([
-          fetchWithTimeout(assetUrl(cfg.labelsPath)),
-          fetchWithTimeout(assetUrl(cfg.groupsPath)),
-          fetchWithTimeout(assetUrl(cfg.contrastsPath)),
-        ]);
+        const [labelsResp, groupsResp, contrastsResp, labelsFrResp, groupsFrResp] =
+          await Promise.all([
+            fetchWithTimeout(assetUrl(cfg.labelsPath)),
+            fetchWithTimeout(assetUrl(cfg.groupsPath)),
+            fetchWithTimeout(assetUrl(cfg.contrastsPath)),
+            // French label translations (may not exist for all atlases)
+            fetchWithTimeout(assetUrl(cfg.labelsPath.replace('.json', '.fr.json'))).catch(() => null),
+            fetchWithTimeout(assetUrl(cfg.groupsPath.replace('.json', '.fr.json'))).catch(() => null),
+          ]);
 
         const labelsRaw: Label[] = await labelsResp.json();
         const groupsRaw: any[] = await groupsResp.json();
+
+        // Load French label translations if available
+        let labelsFrRaw: Label[] = [];
+        let groupsFrRaw: any[] = [];
+        if (labelsFrResp) {
+          labelsFrRaw = await labelsFrResp.json();
+        }
+        if (groupsFrResp) {
+          groupsFrRaw = await groupsFrResp.json();
+        }
+
+        // Build French name lookup maps (keyed by label id / group name)
+        const frNameById = new Map<number, string>();
+        labelsFrRaw.forEach(l => frNameById.set(l.id, l.name));
+        const frGroupByName = new Map<string, string>();
+        groupsFrRaw.forEach(g => frGroupByName.set(g.name, g.name));
 
         const groups: GroupInfo[] = groupsRaw
           .filter(
@@ -143,6 +168,7 @@ function App() {
 
         // Hidden groups (e.g. White Matter) are not rendered but still named by the cursor.
         const hiddenNames = new Map<number, string>();
+        const hiddenNamesFr = new Map<number, string>();
         const labels: Label[] = randomizeLabelColors(
           labelsRaw
             .filter(l => {
@@ -150,6 +176,7 @@ function App() {
               if (l.group === 'Background') return false;
               if (cfg.hiddenGroups.includes(l.group)) {
                 hiddenNames.set(l.id, cfg.prettifyNames ? pretty(l.name) : l.name);
+                hiddenNamesFr.set(l.id, frNameById.get(l.id) ?? (cfg.prettifyNames ? pretty(l.name) : l.name));
                 return false;
               }
               return true;
@@ -158,6 +185,7 @@ function App() {
           groups
         );
         setWmNames(hiddenNames);
+        setWmNamesFr(hiddenNamesFr);
 
         const contrasts: Record<string, { path: string; description: string }> =
           await contrastsResp.json();
@@ -190,6 +218,10 @@ function App() {
             coordinateSystem: null,
             dimensions,
             atlasSource,
+            // French label translations
+            frNameById: Array.from(frNameById.entries()),
+            frGroupByName: Array.from(frGroupByName.entries()),
+            wmNamesFr: Array.from(hiddenNamesFr.entries()),
           });
           setVisibleStructures(initialStructures);
           setVisibleGroups(initialGroups);
@@ -229,6 +261,45 @@ function App() {
         return acc;
       }, {} as Record<string, { label: string; color: string }>)
     : {};
+
+  // French lookup maps (built from keyed arrays stored in atlas state)
+  const frNameByIdMap = useMemo(() => {
+    if (!atlas) return new Map<number, string>();
+    return new Map(atlas.frNameById);
+  }, [atlas]);
+
+  const frGroupByNameMap = useMemo(() => {
+    if (!atlas) return new Map<string, string>();
+    return new Map(atlas.frGroupByName);
+  }, [atlas]);
+
+  const wmNamesFrMap = useMemo(() => {
+    if (!atlas) return new Map<number, string>();
+    return new Map(atlas.wmNamesFr);
+  }, [atlas]);
+
+  // Display labels switched by language (EN names vs FR translations)
+  const displayLabels = useMemo(() => {
+    if (!atlas) return [];
+    if (lang === 'en') return atlas.labels;
+    return atlas.labels.map(l => ({
+      ...l,
+      name: frNameByIdMap.get(l.id) ?? l.name,
+    }));
+  }, [atlas, lang, frNameByIdMap]);
+
+  const displayGroups = useMemo(() => {
+    if (!atlas) return [];
+    if (lang === 'en') return atlas.groups;
+    return atlas.groups.map(g => ({
+      ...g,
+      name: frGroupByNameMap.get(g.name) ?? g.name,
+    }));
+  }, [atlas, lang, frGroupByNameMap]);
+
+  const displayWmNames = useMemo(() => {
+    return lang === 'en' ? wmNames : wmNamesFrMap;
+  }, [wmNames, wmNamesFrMap, lang]);
 
   // Reset contrast when switching atlas
   useEffect(() => {
@@ -392,7 +463,6 @@ function App() {
               height: 30,
               borderRadius: 8,
               objectFit: 'contain',
-              WebkitDragBehavior: 'none',
             }}
           />
           <div>
@@ -555,7 +625,7 @@ function App() {
             key={atlas.atlasSource}
             dataUrl={dataUrl}
             labelUrl={labelUrl}
-            labels={atlas.labels}
+            labels={displayLabels}
             visible={visibleStructures}
             dimensions={atlas.dimensions}
             viewMode={viewMode}
@@ -566,7 +636,7 @@ function App() {
             overlayOpacity={0.55}
             onZoomChange={setZoom}
             onPanChange={setPan}
-            wmNames={wmNames}
+            wmNames={displayWmNames}
           />
         </main>
       </div>

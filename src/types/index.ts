@@ -48,7 +48,9 @@ export type AtlasSourceId = 'holiatlas' | 'nextbrain' | 'innerear' | 'cardiac' |
 
 export interface AtlasData {
   labels: Label[];
+  labelsFr: Label[];
   groups: GroupInfo[];
+  groupsFr: GroupInfo[];
   coordinateSystem: CoordinateSystem | null;
   contrasts: Record<string, ContrastInfo>;
   atlasSource: AtlasSourceId;

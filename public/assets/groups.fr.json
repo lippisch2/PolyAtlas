@@ -1,0 +1,1825 @@
+[
+  {
+    "name": "Fond",
+    "structures": [
+      {
+        "id": 0,
+        "name": "Fond",
+        "parent_structure": "Fond"
+      }
+    ],
+    "color": "#000000",
+    "tissue_type": "Background"
+  },
+  {
+    "name": "Tronc cérébral",
+    "structures": [
+      {
+        "id": 344,
+        "name": "Tronc cérébral Mésencéphale",
+        "parent_structure": "Tronc cérébral"
+      },
+      {
+        "id": 345,
+        "name": "Tronc cérébral Pont",
+        "parent_structure": "Tronc cérébral"
+      },
+      {
+        "id": 346,
+        "name": "Tronc cérébral Medula",
+        "parent_structure": "Tronc cérébral"
+      },
+      {
+        "id": 347,
+        "name": "Tronc cérébral Supérieur Cérébelleux Pédoncule",
+        "parent_structure": "Tronc cérébral"
+      }
+    ],
+    "color": "#00BCD4",
+    "tissue_type": "Brainstem"
+  },
+  {
+    "name": "LCS / Ventricules",
+    "structures": [
+      {
+        "id": 1,
+        "name": "3rd Ventricule",
+        "parent_structure": "3rd Ventricule"
+      },
+      {
+        "id": 2,
+        "name": "4th Ventricule",
+        "parent_structure": "4th Ventricule"
+      },
+      {
+        "id": 4,
+        "name": "Droit Ventricule latérale inférieure",
+        "parent_structure": "Droit Ventricule latérale inférieure"
+      },
+      {
+        "id": 5,
+        "name": "Gauche Ventricule latérale inférieure",
+        "parent_structure": "Gauche Ventricule latérale inférieure"
+      },
+      {
+        "id": 6,
+        "name": "Droit Ventricule latérale",
+        "parent_structure": "Droit Ventricule latérale"
+      },
+      {
+        "id": 7,
+        "name": "Gauche Ventricule latérale",
+        "parent_structure": "Gauche Ventricule latérale"
+      },
+      {
+        "id": 8,
+        "name": "Coque LCS",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 10,
+        "name": "Droit Caloso-marginal Antérieur Fissure",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 11,
+        "name": "Gauche Caloso-marginal Antérieur Fissure",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 12,
+        "name": "Droit Frontal intermédiaire Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 13,
+        "name": "Gauche Frontal intermédiaire Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 14,
+        "name": "Droit Précentral marginal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 15,
+        "name": "Gauche Précentral marginal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 16,
+        "name": "Droit Supérieur Rostral Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 17,
+        "name": "Gauche Supérieur Rostral Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 18,
+        "name": "Droit Polar Frontal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 19,
+        "name": "Gauche Polar Frontal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 20,
+        "name": "Droit Paracentral Lobule Central Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 21,
+        "name": "Gauche Paracentral Lobule Central Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 22,
+        "name": "Droit Diagonal Ramus du the Latéral Fissure",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 23,
+        "name": "Gauche Diagonal Ramus du the Latéral Fissure",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 24,
+        "name": "Droit Inférieur Frontal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 25,
+        "name": "Gauche Inférieur Frontal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 26,
+        "name": "Droit Median Precentral Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 27,
+        "name": "Gauche Median Precentral Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 28,
+        "name": "Droit Median Frontal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 29,
+        "name": "Gauche Median Frontal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 30,
+        "name": "Droit Orbital Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 31,
+        "name": "Gauche Orbital Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 32,
+        "name": "Droit Supérieur Frontal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 33,
+        "name": "Gauche Supérieur Frontal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 34,
+        "name": "Droit Interne Frontal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 35,
+        "name": "Gauche Interne Frontal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 36,
+        "name": "Droit Antérieur Inférieur Frontal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 37,
+        "name": "Gauche Antérieur Inférieur Frontal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 38,
+        "name": "Droit Orbital Frontal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 39,
+        "name": "Gauche Orbital Frontal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 40,
+        "name": "Droit Marginal Frontal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 41,
+        "name": "Gauche Marginal Frontal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 42,
+        "name": "Droit Supérieur Precentral Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 43,
+        "name": "Gauche Supérieur Precentral Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 44,
+        "name": "Droit Ascending Ramus du the Latéral Fissure",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 45,
+        "name": "Gauche Ascending Ramus du the Latéral Fissure",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 46,
+        "name": "Droit Inférieur Rostral Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 47,
+        "name": "Gauche Inférieur Rostral Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 48,
+        "name": "Droit Inférieur Precentral Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 49,
+        "name": "Gauche Inférieur Precentral Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 50,
+        "name": "Droit Olfactif Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 51,
+        "name": "Gauche Olfactif Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 52,
+        "name": "Droit Antérieur Ramus du the Latéral Fissure",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 53,
+        "name": "Gauche Antérieur Ramus du the Latéral Fissure",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 54,
+        "name": "Droit Intermediate Precentral Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 55,
+        "name": "Gauche Intermediate Precentral Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 56,
+        "name": "Droit Paracentral Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 57,
+        "name": "Gauche Paracentral Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 58,
+        "name": "Droit Antérieur Subcentral Ramus du the Latéral Fissure",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 59,
+        "name": "Gauche Antérieur Subcentral Ramus du the Latéral Fissure",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 60,
+        "name": "Droit Central Sylvian Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 61,
+        "name": "Gauche Central Sylvian Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 62,
+        "name": "Droit Polar Temporal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 63,
+        "name": "Gauche Polar Temporal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 64,
+        "name": "Droit Antérieur Occipito Temporal Latéral Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 65,
+        "name": "Gauche Antérieur Occipito Temporal Latéral Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 66,
+        "name": "Droit Antérieur Inférieur Temporal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 67,
+        "name": "Gauche Antérieur Inférieur Temporal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 68,
+        "name": "Droit Postérieur Latéral Fissure",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 69,
+        "name": "Gauche Postérieur Latéral Fissure",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 70,
+        "name": "Droit Median OccipitoTemporal Latéral Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 71,
+        "name": "Gauche Median Occipito Temporal Latéral Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 72,
+        "name": "Droit Postérieur Inférieur Temporal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 73,
+        "name": "Gauche Postérieur Inférieur Temporal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 74,
+        "name": "Droit Supérieur Temporal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 75,
+        "name": "Gauche Supérieur Temporal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 76,
+        "name": "Droit Antérieur Latéral Fissure",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 77,
+        "name": "Gauche Antérieur Latéral Fissure",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 78,
+        "name": "Droit Interne Occipito Temporal Latéral Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 79,
+        "name": "Gauche Interne Occipito Temporal Latéral Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 80,
+        "name": "Droit Central Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 81,
+        "name": "Gauche Central Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 82,
+        "name": "Droit Interne Pariétal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 83,
+        "name": "Gauche Interne Pariétal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 84,
+        "name": "Droit Intraparietal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 85,
+        "name": "Gauche Intraparietal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 86,
+        "name": "Droit Transverse Pariétal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 87,
+        "name": "Gauche Transverse Pariétal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 88,
+        "name": "Droit Supérieur Pariétal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 89,
+        "name": "Gauche Supérieur Pariétal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 90,
+        "name": "Droit Supérieur Postcentral Intraparietal Supérieur Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 91,
+        "name": "Gauche Supérieur Postcentral Intraparietal Supérieur Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 92,
+        "name": "Droit Caloso-marginal Postérieur Fissure",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 93,
+        "name": "Gauche Caloso-marginal Postérieur Fissure",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 94,
+        "name": "Droit Primary Intermediate Ramus du the Intraparietal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 95,
+        "name": "Gauche Primary Intermediate Ramus du the Intraparietal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 96,
+        "name": "Droit Supérieur Postcentral Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 97,
+        "name": "Gauche Supérieur Postcentral Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 98,
+        "name": "Droit Antérieur Terminal Ascending Branch du the Supérieur Temporal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 99,
+        "name": "Gauche Antérieur Terminal Ascending Branch du the Supérieur Temporal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 100,
+        "name": "Droit Retro Central Transverse Ramus du the Latéral Fissure",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 101,
+        "name": "Gauche Retro Central Transverse Ramus du the Latéral Fissure",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 102,
+        "name": "Droit Calcarine Fissure",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 103,
+        "name": "Gauche Calcarine Fissure",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 104,
+        "name": "Droit Parieto Occipital Fissure",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 105,
+        "name": "Gauche Parieto Occipital Fissure",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 106,
+        "name": "Droit Lobe Occipital",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 107,
+        "name": "Gauche Lobe Occipital",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 108,
+        "name": "Droit Postérieur Terminal Ascending Branch du the Supérieur Temporal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 109,
+        "name": "Gauche Postérieur Terminal Ascending Branch du the Supérieur Temporal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 110,
+        "name": "Droit Antérieur Intralingual Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 111,
+        "name": "Gauche Antérieur Intralingual Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 112,
+        "name": "Droit Postérieur Intralingual Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 113,
+        "name": "Gauche Postérieur Intralingual Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 114,
+        "name": "Droit Postérieur Occipito Temporal Latéral Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 115,
+        "name": "Gauche Postérieur Occipito Temporal Latéral Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 116,
+        "name": "Droit Collateral Fissure",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 117,
+        "name": "Gauche Collateral Fissure",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 118,
+        "name": "Droit Occipito Polar Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 119,
+        "name": "Gauche Occipito Polar Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 120,
+        "name": "Droit Cuneal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 121,
+        "name": "Gauche Cuneal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 122,
+        "name": "Droit Secondary Intermediate Ramus du the Intraparietal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 123,
+        "name": "Gauche Secondary Intermediate Ramus du the Intraparietal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 124,
+        "name": "Droit Subcallosal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 125,
+        "name": "Gauche Subcallosal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 126,
+        "name": "Droit IntraCingular Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 127,
+        "name": "Gauche IntraCingular Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 128,
+        "name": "Droit Subparietal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 129,
+        "name": "Gauche Subparietal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 130,
+        "name": "Droit Rhinal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 131,
+        "name": "Gauche Rhinal Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 132,
+        "name": "Droit Insulaire Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 133,
+        "name": "Gauche Insulaire Sillon",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 134,
+        "name": "Droit Postérieur Subcentral Ramus du the Latéral Fissure",
+        "parent_structure": "Coque LCS"
+      },
+      {
+        "id": 135,
+        "name": "Gauche Postérieur Subcentral Ramus du the Latéral Fissure",
+        "parent_structure": "Coque LCS"
+      }
+    ],
+    "color": "#4A90E2",
+    "tissue_type": "CSF"
+  },
+  {
+    "name": "Cervelet",
+    "structures": [
+      {
+        "id": 318,
+        "name": "Droit Cervelet Lobule I-II",
+        "parent_structure": "Droit Cérébelleux GM"
+      },
+      {
+        "id": 319,
+        "name": "Gauche Cervelet Lobule I-II",
+        "parent_structure": "Gauche Cérébelleux GM"
+      },
+      {
+        "id": 320,
+        "name": "Droit Cervelet Lobule III",
+        "parent_structure": "Droit Cérébelleux GM"
+      },
+      {
+        "id": 321,
+        "name": "Gauche Cervelet Lobule III",
+        "parent_structure": "Gauche Cérébelleux GM"
+      },
+      {
+        "id": 322,
+        "name": "Droit Cervelet Lobule IV",
+        "parent_structure": "Droit Cérébelleux GM"
+      },
+      {
+        "id": 323,
+        "name": "Gauche Cervelet Lobule IV",
+        "parent_structure": "Gauche Cérébelleux GM"
+      },
+      {
+        "id": 324,
+        "name": "Droit Cervelet Lobule V",
+        "parent_structure": "Droit Cérébelleux GM"
+      },
+      {
+        "id": 325,
+        "name": "Gauche Cervelet Lobule V",
+        "parent_structure": "Gauche Cérébelleux GM"
+      },
+      {
+        "id": 326,
+        "name": "Droit Cervelet Lobule VI",
+        "parent_structure": "Droit Cérébelleux GM"
+      },
+      {
+        "id": 327,
+        "name": "Gauche Cervelet Lobule VI",
+        "parent_structure": "Gauche Cérébelleux GM"
+      },
+      {
+        "id": 328,
+        "name": "Droit Cervelet Lobule Crus I",
+        "parent_structure": "Droit Cérébelleux GM"
+      },
+      {
+        "id": 329,
+        "name": "Gauche Cervelet Lobule Crus I",
+        "parent_structure": "Gauche Cérébelleux GM"
+      },
+      {
+        "id": 330,
+        "name": "Droit Cervelet Lobule Crus II",
+        "parent_structure": "Droit Cérébelleux GM"
+      },
+      {
+        "id": 331,
+        "name": "Gauche Cervelet Lobule Crus II",
+        "parent_structure": "Gauche Cérébelleux GM"
+      },
+      {
+        "id": 332,
+        "name": "Droit Cervelet Lobule VIIB",
+        "parent_structure": "Droit Cérébelleux GM"
+      },
+      {
+        "id": 333,
+        "name": "Gauche Cervelet Lobule VIIB",
+        "parent_structure": "Gauche Cérébelleux GM"
+      },
+      {
+        "id": 334,
+        "name": "Droit Cervelet Lobule VIIIA",
+        "parent_structure": "Droit Cérébelleux GM"
+      },
+      {
+        "id": 335,
+        "name": "Gauche Cervelet Lobule VIIIA",
+        "parent_structure": "Gauche Cérébelleux GM"
+      },
+      {
+        "id": 336,
+        "name": "Droit Cervelet Lobule VIIIB",
+        "parent_structure": "Droit Cérébelleux GM"
+      },
+      {
+        "id": 337,
+        "name": "Gauche Cervelet Lobule VIIIB",
+        "parent_structure": "Gauche Cérébelleux GM"
+      },
+      {
+        "id": 338,
+        "name": "Droit Cervelet Lobule IX",
+        "parent_structure": "Droit Cérébelleux GM"
+      },
+      {
+        "id": 339,
+        "name": "Gauche Cervelet Lobule IX",
+        "parent_structure": "Gauche Cérébelleux GM"
+      },
+      {
+        "id": 340,
+        "name": "Droit Cervelet Lobule X",
+        "parent_structure": "Droit Cérébelleux GM"
+      },
+      {
+        "id": 341,
+        "name": "Gauche Cervelet Lobule X",
+        "parent_structure": "Gauche Cérébelleux GM"
+      },
+      {
+        "id": 348,
+        "name": "Droit Cervelet WM",
+        "parent_structure": "Droit Cervelet WM"
+      },
+      {
+        "id": 349,
+        "name": "Gauche Cervelet WM",
+        "parent_structure": "Gauche Cervelet WM"
+      }
+    ],
+    "color": "#26A69A",
+    "tissue_type": "Cerebellar GM"
+  },
+  {
+    "name": "Hippocampe / Limbique",
+    "structures": [
+      {
+        "id": 214,
+        "name": "Droit Antérieur Cingulaire Gyrus",
+        "parent_structure": "Droit Limbique Lobe"
+      },
+      {
+        "id": 215,
+        "name": "Gauche Antérieur Cingulaire Gyrus",
+        "parent_structure": "Gauche Limbique Lobe"
+      },
+      {
+        "id": 216,
+        "name": "Droit Entorhinal Zone",
+        "parent_structure": "Droit Limbique Lobe"
+      },
+      {
+        "id": 217,
+        "name": "Gauche Entorhinal Zone",
+        "parent_structure": "Gauche Limbique Lobe"
+      },
+      {
+        "id": 218,
+        "name": "Droit Middle Cingulaire Gyrus",
+        "parent_structure": "Droit Limbique Lobe"
+      },
+      {
+        "id": 219,
+        "name": "Gauche Middle Cingulaire Gyrus",
+        "parent_structure": "Gauche Limbique Lobe"
+      },
+      {
+        "id": 220,
+        "name": "Droit Postérieur Cingulaire Gyrus",
+        "parent_structure": "Droit Limbique Lobe"
+      },
+      {
+        "id": 221,
+        "name": "Gauche Postérieur Cingulaire Gyrus",
+        "parent_structure": "Gauche Limbique Lobe"
+      },
+      {
+        "id": 222,
+        "name": "Droit Parahippocampal Gyrus",
+        "parent_structure": "Droit Limbique Lobe"
+      },
+      {
+        "id": 223,
+        "name": "Gauche Parahippocampal Gyrus",
+        "parent_structure": "Gauche Limbique Lobe"
+      },
+      {
+        "id": 224,
+        "name": "Droit Antérieur Insula",
+        "parent_structure": "Droit Insulaire Lobe"
+      },
+      {
+        "id": 225,
+        "name": "Gauche Antérieur Insula",
+        "parent_structure": "Gauche Insulaire Lobe"
+      },
+      {
+        "id": 226,
+        "name": "Droit Central Operculum",
+        "parent_structure": "Droit Insulaire Lobe"
+      },
+      {
+        "id": 227,
+        "name": "Gauche Central Operculum",
+        "parent_structure": "Gauche Insulaire Lobe"
+      },
+      {
+        "id": 228,
+        "name": "Droit Frontal Operculum",
+        "parent_structure": "Droit Insulaire Lobe"
+      },
+      {
+        "id": 229,
+        "name": "Gauche Frontal Operculum",
+        "parent_structure": "Gauche Insulaire Lobe"
+      },
+      {
+        "id": 230,
+        "name": "Droit Postérieur Insula",
+        "parent_structure": "Droit Insulaire Lobe"
+      },
+      {
+        "id": 231,
+        "name": "Gauche Postérieur Insula",
+        "parent_structure": "Gauche Insulaire Lobe"
+      },
+      {
+        "id": 232,
+        "name": "Droit Pariétal Operculum",
+        "parent_structure": "Droit Insulaire Lobe"
+      },
+      {
+        "id": 233,
+        "name": "Gauche Pariétal Operculum",
+        "parent_structure": "Gauche Insulaire Lobe"
+      },
+      {
+        "id": 234,
+        "name": "Droit Hippocampe CA1 Subfield",
+        "parent_structure": "Droit Hippocampe"
+      },
+      {
+        "id": 235,
+        "name": "Gauche Hippocampe CA1 Subfield",
+        "parent_structure": "Gauche Hippocampe"
+      },
+      {
+        "id": 236,
+        "name": "Droit Hippocampe CA2\\3 Subfield",
+        "parent_structure": "Droit Hippocampe"
+      },
+      {
+        "id": 237,
+        "name": "Gauche Hippocampe CA2\\3 Subfield",
+        "parent_structure": "Gauche Hippocampe"
+      },
+      {
+        "id": 238,
+        "name": "Droit Fimbria",
+        "parent_structure": "Droit Hippocampe"
+      },
+      {
+        "id": 239,
+        "name": "Gauche Fimbria",
+        "parent_structure": "Gauche Hippocampe"
+      },
+      {
+        "id": 240,
+        "name": "Droit Hippocampe CA4\\DG Subfield",
+        "parent_structure": "Droit Hippocampe"
+      },
+      {
+        "id": 241,
+        "name": "Gauche Hippocampe CA4\\DG Subfield",
+        "parent_structure": "Gauche Hippocampe"
+      },
+      {
+        "id": 242,
+        "name": "Droit Hippocampe SR\\SL\\SM Subfield",
+        "parent_structure": "Droit Hippocampe"
+      },
+      {
+        "id": 243,
+        "name": "Gauche Hippocampe SR\\SL\\SM Subfield",
+        "parent_structure": "Gauche Hippocampe"
+      },
+      {
+        "id": 244,
+        "name": "Droit Hippocampe Subiculum Subfield",
+        "parent_structure": "Droit Hippocampe"
+      },
+      {
+        "id": 245,
+        "name": "Gauche Hippocampe Subiculum Subfield",
+        "parent_structure": "Gauche Hippocampe"
+      },
+      {
+        "id": 246,
+        "name": "Droit HATA",
+        "parent_structure": "Droit Hippocampe"
+      },
+      {
+        "id": 247,
+        "name": "Gauche HATA",
+        "parent_structure": "Gauche Hippocampe"
+      },
+      {
+        "id": 248,
+        "name": "Droit Amygdale Latéral Noyau",
+        "parent_structure": "Droit Amygdale"
+      },
+      {
+        "id": 249,
+        "name": "Gauche Amygdale Latéral Noyau",
+        "parent_structure": "Gauche Amygdale"
+      },
+      {
+        "id": 250,
+        "name": "Droit Amygdale Basal Noyau",
+        "parent_structure": "Droit Amygdale"
+      },
+      {
+        "id": 251,
+        "name": "Gauche Amygdale Basal Noyau",
+        "parent_structure": "Gauche Amygdale"
+      },
+      {
+        "id": 252,
+        "name": "Droit Amygdale Central Noyau",
+        "parent_structure": "Droit Amygdale"
+      },
+      {
+        "id": 253,
+        "name": "Gauche Amygdale Central Noyau",
+        "parent_structure": "Gauche Amygdale"
+      },
+      {
+        "id": 254,
+        "name": "Droit Amygdale Médial Noyau",
+        "parent_structure": "Droit Amygdale"
+      },
+      {
+        "id": 255,
+        "name": "Gauche Amygdale Médial Noyau",
+        "parent_structure": "Gauche Amygdale"
+      },
+      {
+        "id": 256,
+        "name": "Droit Amygdale Cortical Noyau",
+        "parent_structure": "Droit Amygdale"
+      },
+      {
+        "id": 257,
+        "name": "Gauche Amygdale Cortical Noyau",
+        "parent_structure": "Gauche Amygdale"
+      },
+      {
+        "id": 258,
+        "name": "Droit Amygdale Accesorial Noyau",
+        "parent_structure": "Droit Amygdale"
+      },
+      {
+        "id": 259,
+        "name": "Gauche Amygdale Accesorial Noyau",
+        "parent_structure": "Gauche Amygdale"
+      },
+      {
+        "id": 260,
+        "name": "Droit Amydala Cortico Amigdaline Transition",
+        "parent_structure": "Droit Amygdale"
+      },
+      {
+        "id": 261,
+        "name": "Gauche Amydala Cortico Amigdaline Transition",
+        "parent_structure": "Gauche Amygdale"
+      },
+      {
+        "id": 262,
+        "name": "Droit Amygdale Paralaminar Noyau",
+        "parent_structure": "Droit Amygdale"
+      },
+      {
+        "id": 263,
+        "name": "Gauche Amygdale Paralaminar Noyau",
+        "parent_structure": "Gauche Amygdale"
+      }
+    ],
+    "color": "#9C27B0",
+    "tissue_type": "Cortical GM"
+  },
+  {
+    "name": "Néocortex",
+    "structures": [
+      {
+        "id": 136,
+        "name": "Droit Antérieur Orbital Gyrus",
+        "parent_structure": "Droit Frontal Lobe"
+      },
+      {
+        "id": 137,
+        "name": "Gauche Antérieur Orbital Gyrus",
+        "parent_structure": "Gauche Frontal Lobe"
+      },
+      {
+        "id": 138,
+        "name": "Droit Frontal Pole",
+        "parent_structure": "Droit Frontal Lobe"
+      },
+      {
+        "id": 139,
+        "name": "Gauche Frontal Pole",
+        "parent_structure": "Gauche Frontal Lobe"
+      },
+      {
+        "id": 140,
+        "name": "Droit Gyrus Rectus",
+        "parent_structure": "Droit Frontal Lobe"
+      },
+      {
+        "id": 141,
+        "name": "Gauche Gyrus Rectus",
+        "parent_structure": "Gauche Frontal Lobe"
+      },
+      {
+        "id": 142,
+        "name": "Droit Latéral Orbital Gyrus",
+        "parent_structure": "Droit Frontal Lobe"
+      },
+      {
+        "id": 143,
+        "name": "Gauche Latéral Orbital Gyrus",
+        "parent_structure": "Gauche Frontal Lobe"
+      },
+      {
+        "id": 144,
+        "name": "Droit Médial Frontal Cortex",
+        "parent_structure": "Droit Frontal Lobe"
+      },
+      {
+        "id": 145,
+        "name": "Gauche Médial Frontal Cortex",
+        "parent_structure": "Gauche Frontal Lobe"
+      },
+      {
+        "id": 146,
+        "name": "Droit Middle Frontal Gyrus",
+        "parent_structure": "Droit Frontal Lobe"
+      },
+      {
+        "id": 147,
+        "name": "Gauche Middle Frontal Gyrus",
+        "parent_structure": "Gauche Frontal Lobe"
+      },
+      {
+        "id": 148,
+        "name": "Droit Médial Orbital Gyrus",
+        "parent_structure": "Droit Frontal Lobe"
+      },
+      {
+        "id": 149,
+        "name": "Gauche Médial Orbital Gyrus",
+        "parent_structure": "Gauche Frontal Lobe"
+      },
+      {
+        "id": 150,
+        "name": "Droit Precentral Gyrus Médial Segment",
+        "parent_structure": "Droit Frontal Lobe"
+      },
+      {
+        "id": 151,
+        "name": "Gauche Precentral Gyrus Médial Segment",
+        "parent_structure": "Gauche Frontal Lobe"
+      },
+      {
+        "id": 152,
+        "name": "Droit Sup. Frontal Gyrus Médial Segment",
+        "parent_structure": "Droit Frontal Lobe"
+      },
+      {
+        "id": 153,
+        "name": "Gauche Sup. Frontal Gyrus Médial Segment",
+        "parent_structure": "Gauche Frontal Lobe"
+      },
+      {
+        "id": 154,
+        "name": "Droit Opercular Inf. Frontal Gyrus",
+        "parent_structure": "Droit Frontal Lobe"
+      },
+      {
+        "id": 155,
+        "name": "Gauche Opercular Inf. Frontal Gyrus",
+        "parent_structure": "Gauche Frontal Lobe"
+      },
+      {
+        "id": 156,
+        "name": "Droit Orbital Inf. Frontal Gyrus",
+        "parent_structure": "Droit Frontal Lobe"
+      },
+      {
+        "id": 157,
+        "name": "Gauche Orbital Inf. Frontal Gyrus",
+        "parent_structure": "Gauche Frontal Lobe"
+      },
+      {
+        "id": 158,
+        "name": "Droit Postérieur Orbital Gyrus",
+        "parent_structure": "Droit Frontal Lobe"
+      },
+      {
+        "id": 159,
+        "name": "Gauche Postérieur Orbital Gyrus",
+        "parent_structure": "Gauche Frontal Lobe"
+      },
+      {
+        "id": 160,
+        "name": "Droit Precentral Gyrus",
+        "parent_structure": "Droit Frontal Lobe"
+      },
+      {
+        "id": 161,
+        "name": "Gauche Precentral Gyrus",
+        "parent_structure": "Gauche Frontal Lobe"
+      },
+      {
+        "id": 162,
+        "name": "Droit Subcallosal Zone",
+        "parent_structure": "Droit Frontal Lobe"
+      },
+      {
+        "id": 163,
+        "name": "Gauche Subcallosal Zone",
+        "parent_structure": "Gauche Frontal Lobe"
+      },
+      {
+        "id": 164,
+        "name": "Droit Sup. Frontal Gyrus",
+        "parent_structure": "Droit Frontal Lobe"
+      },
+      {
+        "id": 165,
+        "name": "Gauche Sup. Frontal Gyrus",
+        "parent_structure": "Gauche Frontal Lobe"
+      },
+      {
+        "id": 166,
+        "name": "Droit Supplementary Motor Cortex",
+        "parent_structure": "Droit Frontal Lobe"
+      },
+      {
+        "id": 167,
+        "name": "Gauche Supplementary Motor Cortex",
+        "parent_structure": "Gauche Frontal Lobe"
+      },
+      {
+        "id": 168,
+        "name": "Droit Triangular Inf. Frontal Gyrus",
+        "parent_structure": "Droit Frontal Lobe"
+      },
+      {
+        "id": 169,
+        "name": "Gauche Triangular Inf. Frontal Gyrus",
+        "parent_structure": "Gauche Frontal Lobe"
+      },
+      {
+        "id": 170,
+        "name": "Droit Angular Gyrus",
+        "parent_structure": "Droit Pariétal Lobe"
+      },
+      {
+        "id": 171,
+        "name": "Gauche Angular Gyrus",
+        "parent_structure": "Gauche Pariétal Lobe"
+      },
+      {
+        "id": 172,
+        "name": "Droit Postcentral Gyrus Médial Segment",
+        "parent_structure": "Droit Pariétal Lobe"
+      },
+      {
+        "id": 173,
+        "name": "Gauche Postcentral Gyrus Médial Segment",
+        "parent_structure": "Gauche Pariétal Lobe"
+      },
+      {
+        "id": 174,
+        "name": "Droit Precuneus",
+        "parent_structure": "Droit Pariétal Lobe"
+      },
+      {
+        "id": 175,
+        "name": "Gauche Precuneus",
+        "parent_structure": "Gauche Pariétal Lobe"
+      },
+      {
+        "id": 176,
+        "name": "Droit Postcentral Gyrus",
+        "parent_structure": "Droit Pariétal Lobe"
+      },
+      {
+        "id": 177,
+        "name": "Gauche Postcentral Gyrus",
+        "parent_structure": "Gauche Pariétal Lobe"
+      },
+      {
+        "id": 178,
+        "name": "Droit Supramarginal Gyrus",
+        "parent_structure": "Droit Pariétal Lobe"
+      },
+      {
+        "id": 179,
+        "name": "Gauche Supramarginal Gyrus",
+        "parent_structure": "Gauche Pariétal Lobe"
+      },
+      {
+        "id": 180,
+        "name": "Droit Sup. Pariétal Lobule",
+        "parent_structure": "Droit Pariétal Lobe"
+      },
+      {
+        "id": 181,
+        "name": "Gauche Sup. Pariétal Lobule",
+        "parent_structure": "Gauche Pariétal Lobe"
+      },
+      {
+        "id": 182,
+        "name": "Droit Fusiform Gyrus",
+        "parent_structure": "Droit Temporal Lobe"
+      },
+      {
+        "id": 183,
+        "name": "Gauche Fusiform Gyrus",
+        "parent_structure": "Gauche Temporal Lobe"
+      },
+      {
+        "id": 184,
+        "name": "Droit Inf. Temporal Gyrus",
+        "parent_structure": "Droit Temporal Lobe"
+      },
+      {
+        "id": 185,
+        "name": "Gauche Inf. Temporal Gyrus",
+        "parent_structure": "Gauche Temporal Lobe"
+      },
+      {
+        "id": 186,
+        "name": "Droit Middle Temporal Gyrus",
+        "parent_structure": "Droit Temporal Lobe"
+      },
+      {
+        "id": 187,
+        "name": "Gauche Middle Temporal Gyrus",
+        "parent_structure": "Gauche Temporal Lobe"
+      },
+      {
+        "id": 188,
+        "name": "Droit Planum Polare",
+        "parent_structure": "Droit Temporal Lobe"
+      },
+      {
+        "id": 189,
+        "name": "Gauche Planum Polare",
+        "parent_structure": "Gauche Temporal Lobe"
+      },
+      {
+        "id": 190,
+        "name": "Droit Planum Temporale",
+        "parent_structure": "Droit Temporal Lobe"
+      },
+      {
+        "id": 191,
+        "name": "Gauche Planum Temporale",
+        "parent_structure": "Gauche Temporal Lobe"
+      },
+      {
+        "id": 192,
+        "name": "Droit Sup. Temporal Gyrus",
+        "parent_structure": "Droit Temporal Lobe"
+      },
+      {
+        "id": 193,
+        "name": "Gauche Sup. Temporal Gyrus",
+        "parent_structure": "Gauche Temporal Lobe"
+      },
+      {
+        "id": 194,
+        "name": "Droit Temporal Pole",
+        "parent_structure": "Droit Temporal Lobe"
+      },
+      {
+        "id": 195,
+        "name": "Gauche Temporal Pole",
+        "parent_structure": "Gauche Temporal Lobe"
+      },
+      {
+        "id": 196,
+        "name": "Droit Transverse Temporal Gyrus",
+        "parent_structure": "Droit Temporal Lobe"
+      },
+      {
+        "id": 197,
+        "name": "Gauche Transverse Temporal Gyrus",
+        "parent_structure": "Gauche Temporal Lobe"
+      },
+      {
+        "id": 198,
+        "name": "Droit Calcarine Cortex",
+        "parent_structure": "Droit Occipital Lobe"
+      },
+      {
+        "id": 199,
+        "name": "Gauche Calcarine Cortex",
+        "parent_structure": "Gauche Occipital Lobe"
+      },
+      {
+        "id": 200,
+        "name": "Droit Cuneus",
+        "parent_structure": "Droit Occipital Lobe"
+      },
+      {
+        "id": 201,
+        "name": "Gauche Cuneus",
+        "parent_structure": "Gauche Occipital Lobe"
+      },
+      {
+        "id": 202,
+        "name": "Droit Inf. Occipital Gyrus",
+        "parent_structure": "Droit Occipital Lobe"
+      },
+      {
+        "id": 203,
+        "name": "Gauche Inf. Occipital Gyrus",
+        "parent_structure": "Gauche Occipital Lobe"
+      },
+      {
+        "id": 204,
+        "name": "Droit Lingual Gyrus",
+        "parent_structure": "Droit Occipital Lobe"
+      },
+      {
+        "id": 205,
+        "name": "Gauche Lingual Gyrus",
+        "parent_structure": "Gauche Occipital Lobe"
+      },
+      {
+        "id": 206,
+        "name": "Droit Middle Occipital Gyrus",
+        "parent_structure": "Droit Occipital Lobe"
+      },
+      {
+        "id": 207,
+        "name": "Gauche Middle Occipital Gyrus",
+        "parent_structure": "Gauche Occipital Lobe"
+      },
+      {
+        "id": 208,
+        "name": "Droit Occipital Pole",
+        "parent_structure": "Droit Occipital Lobe"
+      },
+      {
+        "id": 209,
+        "name": "Gauche Occipital Pole",
+        "parent_structure": "Gauche Occipital Lobe"
+      },
+      {
+        "id": 210,
+        "name": "Droit Occipital Fusiform Gyrus",
+        "parent_structure": "Droit Occipital Lobe"
+      },
+      {
+        "id": 211,
+        "name": "Gauche Occipital Fusiform Gyrus",
+        "parent_structure": "Gauche Occipital Lobe"
+      },
+      {
+        "id": 212,
+        "name": "Droit Sup. Occipital Gyrus",
+        "parent_structure": "Droit Occipital Lobe"
+      },
+      {
+        "id": 213,
+        "name": "Gauche Sup. Occipital Gyrus",
+        "parent_structure": "Gauche Occipital Lobe"
+      }
+    ],
+    "color": "#FF6B35",
+    "tissue_type": "Cortical GM"
+  },
+  {
+    "name": "Autre",
+    "structures": [
+      {
+        "id": 9,
+        "name": "Vide",
+        "parent_structure": "Inconnu"
+      },
+      {
+        "id": 290,
+        "name": "Droit Acumbens",
+        "parent_structure": "Droit Acumbens"
+      },
+      {
+        "id": 295,
+        "name": "Gauche Interne Pallidum",
+        "parent_structure": "LeftPallidum"
+      },
+      {
+        "id": 297,
+        "name": "Gauche Externe Pallidum",
+        "parent_structure": "LeftPallidum"
+      },
+      {
+        "id": 308,
+        "name": "Droit Antérieur Inférieur Hypothalamus",
+        "parent_structure": "Droit Hypothalamus"
+      },
+      {
+        "id": 309,
+        "name": "Gauche Antérieur Inférieur Hypothalamus",
+        "parent_structure": "Gauche Hypothalamus"
+      },
+      {
+        "id": 310,
+        "name": "Droit Antérieur Supérieur Hypothalamus",
+        "parent_structure": "Droit Hypothalamus"
+      },
+      {
+        "id": 311,
+        "name": "Gauche Antérieur Supérieur Hypothalamus",
+        "parent_structure": "Gauche Hypothalamus"
+      },
+      {
+        "id": 312,
+        "name": "Droit Postérieur Hypothalamus",
+        "parent_structure": "Droit Hypothalamus"
+      },
+      {
+        "id": 313,
+        "name": "Gauche Postérieur Hypothalamus",
+        "parent_structure": "Gauche Hypothalamus"
+      },
+      {
+        "id": 314,
+        "name": "Droit Tubular Inférieur Hypothalamus",
+        "parent_structure": "Droit Hypothalamus"
+      },
+      {
+        "id": 315,
+        "name": "Gauche Tubular Inférieur Hypothalamus",
+        "parent_structure": "Gauche Hypothalamus"
+      },
+      {
+        "id": 316,
+        "name": "Droit Tubular Supérieur Hypothalamus",
+        "parent_structure": "Droit Hypothalamus"
+      },
+      {
+        "id": 317,
+        "name": "Gauche Tubular Supérieur Hypothalamus",
+        "parent_structure": "Gauche Hypothalamus"
+      },
+      {
+        "id": 350,
+        "name": "Droit WM Lesion",
+        "parent_structure": "Droit WM Lesion"
+      },
+      {
+        "id": 351,
+        "name": "Gauche WM Lesion",
+        "parent_structure": "Gauche WM Lesion"
+      },
+      {
+        "id": 352,
+        "name": "vessels+connective tissue",
+        "parent_structure": "vessels+connective tissue"
+      }
+    ],
+    "color": "#808080",
+    "tissue_type": "Unknown"
+  },
+  {
+    "name": "Noyaux sous-corticaux",
+    "structures": [
+      {
+        "id": 264,
+        "name": "Droit Thalamus Antérieur Ventral Noyau",
+        "parent_structure": "Droit Thalamus"
+      },
+      {
+        "id": 265,
+        "name": "Gauche Thalamus Antérieur Ventral Noyau",
+        "parent_structure": "Gauche Thalamus"
+      },
+      {
+        "id": 266,
+        "name": "Droit Thalamus Ventral Antérieur Noyau",
+        "parent_structure": "Droit Thalamus"
+      },
+      {
+        "id": 267,
+        "name": "Gauche Thalamus Ventral Antérieur Noyau",
+        "parent_structure": "Gauche Thalamus"
+      },
+      {
+        "id": 268,
+        "name": "Droit Thalamus Ventral Latéral Antérieur Noyau",
+        "parent_structure": "Droit Thalamus"
+      },
+      {
+        "id": 269,
+        "name": "Gauche Thalamus Ventral Latéral Antérieur Noyau",
+        "parent_structure": "Gauche Thalamus"
+      },
+      {
+        "id": 270,
+        "name": "Droit Thalamus Ventral Latéral Postérieur Noyau",
+        "parent_structure": "Droit Thalamus"
+      },
+      {
+        "id": 271,
+        "name": "Gauche Thalamus Ventral Latéral Postérieur Noyau",
+        "parent_structure": "Gauche Thalamus"
+      },
+      {
+        "id": 272,
+        "name": "Droit Thalamus Ventral Postérieur Latéral Noyau",
+        "parent_structure": "Droit Thalamus"
+      },
+      {
+        "id": 273,
+        "name": "Gauche Thalamus Ventral Postérieur Latéral Noyau",
+        "parent_structure": "Gauche Thalamus"
+      },
+      {
+        "id": 274,
+        "name": "Droit Thalamus Pulvinar Noyau",
+        "parent_structure": "Droit Thalamus"
+      },
+      {
+        "id": 275,
+        "name": "Gauche Thalamus Pulvinar Noyau",
+        "parent_structure": "Gauche Thalamus"
+      },
+      {
+        "id": 276,
+        "name": "Droit Thalamus Latéral Geniculate Noyau",
+        "parent_structure": "Droit Thalamus"
+      },
+      {
+        "id": 277,
+        "name": "Gauche Thalamus Latéral Geniculate Noyau",
+        "parent_structure": "Gauche Thalamus"
+      },
+      {
+        "id": 278,
+        "name": "Droit Thalamus Médial Geniculate Noyau",
+        "parent_structure": "Droit Thalamus"
+      },
+      {
+        "id": 279,
+        "name": "Gauche Thalamus Médial Geniculate Noyau",
+        "parent_structure": "Gauche Thalamus"
+      },
+      {
+        "id": 280,
+        "name": "Droit Thalamus Centromedian Noyau",
+        "parent_structure": "Droit Thalamus"
+      },
+      {
+        "id": 281,
+        "name": "Gauche Thalamus Centromedian Noyau",
+        "parent_structure": "Gauche Thalamus"
+      },
+      {
+        "id": 282,
+        "name": "Droit Thalamus Mediodorsal Noyau",
+        "parent_structure": "Droit Thalamus"
+      },
+      {
+        "id": 283,
+        "name": "Gauche Thalamus Mediodorsal Noyau",
+        "parent_structure": "Gauche Thalamus"
+      },
+      {
+        "id": 284,
+        "name": "Droit Thalamus Habenular Noyau",
+        "parent_structure": "Droit Thalamus"
+      },
+      {
+        "id": 285,
+        "name": "Gauche Thalamus Habenular Noyau",
+        "parent_structure": "Gauche Thalamus"
+      },
+      {
+        "id": 286,
+        "name": "Droit Thalamus Mammillothalamic Tractus",
+        "parent_structure": "Droit Thalamus"
+      },
+      {
+        "id": 287,
+        "name": "Gauche Thalamus Mammillothalamic Tractus",
+        "parent_structure": "Gauche Thalamus"
+      },
+      {
+        "id": 288,
+        "name": "Droit thalamus Intermediate Space",
+        "parent_structure": "Droit Thalamus"
+      },
+      {
+        "id": 289,
+        "name": "Gauche thalamus Intermediate Space",
+        "parent_structure": "Gauche Thalamus"
+      },
+      {
+        "id": 291,
+        "name": "Gauche Accumbens",
+        "parent_structure": "Gauche Accumbens"
+      },
+      {
+        "id": 292,
+        "name": "Droit Caudé",
+        "parent_structure": "Droit Caudé"
+      },
+      {
+        "id": 293,
+        "name": "Gauche Caudé",
+        "parent_structure": "Gauche Caudé"
+      },
+      {
+        "id": 294,
+        "name": "Droit Interne Pallidum",
+        "parent_structure": "Droit Pallidum"
+      },
+      {
+        "id": 296,
+        "name": "Droit Externe Pallidum",
+        "parent_structure": "Droit Pallidum"
+      },
+      {
+        "id": 298,
+        "name": "Droit Putamen",
+        "parent_structure": "Droit Putamen"
+      },
+      {
+        "id": 299,
+        "name": "Gauche Putamen",
+        "parent_structure": "Gauche Putamen"
+      },
+      {
+        "id": 300,
+        "name": "Droit Cerveau basal",
+        "parent_structure": "Droit Cerveau basal"
+      },
+      {
+        "id": 301,
+        "name": "Gauche Cerveau basal",
+        "parent_structure": "Gauche Cerveau basal"
+      },
+      {
+        "id": 302,
+        "name": "Droit Noyau rouge",
+        "parent_structure": "Droit Noyau rouge"
+      },
+      {
+        "id": 303,
+        "name": "Gauche Noyau rouge",
+        "parent_structure": "Gauche Noyau rouge"
+      },
+      {
+        "id": 304,
+        "name": "Droit Substance noire",
+        "parent_structure": "Droit Substance noire"
+      },
+      {
+        "id": 305,
+        "name": "Gauche Substance noire",
+        "parent_structure": "Gauche Substance noire"
+      },
+      {
+        "id": 306,
+        "name": "Droit Sous-thalamique Noyau",
+        "parent_structure": "Droit Sous-thalamique Noyau"
+      },
+      {
+        "id": 307,
+        "name": "Gauche Sous-thalamique Noyau",
+        "parent_structure": "Gauche Sous-thalamique Noyau"
+      }
+    ],
+    "color": "#4CAF50",
+    "tissue_type": "Deep GM"
+  },
+  {
+    "name": "Substance blanche",
+    "structures": [
+      {
+        "id": 342,
+        "name": "Droit Cerebrum WM",
+        "parent_structure": "Droit Cerebrum WM"
+      },
+      {
+        "id": 343,
+        "name": "Gauche Cerebrum WM",
+        "parent_structure": "Gauche Cerebrum WM"
+      }
+    ],
+    "color": "#E0E0E0",
+    "tissue_type": "Cerebral WM"
+  }
+]
